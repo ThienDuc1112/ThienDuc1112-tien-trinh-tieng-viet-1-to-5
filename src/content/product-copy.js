@@ -7,7 +7,7 @@ export const productFeatures = [
   },
   {
     title: "Ma trận theo lớp",
-    text: "Bảng nhiệt đặt bốn kỹ năng cạnh năm lớp. Mỗi ô ghi tỷ lệ mức 3–4 cùng số mục dùng tính; chọn ô để đọc các yêu cầu nằm sau con số.",
+    text: "Bảng nhiệt đặt bốn kỹ năng cạnh năm lớp. Bản đồ tiến trình đi kèm ví dụ tiêu biểu ở đủ năm lớp; mỗi ô có mã mở được nguyên văn và trang nguồn.",
     href: "#progression",
     link: "Xem ma trận và bốn kỹ năng",
   },
@@ -34,6 +34,12 @@ export const productFeatures = [
     text: "Phần bên dưới trình bày quy ước ba chỉ báo, các bước xử lý và giới hạn của kết quả. Hai PDF gốc được đặt trong Nguồn tài liệu để có thể kiểm tra lại.",
     href: "#sources",
     link: "Xem tài liệu nguồn",
+  },
+  {
+    title: "Kiểm chứng dữ liệu",
+    text: "Phân biệt có dẫn nguồn, khớp câu chữ và kiểm chứng mã hóa. Các bảng cho biết số mục đủ căn cứ ở từng chỉ báo; phần chấm độc lập còn thiếu được nêu rõ.",
+    href: "#verification",
+    link: "Xem tình trạng kiểm chứng",
   },
 ];
 

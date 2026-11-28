@@ -1,5 +1,13 @@
 # Nhật ký AI · Đề 14
 
+## Bổ sung bản đồ tiến trình và trang kiểm chứng — 28/11/2026
+
+Người dùng yêu cầu tham khảo website `https://copper-margaret-15.tiiny.site/` để bổ sung sản phẩm. Website tham khảo thuộc đề 13 môn Toán; chỉ tham khảo cách trình bày tiến trình và tách bạch việc kiểm chứng, không sử dụng dữ liệu hay tỷ lệ AI đúng/sai của bài đó.
+
+Đã thêm bản đồ 20 ô cho bốn kỹ năng qua năm lớp, mỗi ô có lời tóm tắt và mã yêu cầu mở được nguyên văn. Các ví dụ được chọn từ bộ dữ liệu hiện có; chúng không thay thế toàn bộ yêu cầu của mỗi lớp và không được coi là một thang năng lực. Đã thêm trang Kiểm chứng dữ liệu, bảng số mục có mã hợp lệ của P/A/T theo lớp và lời giải thích chỉ báo ngay cạnh phần phân tích. Giữ nguyên 205 bản ghi và các mức mã hóa.
+
+Trang kiểm chứng phân biệt thông tin dẫn nguồn, kiểm tra nguyên văn và kiểm chứng mã hóa. Các số 51/205 (P), 31/205 (A) và 139/205 (T) là phạm vi mã hóa, không phải độ chính xác của AI. Mẫu 50 mục vẫn chưa có người chấm độc lập; cập nhật giao diện này không tạo ra kết quả kiểm chứng mới.
+
 ## Cập nhật bài viết có nội dung và sidebar
 
 Người dùng yêu cầu đưa sidebar trở lại, dùng lời văn tự nhiên hơn và tạo Word có nội dung với tên “Đề 14. Tiến trình Đọc, Viết, Nói và Nghe lớp 1–5”. Đã viết lại lời dẫn, phần giải thích cách làm và nhận xét từng kỹ năng; giữ nguyên câu chữ của các yêu cầu cần đạt và các mức đã gán. Tạo bài tiểu luận đầy đủ, bản mô tả sản phẩm có họ tên–tiêu đề–nội dung và hướng dẫn xếp mức dễ đọc hơn. Mẫu trống ở lần trước là sản phẩm theo yêu cầu cũ, không còn được giới thiệu làm bản nộp chính.

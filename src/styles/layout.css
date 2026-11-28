@@ -824,3 +824,46 @@ main {
     grid-template-columns: 1fr;
   }
 }
+.indicator-context {
+  margin: 0 0 24px;
+  padding: 16px 20px;
+  border: 1px solid #dce8f4;
+  border-left: 3px solid #3b82c4;
+  background: #f5f9fd;
+  border-radius: 12px;
+  color: #526579;
+  font-size: 0.8125rem;
+}
+.indicator-context b { color: #224c75; }
+.indicator-context p { margin: 4px 0; }
+.indicator-context span { display: block; line-height: 1.7; }
+.progression-map { min-width: 950px; }
+.progression-map caption, .review-table caption {
+  text-align: left;
+  padding: 0 0 16px;
+  color: #526579;
+  font-size: 0.8125rem;
+  line-height: 1.8;
+}
+.progression-map th:first-child { width: 90px; }
+.progression-map td { min-width: 170px; vertical-align: top; }
+.progression-map td p { font-size: 0.875rem; margin-bottom: 12px; }
+.progression-map .row-link { white-space: nowrap; }
+.review-kpis { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 16px; }
+.review-kpis .kpi strong { position: static; display: block; font-family: inherit; font-size: 1.5rem; margin-top: 16px; }
+.review-kpis .kpi p { padding-right: 0; }
+.review-stages { padding-left: 20px; }
+.review-stages li { line-height: 1.9; }
+.coverage-grid { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 16px; margin-bottom: 24px; }
+.coverage-card { padding: 18px; border: 1px solid #dce8f4; border-radius: 12px; background: #f5f9fd; }
+.coverage-card h3 { color: #224c75; font-size: 0.875rem; }
+.coverage-card > b { display: block; margin: 14px 0 8px; font-size: 1.25rem; color: #224c75; }
+.coverage-card progress { display: block; width: 100%; height: 10px; accent-color: #2563eb; }
+.coverage-card p { margin-top: 10px; font-size: 0.8125rem; color: #526579; }
+@media (max-width: 1000px) {
+  .review-kpis { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .coverage-grid { grid-template-columns: 1fr; }
+}
+@media (max-width: 480px) {
+  .review-kpis { grid-template-columns: 1fr; }
+}

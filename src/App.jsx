@@ -19,6 +19,8 @@ import {
 import DataTable from "./components/RequirementsTable.jsx";
 import Detail from "./components/RequirementDetail.jsx";
 import SkillDiagram from "./components/SkillDiagram.jsx";
+import ProgressionMap from "./components/ProgressionMap.jsx";
+import VerificationPage from "./pages/VerificationPage.jsx";
 import MethodView from "./pages/MethodPage.jsx";
 import SourcesView from "./pages/SourcesPage.jsx";
 import {
@@ -47,6 +49,7 @@ const NAV = [
   ["overview", "Tổng quan", LayoutDashboard],
   ["progression", "Bốn kỹ năng", TrendingUp],
   ["data", "Tra cứu yêu cầu", Table2],
+  ["verification", "Kiểm chứng dữ liệu", ShieldCheck],
   ["method", "Mô tả sản phẩm", ClipboardList],
   ["sources", "Nguồn tài liệu", Database],
 ];
@@ -112,6 +115,7 @@ export default function App() {
       overview: ESSAY_TITLE,
       progression: "Tiến trình bốn kỹ năng",
       data: "Tra cứu yêu cầu cần đạt",
+      verification: "Kiểm chứng dữ liệu",
       method: "Mô tả sản phẩm",
       sources: "Nguồn tài liệu",
     }[tab] || "Tổng quan tiến trình";
@@ -225,13 +229,15 @@ export default function App() {
               <p>
                 {tab === "method" ? (
                   <>Website dùng để làm gì, có những chức năng nào và được xây dựng ra sao?</>
+                ) : tab === "verification" ? (
+                  <>Dữ liệu đã được đối chiếu đến đâu? Xem số mục có căn cứ, các tình huống dễ nhầm và phần còn cần người chấm độc lập.</>
                 ) : (
                   <>Đối chiếu yêu cầu đọc, viết, nói và nghe từ lớp 1 đến lớp 5.<br />Chọn một lớp hoặc kỹ năng để xem sự thay đổi và đọc lại văn bản nguồn.</>
                 )}
               </p>
             </div>
           </div>
-          {["overview", "progression", "data"].includes(tab) && (
+          {["overview", "progression", "data", "verification"].includes(tab) && (
             <>
               <div className="filters">
                 <div className="filter-title">
@@ -252,7 +258,7 @@ export default function App() {
                     <option key={s}>{s}</option>
                   ))}
                 </Select>
-                <Select
+                {tab !== "verification" && <Select
                   label="Chỉ báo phân tích"
                   value={indicator}
                   onChange={setIndicator}
@@ -262,12 +268,17 @@ export default function App() {
                       {v}
                     </option>
                   ))}
-                </Select>
+                </Select>}
                 <button className="reset-button" onClick={reset}>
                   <RotateCcw size={15} />
                   Đặt lại
                 </button>
               </div>
+              {tab !== "verification" && <div className="indicator-context">
+                <b>{indicator} · {INDICATORS[indicator]}</b>
+                <p>{data.codebook[indicator].description}</p>
+                <span>{summary.valid}/{summary.total} mục đủ căn cứ xếp mức · Tỷ lệ mức 3–4 tính trên {summary.valid} mục này. {summary.valid === 0 ? "Chưa có mẫu số để tính tỷ lệ." : "Mục chưa xếp mức không được tính là mức 0."}</span>
+              </div>}
               <div className="scope-line">
                 <span>
                   <span className="scope-dot" />
@@ -412,6 +423,7 @@ export default function App() {
           )}
           {tab === "progression" && (
             <>
+              <ProgressionMap allRows={data.rows} grade={grade} skill={skill} onSelect={setSelected} />
               <Panel
                 title="So sánh yêu cầu theo từng lớp"
                 description="Mỗi ô cho biết tỷ lệ mức 3–4; chọn ô để mở các yêu cầu có nguồn."
@@ -554,6 +566,7 @@ export default function App() {
             </>
           )}
           {tab === "method" && <MethodView />}
+          {tab === "verification" && <VerificationPage rows={rows} onSelect={setSelected} />}
           {tab === "sources" && <SourcesView />}
           <footer>
             <span>TIẾN TRÌNH TIẾNG VIỆT</span>
