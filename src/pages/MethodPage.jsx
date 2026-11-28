@@ -17,7 +17,8 @@ export default function MethodView() {
             vẫn là nơi kiểm tra lại mọi nhận xét.
           </p>
         </div>
-      </div>
+      </div>  
+        
       <Panel
         title="Ba mặt được xem xét"
         description="Các mức dưới đây là quy ước của bài làm, không phải thang đánh giá do Bộ GDĐT ban hành."
