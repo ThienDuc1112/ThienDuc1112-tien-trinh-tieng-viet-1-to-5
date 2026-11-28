@@ -47,7 +47,7 @@ const NAV = [
   ["overview", "Tổng quan", LayoutDashboard],
   ["progression", "Bốn kỹ năng", TrendingUp],
   ["data", "Tra cứu yêu cầu", Table2],
-  ["method", "Cách thực hiện", ClipboardList],
+  ["method", "Mô tả sản phẩm", ClipboardList],
   ["sources", "Nguồn tài liệu", Database],
 ];
 const ICONS = { Đọc: BookOpen, Viết: PenLine, Nói: Mic, Nghe: Headphones };
@@ -112,7 +112,7 @@ export default function App() {
       overview: ESSAY_TITLE,
       progression: "Tiến trình bốn kỹ năng",
       data: "Tra cứu yêu cầu cần đạt",
-      method: "Cách thực hiện bài phân tích",
+      method: "Mô tả sản phẩm",
       sources: "Nguồn tài liệu",
     }[tab] || "Tổng quan tiến trình";
   const filtered =
@@ -223,10 +223,11 @@ export default function App() {
               <div className="eyebrow">CHƯƠNG TRÌNH GDPT 2018 · LỚP 1–5</div>
               <h1>{title}</h1>
               <p>
-                Đối chiếu yêu cầu đọc, viết, nói và nghe từ lớp 1 đến lớp 5.
-                <br />
-                Chọn một lớp hoặc kỹ năng để xem sự thay đổi và đọc lại văn bản
-                nguồn.
+                {tab === "method" ? (
+                  <>Website dùng để làm gì, có những chức năng nào và được xây dựng ra sao?</>
+                ) : (
+                  <>Đối chiếu yêu cầu đọc, viết, nói và nghe từ lớp 1 đến lớp 5.<br />Chọn một lớp hoặc kỹ năng để xem sự thay đổi và đọc lại văn bản nguồn.</>
+                )}
               </p>
             </div>
           </div>

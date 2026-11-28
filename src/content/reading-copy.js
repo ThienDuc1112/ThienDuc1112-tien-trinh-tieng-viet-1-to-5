@@ -25,6 +25,8 @@ export const methodSteps = [
   "Xem từng yêu cầu theo ba mặt: văn bản phức tạp đến đâu, học sinh được hỗ trợ ra sao và cần làm gì với thông tin. Chỗ nào chưa đủ thông tin thì để trống.",
   "Dùng AI hỗ trợ đề xuất và rà lại cách xếp mức. Chuẩn bị 50 mục, được chọn theo từng lớp và kỹ năng, để người nghiên cứu đọc và kiểm tra riêng.",
   "Tổng hợp kết quả thành bảng và biểu đồ. Với mỗi nhận xét, quay lại đọc những yêu cầu cụ thể trước khi rút ra kết luận.",
+  "Xây dựng website React với bộ lọc, bảng nhiệt, biểu đồ và bảng tra cứu. Mỗi mã yêu cầu mở được nội dung, lý do xếp mức và trang PDF nguồn.",
+  "Kiểm tra phép tính, bộ lọc, tìm kiếm và liên kết nguồn; quản lý mã trên GitHub và triển khai website bằng Vercel. Nếu sửa dữ liệu, cập nhật cả biểu đồ lẫn nhận xét.",
 ];
 
 export const readingLimits = [
