@@ -38,6 +38,6 @@ export default function VerificationPage({ rows, onSelect }) {
     <Panel title="Những trường hợp cần đọc kỹ trước khi xếp mức" description="Ví dụ cố định từ bộ dữ liệu đầy đủ để minh họa cách đọc; không thay đổi theo bộ lọc.">
       <div className="reference-evidence">{examples.map(([title, text, id]) => <article key={id}><h3>{title}</h3><p>{text}</p><button className="text-button" onClick={() => onSelect(data.rows.find((r) => r.id === id))}>Đọc {id} →</button></article>)}</div>
     </Panel>
-    <Panel title="Phần còn cần hoàn thiện"><p className="product-intro">Người chấm cần đọc mẫu, ghi mức và lý do trước khi so sánh với đề xuất của AI. Nếu phát hiện lỗi lặp lại, rà cả nhóm liên quan rồi cập nhật dữ liệu, biểu đồ và nhận xét. Hiện tại, website giúp truy nguồn và giải thích cách mã hóa; chưa phải bằng chứng xác nhận mọi mức đều đúng.</p><a className="text-button" href="/nhat-ky-ai.md" target="_blank" rel="noreferrer">Đọc nhật ký sử dụng AI →</a></Panel>
+    <Panel title="Phần còn cần hoàn thiện"><p className="product-intro">Người chấm cần đọc mẫu, ghi mức và lý do trước khi so sánh với đề xuất của AI. Nếu phát hiện lỗi lặp lại, rà cả nhóm liên quan rồi cập nhật dữ liệu, biểu đồ và nhận xét. Hiện tại, website giúp truy nguồn và giải thích cách mã hóa; chưa phải bằng chứng xác nhận mọi mức đều đúng.</p><a className="text-button" href="#method">Xem quy trình sử dụng AI →</a></Panel>
   </div>;
 }

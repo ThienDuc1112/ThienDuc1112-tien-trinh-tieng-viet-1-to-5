@@ -867,3 +867,28 @@ main {
 @media (max-width: 480px) {
   .review-kpis { grid-template-columns: 1fr; }
 }
+.ai-method { scroll-margin-top: 24px; }
+.ai-method-intro { display: grid; gap: 12px; padding: 22px; margin-bottom: 22px; background: #eff6fc; border: 1px solid #d7e7f5; border-radius: 14px; }
+.ai-method-intro p { max-width: 90ch; color: #455f78; font-size: 0.875rem; }
+.ai-method-tag { color: #245b8b; font-size: 0.6875rem; font-weight: 700; letter-spacing: 0.12em; }
+.ai-method-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 18px; }
+.ai-method-card { display: flex; flex-direction: column; gap: 12px; padding: 24px; border: 1px solid #dde7f0; border-radius: 14px; background: #fff; }
+.ai-method-card-top { display: flex; justify-content: space-between; align-items: center; }
+.ai-method-card-top > span { display: grid; place-items: center; width: 42px; height: 42px; border-radius: 12px; background: #eaf3fc; color: #28639b; }
+.ai-method-card-top small { color: #67839d; font-size: 0.6875rem; font-weight: 600; letter-spacing: 0.1em; }
+.ai-method-card h3, .ai-method-rule h3 { color: #224c75; }
+.ai-method-card > p, .ai-method-rule p { color: #526579; font-size: 0.875rem; }
+.ai-method-output { margin-top: auto; padding: 12px 14px; background: #f5f8fb; border-radius: 8px; color: #45627b; font-size: 0.8125rem; line-height: 1.8; }
+.ai-prompt { border-top: 1px solid #e3ebf3; padding-top: 14px; }
+.ai-prompt summary { cursor: pointer; color: #255e93; font-size: 0.8125rem; font-weight: 600; line-height: 1.8; }
+.ai-prompt summary:focus-visible { outline: 3px solid #73a6db; outline-offset: 4px; }
+.ai-prompt p { margin-top: 12px; padding: 14px 16px; border-left: 3px solid #9cbddd; background: #f5f9fd; color: #455f78; font-size: 0.8125rem; line-height: 1.9; }
+.ai-method-rule { display: grid; grid-template-columns: auto 1fr; align-items: start; gap: 14px; margin-top: 24px; padding: 20px; background: #f5f9fd; border: 1px solid #dce8f4; border-radius: 12px; }
+.ai-method-rule > svg { color: #2c6da3; margin-top: 3px; }
+.ai-method-rule p { margin-top: 6px; }
+.ai-method-rule > a { grid-column: 2; justify-self: start; }
+.product-feature button { margin-top: auto; text-align: left; white-space: normal; }
+@media (max-width: 680px) {
+  .ai-method-grid { grid-template-columns: 1fr; }
+  .ai-method-card { padding: 18px; }
+}

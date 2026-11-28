@@ -1,5 +1,6 @@
 import React from "react";
-import { BookOpen, FileText } from "lucide-react";
+import { BookOpen } from "lucide-react";
+import AIUsagePanel from "../components/AIUsagePanel.jsx";
 import data from "../data/analysis.json";
 import { Panel } from "../components/ui.jsx";
 import { methodSteps, readingLimits } from "../content/reading-copy.js";
@@ -32,11 +33,11 @@ export default function MethodView() {
             <article className="product-feature" key={feature.title}>
               <h3>{feature.title}</h3>
               <p>{feature.text}</p>
-              <a className="text-button" href={feature.href}
+              {feature.section ? <button className="text-button" onClick={() => document.getElementById(feature.section)?.scrollIntoView({ behavior: "smooth", block: "start" })}>{feature.link}<span aria-hidden="true"> ↓</span></button> : <a className="text-button" href={feature.href}
                 target={feature.href.startsWith("/") ? "_blank" : undefined}
                 rel={feature.href.startsWith("/") ? "noreferrer" : undefined}>
                 {feature.link}<span aria-hidden="true"> →</span>
-              </a>
+              </a>}
             </article>
           ))}
         </div>
@@ -99,28 +100,7 @@ export default function MethodView() {
           </ol>
         </Panel>
       </div>
-      <Panel
-        title="AI đã hỗ trợ những việc gì?"
-        description="Nhật ký ghi lại các công việc đã làm và những chỗ cần sửa sau khi đối chiếu nguồn."
-      >
-        <div className="ai-log">
-          {data.aiLog.map((log, i) => (
-            <div key={i}>
-              <h3>{log.task}</h3>
-              <p>{log.result}</p>
-            </div>
-          ))}
-        </div>
-        <a
-          className="text-button"
-          href="/nhat-ky-ai.md"
-          target="_blank"
-          rel="noreferrer"
-        >
-          <FileText size={16} />
-          Đọc nhật ký sử dụng AI
-        </a>
-      </Panel>
+      <AIUsagePanel />
       <Panel title="Gợi ý trả lời khi bảo vệ" description="Chọn câu hỏi để mở phần giải thích. Khi trình bày, nên thao tác trên website và đối chiếu với yêu cầu cụ thể.">
         <div className="product-questions">
           {defenseQuestions.map(([question, answer]) => (

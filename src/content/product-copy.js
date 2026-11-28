@@ -24,10 +24,10 @@ export const productFeatures = [
     link: "Xem mối liên hệ giữa các kỹ năng",
   },
   {
-    title: "Nhật ký sử dụng AI",
-    text: "Ghi lại các yêu cầu gửi AI, phần việc được hỗ trợ và những chỗ sửa sau khi đối chiếu tài liệu. Kết quả gợi ý được phân biệt với phần đã kiểm tra và phần còn cần rà lại.",
-    href: "/nhat-ky-ai.md",
-    link: "Mở nhật ký AI",
+    title: "Ứng dụng AI và kiểm soát chất lượng",
+    text: "Quy trình trích xuất, đề xuất mã hóa, rà soát và diễn giải được trình bày ngay trên trang, kèm mẫu chỉ dẫn và nguyên tắc đối chiếu nguồn.",
+    section: "ai-method",
+    link: "Xem quy trình và mẫu chỉ dẫn",
   },
   {
     title: "Giải thích phương pháp",
