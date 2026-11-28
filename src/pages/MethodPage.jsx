@@ -4,6 +4,7 @@ import AIUsagePanel from "../components/AIUsagePanel.jsx";
 import data from "../data/analysis.json";
 import { Panel } from "../components/ui.jsx";
 import { methodSteps, readingLimits } from "../content/reading-copy.js";
+import { INDICATORS } from "../lib/analytics.js";
 import { productFeatures, productTools, productTour, defenseQuestions } from "../content/product-copy.js";
 
 export default function MethodView() {
@@ -47,7 +48,9 @@ export default function MethodView() {
         description="Các mức dưới đây là quy ước của bài làm, không phải thang đánh giá do Bộ GDĐT ban hành."
       >
         <div className="method-indicators">
-          {Object.entries(data.codebook).map(([key, item]) => (
+          {Object.keys(INDICATORS).map((key) => {
+            const item = data.codebook[key];
+            return (
             <article key={key}>
               <span className="indicator-letter">{key}</span>
               <h3>{item.name}</h3>
@@ -62,7 +65,8 @@ export default function MethodView() {
               </ol>
               <p className="indicator-limit">{item.limit}</p>
             </article>
-          ))}
+            );
+          })}
         </div>
       </Panel>
       <div className="two-columns">

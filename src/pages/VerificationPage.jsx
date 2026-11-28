@@ -30,7 +30,7 @@ export default function VerificationPage({ rows, onSelect }) {
         const stats = summarize(rows, key);
         return <article key={key} className="coverage-card"><h3>{key} · {name}</h3><b>{stats.valid}/{stats.total} mục</b><progress value={stats.valid} max={stats.total || 1} aria-label={`${name}: ${stats.valid} trên ${stats.total} mục đủ căn cứ`} /><p>{stats.coverage}% đủ thông tin · {stats.total - stats.valid} mục chưa xếp mức</p></article>;
       })}</div>
-      <div className="table-wrap"><table className="data-table review-table"><caption>Số mục có mã hợp lệ / tổng số mục của từng lớp trong bộ lọc.</caption><thead><tr><th>Lớp</th><th>Tổng mục</th><th>P</th><th>A</th><th>T</th></tr></thead><tbody>{[1, 2, 3, 4, 5].map((g) => {
+      <div className="table-wrap"><table className="data-table review-table"><caption>Số mục có mã hợp lệ / tổng số mục của từng lớp trong bộ lọc.</caption><thead><tr><th>Lớp</th><th>Tổng mục</th><>{Object.keys(INDICATORS).map((key) => <th key={key} title={INDICATORS[key]}>{key}</th>)}</></tr></thead><tbody>{[1, 2, 3, 4, 5].map((g) => {
         const group = rows.filter((r) => r.grade === g);
         return <tr key={g}><th scope="row">Lớp {g}</th><td>{group.length}</td>{Object.keys(INDICATORS).map((key) => <td key={key}>{group.length ? `${summarize(group, key).valid}/${group.length}` : "—"}</td>)}</tr>;
       })}</tbody></table></div>

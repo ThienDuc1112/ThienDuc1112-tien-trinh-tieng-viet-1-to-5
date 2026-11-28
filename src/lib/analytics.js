@@ -6,9 +6,9 @@ export const COLORS = {
   Nghe: "#7c3aed",
 };
 export const INDICATORS = {
+  T: "Tạo lập thông tin",
   P: "Phức tạp văn bản",
   A: "Mức tự chủ",
-  T: "Tạo lập thông tin",
 };
 export function filterRows(
   rows,
