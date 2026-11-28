@@ -1,9 +1,9 @@
 export const SKILLS = ["Đọc", "Viết", "Nói", "Nghe"];
 export const COLORS = {
-  Đọc: "#7651a8",
-  Viết: "#078779",
-  Nói: "#d27037",
-  Nghe: "#bb4d79",
+  Đọc: "#2563eb",
+  Viết: "#15803d",
+  Nói: "#c65d10",
+  Nghe: "#7c3aed",
 };
 export const INDICATORS = {
   P: "Phức tạp văn bản",

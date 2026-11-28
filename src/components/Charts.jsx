@@ -13,7 +13,7 @@ import {
 } from "recharts";
 import { SKILLS, COLORS, summarize } from "../lib/analytics.js";
 import { Empty } from "./ui.jsx";
-const levels = ["#eee8f8", "#c6b4e3", "#9470c2", "#5c347f"];
+const levels = ["#e8f0f8", "#b4cbe3", "#7099c2", "#34597f"];
 
 export function TrendChart({ rows, lines }) {
   return !rows.length ? (
@@ -167,6 +167,17 @@ export function Heatmap({ rows, indicator, onCell }) {
                   rows.filter((r) => r.grade === g && r.skill === s),
                   indicator,
                 );
+                const intensity = 0.06 + ((st.pct ?? 0) / 100) * 0.94;
+                const rgb = COLORS[s].match(/[a-f\d]{2}/gi).map((channel) =>
+                  Math.round(255 + (parseInt(channel, 16) - 255) * intensity),
+                );
+                const luminance = rgb.reduce((sum, channel, i) => {
+                  const value = channel / 255;
+                  const linear = value <= 0.04045
+                    ? value / 12.92
+                    : ((value + 0.055) / 1.055) ** 2.4;
+                  return sum + linear * [0.2126, 0.7152, 0.0722][i];
+                }, 0);
                 return (
                   <td key={g}>
                     <button
@@ -178,8 +189,8 @@ export function Heatmap({ rows, indicator, onCell }) {
                         st.pct === null
                           ? {}
                           : {
-                              background: `hsl(272 35% ${96 - st.pct * 0.61}%)`,
-                              color: st.pct >= 55 ? "#fff" : "#52336b",
+                              background: `rgb(${rgb.join(", ")})`,
+                              color: luminance < 0.179 ? "#fff" : "#172b42",
                             }
                       }
                       onClick={() => onCell(g, s)}
@@ -200,10 +211,13 @@ export function Heatmap({ rows, indicator, onCell }) {
         </tbody>
       </table>
       <div className="heat-legend">
-        <span>Tỷ lệ mức 3–4</span>
-        <span>0%</span>
-        <i />
-        <span>100%</span>
+        <span>Tỷ lệ mức 3–4 · Nhạt (0%) → đậm (100%)</span>
+        {SKILLS.map((skill) => (
+          <span key={skill} style={{ display: "inline-flex", alignItems: "center", gap: 6 }}>
+            <i style={{ background: `linear-gradient(90deg, ${COLORS[skill]}0f, ${COLORS[skill]})`, width: 38 }} />
+            {skill}
+          </span>
+        ))}
         <span className="missing-key" />
         Chưa đủ căn cứ
       </div>

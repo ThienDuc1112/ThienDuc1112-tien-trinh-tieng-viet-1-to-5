@@ -1,4 +1,5 @@
 import React from "react";
+import { COLORS } from "../lib/analytics.js";
 export default function SkillDiagram() {
   return (
     <div className="skill-diagram">
@@ -57,10 +58,10 @@ export default function SkillDiagram() {
             width="200"
             height="84"
             rx="14"
-            fill="#edf4fb"
-            stroke="#cee0ef"
+            fill={`${COLORS["Đọc"]}0d`}
+            stroke={`${COLORS["Đọc"]}33`}
           />
-          <text x="190" y="69" fill="#3679bd" fontSize="23" fontWeight="650">
+          <text x="190" y="69" fill={COLORS["Đọc"]} fontSize="23" fontWeight="650">
             Đọc
           </text>
           <text x="190" y="94" fill="#7694ae" fontSize="13">
@@ -72,13 +73,13 @@ export default function SkillDiagram() {
             width="200"
             height="84"
             rx="14"
-            fill="#f2edf8"
-            stroke="#e2d6ef"
+            fill={`${COLORS["Nghe"]}0d`}
+            stroke={`${COLORS["Nghe"]}33`}
           />
-          <text x="190" y="220" fill="#9975b5" fontSize="23" fontWeight="650">
+          <text x="190" y="220" fill={COLORS["Nghe"]} fontSize="23" fontWeight="650">
             Nghe
           </text>
-          <text x="190" y="245" fill="#9785ac" fontSize="13">
+          <text x="190" y="245" fill="#8598ac" fontSize="13">
             Chọn & hiểu thông tin
           </text>
           <rect
@@ -87,13 +88,13 @@ export default function SkillDiagram() {
             width="200"
             height="84"
             rx="14"
-            fill="#edf8f5"
-            stroke="#cce9df"
+            fill={`${COLORS["Viết"]}0d`}
+            stroke={`${COLORS["Viết"]}33`}
           />
-          <text x="710" y="69" fill="#159b88" fontSize="23" fontWeight="650">
+          <text x="710" y="69" fill={COLORS["Viết"]} fontSize="23" fontWeight="650">
             Viết
           </text>
-          <text x="710" y="94" fill="#739e91" fontSize="13">
+          <text x="710" y="94" fill="#73839e" fontSize="13">
             Tổ chức & tạo sản phẩm
           </text>
           <rect
@@ -102,13 +103,13 @@ export default function SkillDiagram() {
             width="200"
             height="84"
             rx="14"
-            fill="#fff7e9"
-            stroke="#eedec0"
+            fill={`${COLORS["Nói"]}0d`}
+            stroke={`${COLORS["Nói"]}33`}
           />
-          <text x="710" y="220" fill="#cf973c" fontSize="23" fontWeight="650">
+          <text x="710" y="220" fill={COLORS["Nói"]} fontSize="23" fontWeight="650">
             Nói
           </text>
-          <text x="710" y="245" fill="#ac9672" fontSize="13">
+          <text x="710" y="245" fill="#7299ac" fontSize="13">
             Trình bày & trao đổi
           </text>
         </g>
