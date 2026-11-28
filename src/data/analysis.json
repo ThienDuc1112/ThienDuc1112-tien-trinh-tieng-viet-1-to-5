@@ -1,0 +1,4911 @@
+{
+  "codebook": {
+    "P": {
+      "name": "Phức tạp văn bản",
+      "description": "Cấu trúc và quan hệ thông tin của văn bản tiếp nhận hoặc tạo ra, chỉ gán khi yêu cầu hoặc ngữ cảnh có nêu rõ.",
+      "levels": [
+        "Từ, câu, đoạn hoặc văn bản ngắn, đơn giản được nêu rõ.",
+        "Đoạn có tổ chức, cấu trúc hoặc kiểu văn bản quen thuộc được xác định.",
+        "Bài văn có nhiều phần, cấu trúc hoàn chỉnh hoặc quan hệ thông tin phải liên kết.",
+        "Nhiều nguồn hoặc nhiều tầng quan điểm cần đối chiếu, tích hợp được nêu rõ."
+      ],
+      "limit": "Không suy độ phức tạp từ tên lớp hoặc tốc độ đọc. Thao tác suy luận không tự chứng minh văn bản phức tạp. Chưa đủ căn cứ thì để trống. Không áp thang P cho nghi thức giao tiếp không có đối tượng văn bản."
+    },
+    "A": {
+      "name": "Mức tự chủ",
+      "description": "Mức hỗ trợ hoặc điều chỉnh quá trình thực hiện được thể hiện trực tiếp trong yêu cầu; không suy từ việc văn bản bỏ qua mô tả trợ giúp.",
+      "levels": [
+        "Thực hiện theo mẫu, gợi ý hoặc câu hỏi hướng dẫn được nêu trực tiếp.",
+        "Thực hiện các bước hoặc sử dụng khung hỗ trợ nhưng có phần tự hoàn thành.",
+        "Tự kiểm tra, chỉnh sửa hoặc chủ động điều chỉnh một thành phần của sản phẩm/quá trình.",
+        "Tự lập kế hoạch, theo dõi và điều chỉnh toàn bộ quá trình được nêu rõ."
+      ],
+      "limit": "Không nhắc hỗ trợ không đồng nghĩa tự làm độc lập. Các chỉ báo điều chỉnh âm lượng hoặc lượt lời chỉ phản ánh tự điều chỉnh trong tình huống, không suy rộng thành năng lực tự chủ tổng quát. Theo Chương trình tổng thể tr.43, tự lực ở tiểu học vẫn có thể đi cùng phân công, hướng dẫn. A không đại diện toàn bộ năng lực tự chủ và tự học."
+    },
+    "T": {
+      "name": "Tạo lập thông tin",
+      "description": "Thao tác xử lý và diễn đạt thông tin đầu ra được yêu cầu, từ tái hiện đến phát triển ý và lập luận.",
+      "levels": [
+        "Nhắc lại, đọc lại, sao chép, kể lại hoặc nhận biết thông tin trực tiếp.",
+        "Lựa chọn, sắp xếp, tóm tắt hoặc diễn đạt lại thông tin theo nhiệm vụ xác định.",
+        "Phát triển ý thành đoạn/bài, giải thích, liên hệ, nêu cảm nghĩ hoặc lí do.",
+        "Tạo ý tưởng tưởng tượng/sáng tạo hoặc lập luận, đánh giá với lí lẽ/dẫn chứng rõ ràng."
+      ],
+      "limit": "Phản ánh yêu cầu đầu ra, không đo chất lượng thực tế. Nếu một đơn vị có nhiều thao tác, dùng mức cao nhất có căn cứ tường minh và giữ nguyên toàn bộ đơn vị để người kiểm tra đọc lại. Các kỹ thuật tư thế, tốc độ, viết chữ không có đầu ra thông tin thì để trống."
+    }
+  },
+  "method": {
+    "steps": [
+      "Lưu PDF chương trình 2018 và siêu dữ liệu nguồn; đối chiếu phần YCCĐ lớp 1–5 với bảng tổng hợp người dùng.",
+      "Trích xuất theo cột YCCĐ, giữ nguyên câu chữ, lớp, mạch, trang PDF và trang in. Nội dung kiến thức và ngữ liệu không được gộp vào số YCCĐ.",
+      "Tách đơn vị yêu cầu; gắn kỹ năng chính và mã nguồn. Với tương tác, chỉ gán nhãn kỹ năng có hành vi rõ ràng, ghi chú khi một đoạn có nhiều kỹ năng.",
+      "Áp dụng bộ quy tắc P/A/T v1.0; mỗi mức cần căn cứ. Thiếu thông tin hoặc không áp dụng để trống và ghi lý do.",
+      "Rà nguyên văn và các trường hợp mã hóa khó bằng AI; tạo mẫu ngẫu nhiên phân tầng tối thiểu 20% để người nghiên cứu kiểm tra độc lập.",
+      "Tính phân bố và tỷ lệ mức 3–4 trên số đơn vị có mã hợp lệ; truy ngược ví dụ trước khi diễn giải. Tái tạo báo cáo và dashboard từ cùng dữ liệu."
+    ],
+    "limits": [
+      "Mã hóa là phân tích nội dung do AI hỗ trợ, chưa có người chấm độc lập; không báo cáo hệ số đồng thuận hoặc độ chính xác giả định.",
+      "Chương trình mô tả yêu cầu dự kiến; không đo năng lực học sinh, hiệu quả dạy học hoặc quan hệ nhân quả giữa các kỹ năng.",
+      "Các mức là thang thứ bậc thử nghiệm. Không cộng ba chiều hoặc dùng mức 3–4 như chuẩn đạt chính thức.",
+      "Tự chủ thường thiếu căn cứ tường minh; tỷ lệ trên ít mã hợp lệ cần được đọc cùng quy mô mẫu và độ bao phủ.",
+      "Cách tách đơn vị và thành phần nhiệm vụ ảnh hưởng tỷ lệ; số YCCĐ không đại diện thời lượng hay mức ưu tiên giáo dục.",
+      "Nghiên cứu giới hạn ở bản chương trình môn Ngữ văn ban hành năm 2018, không tuyên bố đã bao quát mọi văn bản sửa đổi sau đó."
+    ]
+  },
+  "aiLog": [
+    {
+      "stage": "THU THẬP",
+      "task": "Đọc và đối chiếu nguồn",
+      "result": "Đọc file Word người dùng, tìm bản PDF chương trình và giữ vị trí trích xuất. Bảng tổng hợp được dùng để định hướng, không thay thế nguyên văn."
+    },
+    {
+      "stage": "MÃ HÓA",
+      "task": "Đề xuất mã có căn cứ",
+      "result": "Xây quy tắc P/A/T và rà các trường hợp không đủ thông tin. Không suy tự chủ chỉ từ lớp hoặc việc không nói đến trợ giúp."
+    },
+    {
+      "stage": "RÀ SOÁT",
+      "task": "Tách rà soát AI và kiểm chứng người",
+      "result": "Kiểm tra kỹ thuật truy vết, mẫu số và mã; chuẩn bị mẫu phân tầng cho người nghiên cứu. Các ô xác nhận người chấm được để trống."
+    },
+    {
+      "stage": "ĐỐI CHIẾU REFERENCES",
+      "task": "Rà hai PDF người dùng cung cấp",
+      "result": "PDF Ngữ văn trùng bản nguồn hiện có. Bổ sung Chương trình tổng thể và căn cứ tr.5, 33, 43; giữ nguyên 205 YCCĐ, làm rõ giới hạn diễn giải tự chủ và tích hợp."
+    }
+  ],
+  "rows": [
+    {
+      "grade": 1,
+      "skill": "Đọc",
+      "section": "KĨ THUẬT ĐỌC",
+      "context": "",
+      "page": 18,
+      "printedPage": 18,
+      "pageEnd": 18,
+      "sourceId": "CT-NV-2018",
+      "text": "Ngồi (hoặc đứng) thẳng lưng; sách, vở mở rộng trên mặt bàn (hoặc trên hai tay). Giữ khoảng cách giữa mắt với sách, vở khoảng 25cm.",
+      "id": "TV-L1-D-001",
+      "sourceUnitId": "CT18-U001",
+      "codes": {
+        "P": null,
+        "A": null,
+        "T": null
+      },
+      "reasons": {
+        "P": "Chưa đủ căn cứ tường minh trong đơn vị để gán mức; không suy từ lớp.",
+        "A": "Chưa đủ căn cứ tường minh trong đơn vị để gán mức; không suy từ lớp.",
+        "T": "Không áp dụng hoặc chưa đủ căn cứ: trọng tâm là kỹ thuật đọc/viết hay số lượng đọc, chưa mô tả đầu ra thông tin cần mã hóa."
+      }
+    },
+    {
+      "grade": 1,
+      "skill": "Đọc",
+      "section": "KĨ THUẬT ĐỌC",
+      "context": "",
+      "page": 18,
+      "printedPage": 18,
+      "pageEnd": 18,
+      "sourceId": "CT-NV-2018",
+      "text": "Đọc đúng âm, vần, tiếng, từ, câu (có thể đọc chưa thật đúng một số tiếng có vần khó, ít dùng).",
+      "id": "TV-L1-D-002",
+      "sourceUnitId": "CT18-U002",
+      "codes": {
+        "P": null,
+        "A": null,
+        "T": null
+      },
+      "reasons": {
+        "P": "Chưa đủ căn cứ tường minh trong đơn vị để gán mức; không suy từ lớp.",
+        "A": "Chưa đủ căn cứ tường minh trong đơn vị để gán mức; không suy từ lớp.",
+        "T": "Không áp dụng hoặc chưa đủ căn cứ: trọng tâm là kỹ thuật đọc/viết hay số lượng đọc, chưa mô tả đầu ra thông tin cần mã hóa."
+      }
+    },
+    {
+      "grade": 1,
+      "skill": "Đọc",
+      "section": "KĨ THUẬT ĐỌC",
+      "context": "",
+      "page": 18,
+      "printedPage": 18,
+      "pageEnd": 18,
+      "sourceId": "CT-NV-2018",
+      "text": "Đọc đúng và rõ ràng đoạn văn hoặc văn bản ngắn. Tốc độ đọc khoảng 40 – 60 tiếng trong 1 phút. Biết ngắt hơi ở chỗ có dấu phẩy, dấu kết thúc câu hay ở chỗ kết thúc dòng thơ.",
+      "id": "TV-L1-D-003",
+      "sourceUnitId": "CT18-U003",
+      "codes": {
+        "P": 1,
+        "A": null,
+        "T": null
+      },
+      "reasons": {
+        "P": "Đối tượng được nêu rõ ngắn/đơn giản; không nâng mức chỉ vì có từ \"đoạn văn\" khi chưa có quan hệ cấu trúc cao hơn.",
+        "A": "Chưa đủ căn cứ tường minh trong đơn vị để gán mức; không suy từ lớp.",
+        "T": "Không áp dụng hoặc chưa đủ căn cứ: trọng tâm là kỹ thuật đọc/viết hay số lượng đọc, chưa mô tả đầu ra thông tin cần mã hóa."
+      }
+    },
+    {
+      "grade": 1,
+      "skill": "Đọc",
+      "section": "KĨ THUẬT ĐỌC",
+      "context": "",
+      "page": 18,
+      "printedPage": 18,
+      "pageEnd": 18,
+      "sourceId": "CT-NV-2018",
+      "text": "Bước đầu biết đọc thầm.",
+      "id": "TV-L1-D-004",
+      "sourceUnitId": "CT18-U004",
+      "codes": {
+        "P": null,
+        "A": null,
+        "T": null
+      },
+      "reasons": {
+        "P": "Chưa đủ căn cứ tường minh trong đơn vị để gán mức; không suy từ lớp.",
+        "A": "Chưa đủ căn cứ tường minh trong đơn vị để gán mức; không suy từ lớp.",
+        "T": "Không áp dụng hoặc chưa đủ căn cứ: trọng tâm là kỹ thuật đọc/viết hay số lượng đọc, chưa mô tả đầu ra thông tin cần mã hóa."
+      }
+    },
+    {
+      "grade": 1,
+      "skill": "Đọc",
+      "section": "KĨ THUẬT ĐỌC",
+      "context": "",
+      "page": 18,
+      "printedPage": 18,
+      "pageEnd": 18,
+      "sourceId": "CT-NV-2018",
+      "text": "Nhận biết được bìa sách và tên sách.",
+      "id": "TV-L1-D-005",
+      "sourceUnitId": "CT18-U005",
+      "codes": {
+        "P": null,
+        "A": null,
+        "T": 1
+      },
+      "reasons": {
+        "P": "Chưa đủ căn cứ tường minh trong đơn vị để gán mức; không suy từ lớp.",
+        "A": "Chưa đủ căn cứ tường minh trong đơn vị để gán mức; không suy từ lớp.",
+        "T": "Yêu cầu nhận biết hoặc tra cứu thông tin trực tiếp, chưa nêu phát triển ý."
+      }
+    },
+    {
+      "grade": 1,
+      "skill": "Đọc",
+      "section": "ĐỌC HIỂU · Văn bản văn học · Đọc hiểu nội dung",
+      "context": "",
+      "page": 18,
+      "printedPage": 18,
+      "pageEnd": 18,
+      "sourceId": "CT-NV-2018",
+      "text": "Hỏi và trả lời được những câu hỏi đơn giản liên quan đến các chi tiết được thể hiện tường minh.",
+      "id": "TV-L1-D-006",
+      "sourceUnitId": "CT18-U006",
+      "codes": {
+        "P": 1,
+        "A": null,
+        "T": 1
+      },
+      "reasons": {
+        "P": "Đối tượng được nêu rõ ngắn/đơn giản; không nâng mức chỉ vì có từ \"đoạn văn\" khi chưa có quan hệ cấu trúc cao hơn.",
+        "A": "Chưa đủ căn cứ tường minh trong đơn vị để gán mức; không suy từ lớp.",
+        "T": "Yêu cầu nhận biết, trả lời, tái hiện hoặc điền thông tin trực tiếp; chưa nêu thao tác tạo ý/lập luận cao hơn."
+      }
+    },
+    {
+      "grade": 1,
+      "skill": "Đọc",
+      "section": "ĐỌC HIỂU · Văn bản văn học · Đọc hiểu nội dung",
+      "context": "",
+      "page": 18,
+      "printedPage": 18,
+      "pageEnd": 19,
+      "sourceId": "CT-NV-2018",
+      "text": "Trả lời được các câu hỏi đơn giản về nội dung cơ bản của văn bản dựa vào gợi ý, hỗ trợ.",
+      "id": "TV-L1-D-007",
+      "sourceUnitId": "CT18-U007",
+      "codes": {
+        "P": 1,
+        "A": 1,
+        "T": 1
+      },
+      "reasons": {
+        "P": "Đối tượng được nêu rõ ngắn/đơn giản; không nâng mức chỉ vì có từ \"đoạn văn\" khi chưa có quan hệ cấu trúc cao hơn.",
+        "A": "Có mẫu, gợi ý, khung hoặc trợ giúp được nêu trực tiếp trong đơn vị.",
+        "T": "Yêu cầu nhận biết, trả lời, tái hiện hoặc điền thông tin trực tiếp; chưa nêu thao tác tạo ý/lập luận cao hơn."
+      }
+    },
+    {
+      "grade": 1,
+      "skill": "Đọc",
+      "section": "ĐỌC HIỂU · Văn bản văn học · Đọc hiểu hình thức",
+      "context": "",
+      "page": 19,
+      "printedPage": 19,
+      "pageEnd": 19,
+      "sourceId": "CT-NV-2018",
+      "text": "Nhận biết được hình dáng, hành động của nhân vật thể hiện qua một số từ ngữ trong câu chuyện dựa vào gợi ý của giáo viên.",
+      "id": "TV-L1-D-008",
+      "sourceUnitId": "CT18-U008",
+      "codes": {
+        "P": null,
+        "A": 1,
+        "T": 1
+      },
+      "reasons": {
+        "P": "Chưa đủ căn cứ tường minh trong đơn vị để gán mức; không suy từ lớp.",
+        "A": "Có mẫu, gợi ý, khung hoặc trợ giúp được nêu trực tiếp trong đơn vị.",
+        "T": "Yêu cầu nhận biết, trả lời, tái hiện hoặc điền thông tin trực tiếp; chưa nêu thao tác tạo ý/lập luận cao hơn."
+      }
+    },
+    {
+      "grade": 1,
+      "skill": "Đọc",
+      "section": "ĐỌC HIỂU · Văn bản văn học · Đọc hiểu hình thức",
+      "context": "",
+      "page": 19,
+      "printedPage": 19,
+      "pageEnd": 19,
+      "sourceId": "CT-NV-2018",
+      "text": "Nhận biết được lời nhân vật trong truyện dựa vào gợi ý của giáo viên.",
+      "id": "TV-L1-D-009",
+      "sourceUnitId": "CT18-U009",
+      "codes": {
+        "P": null,
+        "A": 1,
+        "T": 1
+      },
+      "reasons": {
+        "P": "Chưa đủ căn cứ tường minh trong đơn vị để gán mức; không suy từ lớp.",
+        "A": "Có mẫu, gợi ý, khung hoặc trợ giúp được nêu trực tiếp trong đơn vị.",
+        "T": "Yêu cầu nhận biết, trả lời, tái hiện hoặc điền thông tin trực tiếp; chưa nêu thao tác tạo ý/lập luận cao hơn."
+      }
+    },
+    {
+      "grade": 1,
+      "skill": "Đọc",
+      "section": "ĐỌC HIỂU · Văn bản văn học · Liên hệ, so sánh, kết nối",
+      "context": "",
+      "page": 19,
+      "printedPage": 19,
+      "pageEnd": 19,
+      "sourceId": "CT-NV-2018",
+      "text": "Liên hệ được tranh minh hoạ với các chi tiết trong văn bản.",
+      "id": "TV-L1-D-010",
+      "sourceUnitId": "CT18-U010",
+      "codes": {
+        "P": null,
+        "A": null,
+        "T": null
+      },
+      "reasons": {
+        "P": "Chưa đủ căn cứ tường minh trong đơn vị để gán mức; không suy từ lớp.",
+        "A": "Chưa đủ căn cứ tường minh trong đơn vị để gán mức; không suy từ lớp.",
+        "T": "Không áp dụng hoặc chưa đủ căn cứ: yêu cầu chủ yếu về thái độ, nghi thức, lượt lời hay phương tiện biểu đạt; không tự suy mức tạo lập."
+      }
+    },
+    {
+      "grade": 1,
+      "skill": "Đọc",
+      "section": "ĐỌC HIỂU · Văn bản văn học · Liên hệ, so sánh, kết nối",
+      "context": "",
+      "page": 19,
+      "printedPage": 19,
+      "pageEnd": 19,
+      "sourceId": "CT-NV-2018",
+      "text": "Nêu được nhân vật yêu thích nhất và bước đầu biết giải thích vì sao.",
+      "id": "TV-L1-D-011",
+      "sourceUnitId": "CT18-U011",
+      "codes": {
+        "P": null,
+        "A": null,
+        "T": 3
+      },
+      "reasons": {
+        "P": "Chưa đủ căn cứ tường minh trong đơn vị để gán mức; không suy từ lớp.",
+        "A": "Chưa đủ căn cứ tường minh trong đơn vị để gán mức; không suy từ lớp.",
+        "T": "Yêu cầu phát triển ý, liên hệ, giải thích, diễn đạt cảm nhận hoặc ý kiến. Không suy chất lượng thực hiện của học sinh."
+      }
+    },
+    {
+      "grade": 1,
+      "skill": "Đọc",
+      "section": "ĐỌC HIỂU · Văn bản văn học · Đọc mở rộng",
+      "context": "",
+      "page": 19,
+      "printedPage": 19,
+      "pageEnd": 19,
+      "sourceId": "CT-NV-2018",
+      "text": "Trong 1 năm học, đọc tối thiểu 10 văn bản văn học có thể loại và độ dài tương đương với các văn bản đã học.",
+      "id": "TV-L1-D-012",
+      "sourceUnitId": "CT18-U012",
+      "codes": {
+        "P": null,
+        "A": null,
+        "T": null
+      },
+      "reasons": {
+        "P": "Yêu cầu số lượng đọc/thuộc và tương đương ngữ liệu; cần ngữ cảnh ngữ liệu để đo cấu trúc, không suy mức từ lớp hoặc số văn bản.",
+        "A": "Chưa đủ căn cứ tường minh trong đơn vị để gán mức; không suy từ lớp.",
+        "T": "Không áp dụng hoặc chưa đủ căn cứ: trọng tâm là kỹ thuật đọc/viết hay số lượng đọc, chưa mô tả đầu ra thông tin cần mã hóa."
+      }
+    },
+    {
+      "grade": 1,
+      "skill": "Đọc",
+      "section": "ĐỌC HIỂU · Văn bản văn học · Đọc mở rộng",
+      "context": "",
+      "page": 19,
+      "printedPage": 19,
+      "pageEnd": 19,
+      "sourceId": "CT-NV-2018",
+      "text": "Thuộc lòng 4 – 5 đoạn thơ hoặc bài thơ đã học, mỗi đoạn thơ, bài thơ có độ dài khoảng 30 – 40 chữ.",
+      "id": "TV-L1-D-013",
+      "sourceUnitId": "CT18-U013",
+      "codes": {
+        "P": null,
+        "A": null,
+        "T": null
+      },
+      "reasons": {
+        "P": "Yêu cầu số lượng đọc/thuộc và tương đương ngữ liệu; cần ngữ cảnh ngữ liệu để đo cấu trúc, không suy mức từ lớp hoặc số văn bản.",
+        "A": "Chưa đủ căn cứ tường minh trong đơn vị để gán mức; không suy từ lớp.",
+        "T": "Không áp dụng hoặc chưa đủ căn cứ: trọng tâm là kỹ thuật đọc/viết hay số lượng đọc, chưa mô tả đầu ra thông tin cần mã hóa."
+      }
+    },
+    {
+      "grade": 1,
+      "skill": "Đọc",
+      "section": "ĐỌC HIỂU · Văn bản thông tin · Đọc hiểu nội dung",
+      "context": "",
+      "page": 19,
+      "printedPage": 19,
+      "pageEnd": 19,
+      "sourceId": "CT-NV-2018",
+      "text": "Hỏi và trả lời được những câu hỏi đơn giản về các chi tiết nổi bật trong văn bản.",
+      "id": "TV-L1-D-014",
+      "sourceUnitId": "CT18-U014",
+      "codes": {
+        "P": 1,
+        "A": null,
+        "T": 1
+      },
+      "reasons": {
+        "P": "Đối tượng được nêu rõ ngắn/đơn giản; không nâng mức chỉ vì có từ \"đoạn văn\" khi chưa có quan hệ cấu trúc cao hơn.",
+        "A": "Chưa đủ căn cứ tường minh trong đơn vị để gán mức; không suy từ lớp.",
+        "T": "Yêu cầu nhận biết, trả lời, tái hiện hoặc điền thông tin trực tiếp; chưa nêu thao tác tạo ý/lập luận cao hơn."
+      }
+    },
+    {
+      "grade": 1,
+      "skill": "Đọc",
+      "section": "ĐỌC HIỂU · Văn bản thông tin · Đọc hiểu nội dung",
+      "context": "",
+      "page": 19,
+      "printedPage": 19,
+      "pageEnd": 19,
+      "sourceId": "CT-NV-2018",
+      "text": "Trả lời được câu hỏi: “Văn bản này viết về điều gì?” với sự gợi ý, hỗ trợ.",
+      "id": "TV-L1-D-015",
+      "sourceUnitId": "CT18-U015",
+      "codes": {
+        "P": null,
+        "A": 1,
+        "T": 1
+      },
+      "reasons": {
+        "P": "Chưa đủ căn cứ tường minh trong đơn vị để gán mức; không suy từ lớp.",
+        "A": "Có mẫu, gợi ý, khung hoặc trợ giúp được nêu trực tiếp trong đơn vị.",
+        "T": "Yêu cầu nhận biết, trả lời, tái hiện hoặc điền thông tin trực tiếp; chưa nêu thao tác tạo ý/lập luận cao hơn."
+      }
+    },
+    {
+      "grade": 1,
+      "skill": "Đọc",
+      "section": "ĐỌC HIỂU · Văn bản thông tin · Đọc hiểu hình thức",
+      "context": "",
+      "page": 19,
+      "printedPage": 19,
+      "pageEnd": 19,
+      "sourceId": "CT-NV-2018",
+      "text": "Nhận biết được trình tự của các sự việc trong văn bản.",
+      "id": "TV-L1-D-016",
+      "sourceUnitId": "CT18-U016",
+      "codes": {
+        "P": null,
+        "A": null,
+        "T": 2
+      },
+      "reasons": {
+        "P": "Chưa đủ căn cứ tường minh trong đơn vị để gán mức; không suy từ lớp.",
+        "A": "Chưa đủ căn cứ tường minh trong đơn vị để gán mức; không suy từ lớp.",
+        "T": "Yêu cầu lựa chọn, sắp xếp, khái quát hoặc trình bày lại thông tin theo mục đích xác định."
+      }
+    },
+    {
+      "grade": 1,
+      "skill": "Đọc",
+      "section": "ĐỌC HIỂU · Văn bản thông tin · Đọc hiểu hình thức",
+      "context": "",
+      "page": 19,
+      "printedPage": 19,
+      "pageEnd": 19,
+      "sourceId": "CT-NV-2018",
+      "text": "Hiểu nghĩa của một số tín hiệu đơn giản, gần gũi với học sinh.",
+      "id": "TV-L1-D-017",
+      "sourceUnitId": "CT18-U017",
+      "codes": {
+        "P": null,
+        "A": null,
+        "T": 1
+      },
+      "reasons": {
+        "P": "Chưa đủ căn cứ tường minh trong đơn vị để gán mức; không suy từ lớp.",
+        "A": "Chưa đủ căn cứ tường minh trong đơn vị để gán mức; không suy từ lớp.",
+        "T": "Yêu cầu nhận biết, trả lời, tái hiện hoặc điền thông tin trực tiếp; chưa nêu thao tác tạo ý/lập luận cao hơn."
+      }
+    },
+    {
+      "grade": 1,
+      "skill": "Đọc",
+      "section": "ĐỌC HIỂU · Văn bản thông tin · Đọc mở rộng",
+      "context": "",
+      "page": 20,
+      "printedPage": 20,
+      "pageEnd": 20,
+      "sourceId": "CT-NV-2018",
+      "text": "Trong 1 năm học, đọc tối thiểu 5 văn bản thông tin có kiểu văn bản và độ dài tương đương với các văn bản đã học.",
+      "id": "TV-L1-D-018",
+      "sourceUnitId": "CT18-U018",
+      "codes": {
+        "P": null,
+        "A": null,
+        "T": null
+      },
+      "reasons": {
+        "P": "Yêu cầu số lượng đọc/thuộc và tương đương ngữ liệu; cần ngữ cảnh ngữ liệu để đo cấu trúc, không suy mức từ lớp hoặc số văn bản.",
+        "A": "Chưa đủ căn cứ tường minh trong đơn vị để gán mức; không suy từ lớp.",
+        "T": "Không áp dụng hoặc chưa đủ căn cứ: trọng tâm là kỹ thuật đọc/viết hay số lượng đọc, chưa mô tả đầu ra thông tin cần mã hóa."
+      }
+    },
+    {
+      "grade": 1,
+      "skill": "Viết",
+      "section": "KĨ THUẬT VIẾT",
+      "context": "",
+      "page": 20,
+      "printedPage": 20,
+      "pageEnd": 20,
+      "sourceId": "CT-NV-2018",
+      "text": "Biết ngồi viết đúng tư thế: ngồi thẳng lưng; hai chân đặt vuông góc với mặt đất; một tay úp đặt lên góc vở, một tay cầm bút; không tì ngực vào mép bàn; khoảng cách giữa mắt và vở khoảng 25cm; cầm bút bằng ba ngón tay (ngón cái, ngón trỏ, ngón giữa).",
+      "id": "TV-L1-V-001",
+      "sourceUnitId": "CT18-U019",
+      "codes": {
+        "P": null,
+        "A": null,
+        "T": null
+      },
+      "reasons": {
+        "P": "Không áp dụng thang cấu trúc văn bản cho yêu cầu kỹ thuật chữ viết/chính tả; dung lượng không tự chứng minh mức phức tạp.",
+        "A": "Chưa đủ căn cứ tường minh trong đơn vị để gán mức; không suy từ lớp.",
+        "T": "Không áp dụng hoặc chưa đủ căn cứ: trọng tâm là kỹ thuật đọc/viết hay số lượng đọc, chưa mô tả đầu ra thông tin cần mã hóa."
+      }
+    },
+    {
+      "grade": 1,
+      "skill": "Viết",
+      "section": "KĨ THUẬT VIẾT",
+      "context": "",
+      "page": 20,
+      "printedPage": 20,
+      "pageEnd": 20,
+      "sourceId": "CT-NV-2018",
+      "text": "Viết đúng chữ viết thường, chữ số (từ 0 đến 9); biết viết chữ hoa.",
+      "id": "TV-L1-V-002",
+      "sourceUnitId": "CT18-U020",
+      "codes": {
+        "P": null,
+        "A": null,
+        "T": null
+      },
+      "reasons": {
+        "P": "Không áp dụng thang cấu trúc văn bản cho yêu cầu kỹ thuật chữ viết/chính tả; dung lượng không tự chứng minh mức phức tạp.",
+        "A": "Chưa đủ căn cứ tường minh trong đơn vị để gán mức; không suy từ lớp.",
+        "T": "Không áp dụng hoặc chưa đủ căn cứ: trọng tâm là kỹ thuật đọc/viết hay số lượng đọc, chưa mô tả đầu ra thông tin cần mã hóa."
+      }
+    },
+    {
+      "grade": 1,
+      "skill": "Viết",
+      "section": "KĨ THUẬT VIẾT",
+      "context": "",
+      "page": 20,
+      "printedPage": 20,
+      "pageEnd": 20,
+      "sourceId": "CT-NV-2018",
+      "text": "Đặt dấu thanh đúng vị trí. Viết đúng quy tắc các tiếng mở đầu bằng các chữ c, k, g, gh, ng, ngh.",
+      "id": "TV-L1-V-003",
+      "sourceUnitId": "CT18-U021",
+      "codes": {
+        "P": null,
+        "A": null,
+        "T": null
+      },
+      "reasons": {
+        "P": "Không áp dụng thang cấu trúc văn bản cho yêu cầu kỹ thuật chữ viết/chính tả; dung lượng không tự chứng minh mức phức tạp.",
+        "A": "Chưa đủ căn cứ tường minh trong đơn vị để gán mức; không suy từ lớp.",
+        "T": "Không áp dụng hoặc chưa đủ căn cứ: trọng tâm là kỹ thuật đọc/viết hay số lượng đọc, chưa mô tả đầu ra thông tin cần mã hóa."
+      }
+    },
+    {
+      "grade": 1,
+      "skill": "Viết",
+      "section": "KĨ THUẬT VIẾT",
+      "context": "",
+      "page": 20,
+      "printedPage": 20,
+      "pageEnd": 20,
+      "sourceId": "CT-NV-2018",
+      "text": "Viết đúng chính tả đoạn thơ, đoạn văn có độ dài khoảng 30 – 35 chữ theo các hình thức nhìn – viết (tập chép), nghe – viết. Tốc độ viết khoảng 30 – 35 chữ trong 15 phút.",
+      "id": "TV-L1-V-004",
+      "sourceUnitId": "CT18-U022",
+      "codes": {
+        "P": null,
+        "A": null,
+        "T": null
+      },
+      "reasons": {
+        "P": "Không áp dụng thang cấu trúc văn bản cho yêu cầu kỹ thuật chữ viết/chính tả; dung lượng không tự chứng minh mức phức tạp.",
+        "A": "Chưa đủ căn cứ tường minh trong đơn vị để gán mức; không suy từ lớp.",
+        "T": "Không áp dụng hoặc chưa đủ căn cứ: trọng tâm là kỹ thuật đọc/viết hay số lượng đọc, chưa mô tả đầu ra thông tin cần mã hóa."
+      }
+    },
+    {
+      "grade": 1,
+      "skill": "Viết",
+      "section": "VIẾT CÂU, ĐOẠN VĂN NGẮN · Quy trình viết",
+      "context": "",
+      "page": 20,
+      "printedPage": 20,
+      "pageEnd": 20,
+      "sourceId": "CT-NV-2018",
+      "text": "Bước đầu trả lời được những câu hỏi như: Viết về ai? Viết về cái gì, việc gì?",
+      "id": "TV-L1-V-005",
+      "sourceUnitId": "CT18-U023",
+      "codes": {
+        "P": null,
+        "A": null,
+        "T": 1
+      },
+      "reasons": {
+        "P": "Chưa đủ căn cứ tường minh trong đơn vị để gán mức; không suy từ lớp.",
+        "A": "Chưa đủ căn cứ tường minh trong đơn vị để gán mức; không suy từ lớp.",
+        "T": "Yêu cầu nhận biết, trả lời, tái hiện hoặc điền thông tin trực tiếp; chưa nêu thao tác tạo ý/lập luận cao hơn."
+      }
+    },
+    {
+      "grade": 1,
+      "skill": "Viết",
+      "section": "VIẾT CÂU, ĐOẠN VĂN NGẮN · Thực hành viết",
+      "context": "",
+      "page": 20,
+      "printedPage": 20,
+      "pageEnd": 20,
+      "sourceId": "CT-NV-2018",
+      "text": "Điền được phần thông tin còn trống, viết được câu trả lời, viết câu dưới tranh phù hợp với nội dung câu chuyện đã đọc hoặc đã nghe.",
+      "id": "TV-L1-V-006",
+      "sourceUnitId": "CT18-U024",
+      "codes": {
+        "P": 1,
+        "A": null,
+        "T": 1
+      },
+      "reasons": {
+        "P": "Nêu rõ câu/đơn vị ngắn hoặc văn bản đơn giản trong yêu cầu.",
+        "A": "Chưa đủ căn cứ tường minh trong đơn vị để gán mức; không suy từ lớp.",
+        "T": "Yêu cầu nhận biết, trả lời, tái hiện hoặc điền thông tin trực tiếp; chưa nêu thao tác tạo ý/lập luận cao hơn."
+      }
+    },
+    {
+      "grade": 1,
+      "skill": "Viết",
+      "section": "VIẾT CÂU, ĐOẠN VĂN NGẮN · Thực hành viết",
+      "context": "",
+      "page": 20,
+      "printedPage": 20,
+      "pageEnd": 20,
+      "sourceId": "CT-NV-2018",
+      "text": "Điền được vào phần thông tin còn trống, viết câu nói về hình dáng hoặc hoạt động của nhân vật dưới tranh trong câu chuyện đã học dựa trên gợi ý.",
+      "id": "TV-L1-V-007",
+      "sourceUnitId": "CT18-U025",
+      "codes": {
+        "P": 1,
+        "A": 1,
+        "T": 1
+      },
+      "reasons": {
+        "P": "Nêu rõ câu/đơn vị ngắn hoặc văn bản đơn giản trong yêu cầu.",
+        "A": "Có mẫu, gợi ý, khung hoặc trợ giúp được nêu trực tiếp trong đơn vị.",
+        "T": "Yêu cầu nhận biết, trả lời, tái hiện hoặc điền thông tin trực tiếp; chưa nêu thao tác tạo ý/lập luận cao hơn."
+      }
+    },
+    {
+      "grade": 1,
+      "skill": "Viết",
+      "section": "VIẾT CÂU, ĐOẠN VĂN NGẮN · Thực hành viết",
+      "context": "",
+      "page": 20,
+      "printedPage": 20,
+      "pageEnd": 21,
+      "sourceId": "CT-NV-2018",
+      "text": "Điền được phần thông tin còn trống, viết câu trả lời hoặc viết lại câu đã nói để giới thiệu bản thân dựa trên gợi ý.",
+      "id": "TV-L1-V-008",
+      "sourceUnitId": "CT18-U026",
+      "codes": {
+        "P": 1,
+        "A": 1,
+        "T": 2
+      },
+      "reasons": {
+        "P": "Nêu rõ câu/đơn vị ngắn hoặc văn bản đơn giản trong yêu cầu.",
+        "A": "Có mẫu, gợi ý, khung hoặc trợ giúp được nêu trực tiếp trong đơn vị.",
+        "T": "Yêu cầu lựa chọn, sắp xếp, khái quát hoặc trình bày lại thông tin theo mục đích xác định."
+      }
+    },
+    {
+      "grade": 1,
+      "skill": "Nói",
+      "section": "Nói và Nghe · Nói",
+      "context": "",
+      "page": 21,
+      "printedPage": 21,
+      "pageEnd": 21,
+      "sourceId": "CT-NV-2018",
+      "text": "Nói rõ ràng, thành câu. Biết nhìn vào người nghe khi nói.",
+      "id": "TV-L1-N-001",
+      "sourceUnitId": "CT18-U027",
+      "codes": {
+        "P": 1,
+        "A": null,
+        "T": null
+      },
+      "reasons": {
+        "P": "Nêu rõ câu/đơn vị ngắn hoặc văn bản đơn giản trong yêu cầu.",
+        "A": "Chưa đủ căn cứ tường minh trong đơn vị để gán mức; không suy từ lớp.",
+        "T": "Không áp dụng hoặc chưa đủ căn cứ: yêu cầu chủ yếu về thái độ, nghi thức, lượt lời hay phương tiện biểu đạt; không tự suy mức tạo lập."
+      }
+    },
+    {
+      "grade": 1,
+      "skill": "Nói",
+      "section": "Nói và Nghe · Nói",
+      "context": "",
+      "page": 21,
+      "printedPage": 21,
+      "pageEnd": 21,
+      "sourceId": "CT-NV-2018",
+      "text": "Đặt được câu hỏi đơn giản và trả lời đúng vào nội dung câu hỏi.",
+      "id": "TV-L1-N-002",
+      "sourceUnitId": "CT18-U028",
+      "codes": {
+        "P": 1,
+        "A": null,
+        "T": 1
+      },
+      "reasons": {
+        "P": "Đối tượng được nêu rõ ngắn/đơn giản; không nâng mức chỉ vì có từ \"đoạn văn\" khi chưa có quan hệ cấu trúc cao hơn.",
+        "A": "Chưa đủ căn cứ tường minh trong đơn vị để gán mức; không suy từ lớp.",
+        "T": "Yêu cầu nhận biết, trả lời, tái hiện hoặc điền thông tin trực tiếp; chưa nêu thao tác tạo ý/lập luận cao hơn."
+      }
+    },
+    {
+      "grade": 1,
+      "skill": "Nói",
+      "section": "Nói và Nghe · Nói",
+      "context": "",
+      "page": 21,
+      "printedPage": 21,
+      "pageEnd": 21,
+      "sourceId": "CT-NV-2018",
+      "text": "Nói và đáp lại được lời chào hỏi, xin phép, cảm ơn, xin lỗi, phù hợp với đối tượng người nghe.",
+      "id": "TV-L1-N-003",
+      "sourceUnitId": "CT18-U029",
+      "codes": {
+        "P": null,
+        "A": null,
+        "T": 1
+      },
+      "reasons": {
+        "P": "Chưa đủ căn cứ tường minh trong đơn vị để gán mức; không suy từ lớp.",
+        "A": "Chưa đủ căn cứ tường minh trong đơn vị để gán mức; không suy từ lớp.",
+        "T": "Yêu cầu nhận biết, trả lời, tái hiện hoặc điền thông tin trực tiếp; chưa nêu thao tác tạo ý/lập luận cao hơn."
+      }
+    },
+    {
+      "grade": 1,
+      "skill": "Nói",
+      "section": "Nói và Nghe · Nói",
+      "context": "",
+      "page": 21,
+      "printedPage": 21,
+      "pageEnd": 21,
+      "sourceId": "CT-NV-2018",
+      "text": "Biết giới thiệu ngắn về bản thân, gia đình, đồ vật yêu thích dựa trên gợi ý.",
+      "id": "TV-L1-N-004",
+      "sourceUnitId": "CT18-U030",
+      "codes": {
+        "P": null,
+        "A": 1,
+        "T": 2
+      },
+      "reasons": {
+        "P": "Chưa đủ căn cứ tường minh trong đơn vị để gán mức; không suy từ lớp.",
+        "A": "Có mẫu, gợi ý, khung hoặc trợ giúp được nêu trực tiếp trong đơn vị.",
+        "T": "Yêu cầu lựa chọn, sắp xếp, khái quát hoặc trình bày lại thông tin theo mục đích xác định."
+      }
+    },
+    {
+      "grade": 1,
+      "skill": "Nói",
+      "section": "Nói và Nghe · Nói",
+      "context": "",
+      "page": 21,
+      "printedPage": 21,
+      "pageEnd": 21,
+      "sourceId": "CT-NV-2018",
+      "text": "Kể lại được một đoạn hoặc cả câu chuyện đơn giản đã đọc, xem hoặc nghe (dựa vào các tranh minh hoạ và lời gợi ý dưới tranh).",
+      "id": "TV-L1-N-005",
+      "sourceUnitId": "CT18-U031",
+      "codes": {
+        "P": 1,
+        "A": 1,
+        "T": 1
+      },
+      "reasons": {
+        "P": "Đối tượng được nêu rõ ngắn/đơn giản; không nâng mức chỉ vì có từ \"đoạn văn\" khi chưa có quan hệ cấu trúc cao hơn.",
+        "A": "Có mẫu, gợi ý, khung hoặc trợ giúp được nêu trực tiếp trong đơn vị.",
+        "T": "Yêu cầu nhận biết, trả lời, tái hiện hoặc điền thông tin trực tiếp; chưa nêu thao tác tạo ý/lập luận cao hơn."
+      }
+    },
+    {
+      "grade": 1,
+      "skill": "Nghe",
+      "section": "Nói và Nghe · Nghe",
+      "context": "",
+      "page": 21,
+      "printedPage": 21,
+      "pageEnd": 21,
+      "sourceId": "CT-NV-2018",
+      "text": "Có thói quen và thái độ chú ý nghe người khác nói (nhìn vào người nói, có tư thế nghe phù hợp). Đặt một vài câu hỏi để hỏi lại những điều chưa rõ.",
+      "id": "TV-L1-NG-001",
+      "sourceUnitId": "CT18-U032",
+      "codes": {
+        "P": null,
+        "A": null,
+        "T": 2
+      },
+      "reasons": {
+        "P": "Chưa đủ căn cứ tường minh trong đơn vị để gán mức; không suy từ lớp.",
+        "A": "Chưa đủ căn cứ tường minh trong đơn vị để gán mức; không suy từ lớp.",
+        "T": "Tạo câu hỏi để làm rõ thông tin đã nghe; mã lựa chọn/diễn đạt thông tin, chưa đủ căn cứ lập luận mới."
+      }
+    },
+    {
+      "grade": 1,
+      "skill": "Nghe",
+      "section": "Nói và Nghe · Nghe",
+      "context": "",
+      "page": 21,
+      "printedPage": 21,
+      "pageEnd": 21,
+      "sourceId": "CT-NV-2018",
+      "text": "Nghe hiểu các thông báo, hướng dẫn, yêu cầu, nội quy trong lớp học.",
+      "id": "TV-L1-NG-002",
+      "sourceUnitId": "CT18-U033",
+      "codes": {
+        "P": null,
+        "A": null,
+        "T": 1
+      },
+      "reasons": {
+        "P": "Chưa đủ căn cứ tường minh trong đơn vị để gán mức; không suy từ lớp.",
+        "A": "Chưa đủ căn cứ tường minh trong đơn vị để gán mức; không suy từ lớp.",
+        "T": "Yêu cầu nhận biết, trả lời, tái hiện hoặc điền thông tin trực tiếp; chưa nêu thao tác tạo ý/lập luận cao hơn."
+      }
+    },
+    {
+      "grade": 1,
+      "skill": "Nghe",
+      "section": "Nói và Nghe · Nghe",
+      "context": "",
+      "page": 21,
+      "printedPage": 21,
+      "pageEnd": 21,
+      "sourceId": "CT-NV-2018",
+      "text": "Nghe một câu chuyện và trả lời được các câu hỏi: Ai? Cái gì? Khi nào? Ở đâu?",
+      "id": "TV-L1-NG-003",
+      "sourceUnitId": "CT18-U034",
+      "codes": {
+        "P": null,
+        "A": null,
+        "T": 1
+      },
+      "reasons": {
+        "P": "Chưa đủ căn cứ tường minh trong đơn vị để gán mức; không suy từ lớp.",
+        "A": "Chưa đủ căn cứ tường minh trong đơn vị để gán mức; không suy từ lớp.",
+        "T": "Yêu cầu nhận biết, trả lời, tái hiện hoặc điền thông tin trực tiếp; chưa nêu thao tác tạo ý/lập luận cao hơn."
+      }
+    },
+    {
+      "grade": 1,
+      "skill": "Nói",
+      "section": "Nói và Nghe · Nói nghe tương tác",
+      "context": "Yêu cầu trong mục Nói nghe tương tác; gắn kỹ năng chính theo hành vi. Có thể bao gồm cả nghe và nói; không nhân bản để tránh đếm trùng.",
+      "page": 21,
+      "printedPage": 21,
+      "pageEnd": 21,
+      "sourceId": "CT-NV-2018",
+      "text": "Biết đưa tay xin phát biểu, chờ đến lượt được phát biểu.",
+      "id": "TV-L1-N-006",
+      "sourceUnitId": "CT18-U035",
+      "codes": {
+        "P": null,
+        "A": null,
+        "T": null
+      },
+      "reasons": {
+        "P": "Chưa đủ căn cứ tường minh trong đơn vị để gán mức; không suy từ lớp.",
+        "A": "Chưa đủ căn cứ tường minh trong đơn vị để gán mức; không suy từ lớp.",
+        "T": "Không áp dụng hoặc chưa đủ căn cứ: yêu cầu chủ yếu về thái độ, nghi thức, lượt lời hay phương tiện biểu đạt; không tự suy mức tạo lập."
+      }
+    },
+    {
+      "grade": 1,
+      "skill": "Nói",
+      "section": "Nói và Nghe · Nói nghe tương tác",
+      "context": "Yêu cầu trong mục Nói nghe tương tác; gắn kỹ năng chính theo hành vi. Có thể bao gồm cả nghe và nói; không nhân bản để tránh đếm trùng.",
+      "page": 21,
+      "printedPage": 21,
+      "pageEnd": 21,
+      "sourceId": "CT-NV-2018",
+      "text": "Biết trao đổi trong nhóm để chia sẻ những ý nghĩ và thông tin đơn giản",
+      "id": "TV-L1-N-007",
+      "sourceUnitId": "CT18-U036",
+      "codes": {
+        "P": 1,
+        "A": null,
+        "T": null
+      },
+      "reasons": {
+        "P": "Nêu rõ câu/đơn vị ngắn hoặc văn bản đơn giản trong yêu cầu.",
+        "A": "Chưa đủ căn cứ tường minh trong đơn vị để gán mức; không suy từ lớp.",
+        "T": "Không áp dụng hoặc chưa đủ căn cứ: yêu cầu chủ yếu về thái độ, nghi thức, lượt lời hay phương tiện biểu đạt; không tự suy mức tạo lập."
+      }
+    },
+    {
+      "grade": 2,
+      "skill": "Đọc",
+      "section": "KĨ THUẬT ĐỌC",
+      "context": "",
+      "page": 22,
+      "printedPage": 22,
+      "pageEnd": 22,
+      "sourceId": "CT-NV-2018",
+      "text": "Đọc đúng các tiếng (bao gồm cả một số tiếng có vần khó, ít dùng). Thuộc bảng chữ cái tiếng Việt; biết phân biệt tên chữ cái (a, bê, xê,...) và âm (a, bờ, cờ,...) mà chữ cái và con chữ biểu hiện.",
+      "id": "TV-L2-D-001",
+      "sourceUnitId": "CT18-U037",
+      "codes": {
+        "P": null,
+        "A": null,
+        "T": null
+      },
+      "reasons": {
+        "P": "Chưa đủ căn cứ tường minh trong đơn vị để gán mức; không suy từ lớp.",
+        "A": "Chưa đủ căn cứ tường minh trong đơn vị để gán mức; không suy từ lớp.",
+        "T": "Không áp dụng hoặc chưa đủ căn cứ: trọng tâm là kỹ thuật đọc/viết hay số lượng đọc, chưa mô tả đầu ra thông tin cần mã hóa."
+      }
+    },
+    {
+      "grade": 2,
+      "skill": "Đọc",
+      "section": "KĨ THUẬT ĐỌC",
+      "context": "",
+      "page": 22,
+      "printedPage": 22,
+      "pageEnd": 22,
+      "sourceId": "CT-NV-2018",
+      "text": "Đọc đúng và rõ ràng các đoạn văn, câu chuyện, bài thơ, văn bản thông tin ngắn. Tốc độ đọc khoảng 60 – 70 tiếng trong 1 phút. Biết ngắt hơi ở chỗ có dấu câu, chỗ ngắt nhịp thơ.",
+      "id": "TV-L2-D-002",
+      "sourceUnitId": "CT18-U038",
+      "codes": {
+        "P": 2,
+        "A": null,
+        "T": null
+      },
+      "reasons": {
+        "P": "Nêu rõ đoạn hoặc dạng văn bản có cách tổ chức quen thuộc; chưa có căn cứ nhiều phần/tầng để gán mức cao hơn.",
+        "A": "Chưa đủ căn cứ tường minh trong đơn vị để gán mức; không suy từ lớp.",
+        "T": "Không áp dụng hoặc chưa đủ căn cứ: trọng tâm là kỹ thuật đọc/viết hay số lượng đọc, chưa mô tả đầu ra thông tin cần mã hóa."
+      }
+    },
+    {
+      "grade": 2,
+      "skill": "Đọc",
+      "section": "KĨ THUẬT ĐỌC",
+      "context": "",
+      "page": 22,
+      "printedPage": 22,
+      "pageEnd": 22,
+      "sourceId": "CT-NV-2018",
+      "text": "Bước đầu phân biệt được lời nhân vật trong đối thoại và lời người kể chuyện để đọc với ngữ điệu phù hợp.",
+      "id": "TV-L2-D-003",
+      "sourceUnitId": "CT18-U039",
+      "codes": {
+        "P": null,
+        "A": null,
+        "T": null
+      },
+      "reasons": {
+        "P": "Chưa đủ căn cứ tường minh trong đơn vị để gán mức; không suy từ lớp.",
+        "A": "Chưa đủ căn cứ tường minh trong đơn vị để gán mức; không suy từ lớp.",
+        "T": "Không áp dụng hoặc chưa đủ căn cứ: trọng tâm là kỹ thuật đọc/viết hay số lượng đọc, chưa mô tả đầu ra thông tin cần mã hóa."
+      }
+    },
+    {
+      "grade": 2,
+      "skill": "Đọc",
+      "section": "KĨ THUẬT ĐỌC",
+      "context": "",
+      "page": 22,
+      "printedPage": 22,
+      "pageEnd": 22,
+      "sourceId": "CT-NV-2018",
+      "text": "Biết đọc thầm.",
+      "id": "TV-L2-D-004",
+      "sourceUnitId": "CT18-U040",
+      "codes": {
+        "P": null,
+        "A": null,
+        "T": null
+      },
+      "reasons": {
+        "P": "Chưa đủ căn cứ tường minh trong đơn vị để gán mức; không suy từ lớp.",
+        "A": "Chưa đủ căn cứ tường minh trong đơn vị để gán mức; không suy từ lớp.",
+        "T": "Không áp dụng hoặc chưa đủ căn cứ: trọng tâm là kỹ thuật đọc/viết hay số lượng đọc, chưa mô tả đầu ra thông tin cần mã hóa."
+      }
+    },
+    {
+      "grade": 2,
+      "skill": "Đọc",
+      "section": "KĨ THUẬT ĐỌC",
+      "context": "",
+      "page": 22,
+      "printedPage": 22,
+      "pageEnd": 22,
+      "sourceId": "CT-NV-2018",
+      "text": "Nhận biết được thông tin trên bìa sách: tranh minh hoạ, tên sách, tên tác giả, nhà xuất bản.",
+      "id": "TV-L2-D-005",
+      "sourceUnitId": "CT18-U041",
+      "codes": {
+        "P": null,
+        "A": null,
+        "T": 1
+      },
+      "reasons": {
+        "P": "Chưa đủ căn cứ tường minh trong đơn vị để gán mức; không suy từ lớp.",
+        "A": "Chưa đủ căn cứ tường minh trong đơn vị để gán mức; không suy từ lớp.",
+        "T": "Yêu cầu nhận biết hoặc tra cứu thông tin trực tiếp, chưa nêu phát triển ý."
+      }
+    },
+    {
+      "grade": 2,
+      "skill": "Đọc",
+      "section": "KĨ THUẬT ĐỌC",
+      "context": "",
+      "page": 22,
+      "printedPage": 22,
+      "pageEnd": 22,
+      "sourceId": "CT-NV-2018",
+      "text": "Điền được những thông tin quan trọng vào phiếu đọc sách.",
+      "id": "TV-L2-D-006",
+      "sourceUnitId": "CT18-U042",
+      "codes": {
+        "P": null,
+        "A": null,
+        "T": 2
+      },
+      "reasons": {
+        "P": "Chưa đủ căn cứ tường minh trong đơn vị để gán mức; không suy từ lớp.",
+        "A": "Chưa đủ căn cứ tường minh trong đơn vị để gán mức; không suy từ lớp.",
+        "T": "Yêu cầu chọn và ghi lại thông tin quan trọng, vượt sao chép đơn thuần."
+      }
+    },
+    {
+      "grade": 2,
+      "skill": "Đọc",
+      "section": "ĐỌC HIỂU · Văn bản văn học · Đọc hiểu nội dung",
+      "context": "",
+      "page": 22,
+      "printedPage": 22,
+      "pageEnd": 22,
+      "sourceId": "CT-NV-2018",
+      "text": "Biết nêu và trả lời câu hỏi về một số chi tiết nội dung trong văn bản như: Ai? Cái gì? Làm gì? Khi nào? Ở đâu? Như thế nào? Vì sao?",
+      "id": "TV-L2-D-007",
+      "sourceUnitId": "CT18-U043",
+      "codes": {
+        "P": null,
+        "A": null,
+        "T": 1
+      },
+      "reasons": {
+        "P": "Chưa đủ căn cứ tường minh trong đơn vị để gán mức; không suy từ lớp.",
+        "A": "Chưa đủ căn cứ tường minh trong đơn vị để gán mức; không suy từ lớp.",
+        "T": "Yêu cầu nhận biết, trả lời, tái hiện hoặc điền thông tin trực tiếp; chưa nêu thao tác tạo ý/lập luận cao hơn."
+      }
+    },
+    {
+      "grade": 2,
+      "skill": "Đọc",
+      "section": "ĐỌC HIỂU · Văn bản văn học · Đọc hiểu nội dung",
+      "context": "",
+      "page": 23,
+      "printedPage": 23,
+      "pageEnd": 23,
+      "sourceId": "CT-NV-2018",
+      "text": "Hiểu điều tác giả muốn nói qua văn bản đơn giản dựa vào gợi ý.",
+      "id": "TV-L2-D-008",
+      "sourceUnitId": "CT18-U044",
+      "codes": {
+        "P": 1,
+        "A": 1,
+        "T": 1
+      },
+      "reasons": {
+        "P": "Đối tượng được nêu rõ ngắn/đơn giản; không nâng mức chỉ vì có từ \"đoạn văn\" khi chưa có quan hệ cấu trúc cao hơn.",
+        "A": "Có mẫu, gợi ý, khung hoặc trợ giúp được nêu trực tiếp trong đơn vị.",
+        "T": "Yêu cầu nhận biết, trả lời, tái hiện hoặc điền thông tin trực tiếp; chưa nêu thao tác tạo ý/lập luận cao hơn."
+      }
+    },
+    {
+      "grade": 2,
+      "skill": "Đọc",
+      "section": "ĐỌC HIỂU · Văn bản văn học · Đọc hiểu hình thức",
+      "context": "",
+      "page": 23,
+      "printedPage": 23,
+      "pageEnd": 23,
+      "sourceId": "CT-NV-2018",
+      "text": "Nhận biết được địa điểm, thời gian, các sự việc chính của câu chuyện.",
+      "id": "TV-L2-D-009",
+      "sourceUnitId": "CT18-U045",
+      "codes": {
+        "P": null,
+        "A": null,
+        "T": 1
+      },
+      "reasons": {
+        "P": "Chưa đủ căn cứ tường minh trong đơn vị để gán mức; không suy từ lớp.",
+        "A": "Chưa đủ căn cứ tường minh trong đơn vị để gán mức; không suy từ lớp.",
+        "T": "Yêu cầu nhận biết, trả lời, tái hiện hoặc điền thông tin trực tiếp; chưa nêu thao tác tạo ý/lập luận cao hơn."
+      }
+    },
+    {
+      "grade": 2,
+      "skill": "Đọc",
+      "section": "ĐỌC HIỂU · Văn bản văn học · Đọc hiểu hình thức",
+      "context": "",
+      "page": 23,
+      "printedPage": 23,
+      "pageEnd": 23,
+      "sourceId": "CT-NV-2018",
+      "text": "Nhận biết được hình dáng, điệu bộ, hành động của nhân vật qua ngôn ngữ và hình ảnh.",
+      "id": "TV-L2-D-010",
+      "sourceUnitId": "CT18-U046",
+      "codes": {
+        "P": null,
+        "A": null,
+        "T": 1
+      },
+      "reasons": {
+        "P": "Chưa đủ căn cứ tường minh trong đơn vị để gán mức; không suy từ lớp.",
+        "A": "Chưa đủ căn cứ tường minh trong đơn vị để gán mức; không suy từ lớp.",
+        "T": "Yêu cầu nhận biết, trả lời, tái hiện hoặc điền thông tin trực tiếp; chưa nêu thao tác tạo ý/lập luận cao hơn."
+      }
+    },
+    {
+      "grade": 2,
+      "skill": "Đọc",
+      "section": "ĐỌC HIỂU · Văn bản văn học · Đọc hiểu hình thức",
+      "context": "",
+      "page": 23,
+      "printedPage": 23,
+      "pageEnd": 23,
+      "sourceId": "CT-NV-2018",
+      "text": "Nhận biết được thái độ, tình cảm giữa các nhân vật thể hiện qua hành động, lời thoại.",
+      "id": "TV-L2-D-011",
+      "sourceUnitId": "CT18-U047",
+      "codes": {
+        "P": null,
+        "A": null,
+        "T": 3
+      },
+      "reasons": {
+        "P": "Chưa đủ căn cứ tường minh trong đơn vị để gán mức; không suy từ lớp.",
+        "A": "Chưa đủ căn cứ tường minh trong đơn vị để gán mức; không suy từ lớp.",
+        "T": "Yêu cầu phát triển ý, liên hệ, giải thích, diễn đạt cảm nhận hoặc ý kiến. Không suy chất lượng thực hiện của học sinh."
+      }
+    },
+    {
+      "grade": 2,
+      "skill": "Đọc",
+      "section": "ĐỌC HIỂU · Văn bản văn học · Đọc hiểu hình thức",
+      "context": "",
+      "page": 23,
+      "printedPage": 23,
+      "pageEnd": 23,
+      "sourceId": "CT-NV-2018",
+      "text": "Nhận biết được vần trong thơ.",
+      "id": "TV-L2-D-012",
+      "sourceUnitId": "CT18-U048",
+      "codes": {
+        "P": null,
+        "A": null,
+        "T": 1
+      },
+      "reasons": {
+        "P": "Chưa đủ căn cứ tường minh trong đơn vị để gán mức; không suy từ lớp.",
+        "A": "Chưa đủ căn cứ tường minh trong đơn vị để gán mức; không suy từ lớp.",
+        "T": "Yêu cầu nhận biết, trả lời, tái hiện hoặc điền thông tin trực tiếp; chưa nêu thao tác tạo ý/lập luận cao hơn."
+      }
+    },
+    {
+      "grade": 2,
+      "skill": "Đọc",
+      "section": "ĐỌC HIỂU · Văn bản văn học · Liên hệ, so sánh, kết nối",
+      "context": "",
+      "page": 23,
+      "printedPage": 23,
+      "pageEnd": 23,
+      "sourceId": "CT-NV-2018",
+      "text": "Nêu được nhân vật yêu thích nhất và giải thích được vì sao.",
+      "id": "TV-L2-D-013",
+      "sourceUnitId": "CT18-U049",
+      "codes": {
+        "P": null,
+        "A": null,
+        "T": 3
+      },
+      "reasons": {
+        "P": "Chưa đủ căn cứ tường minh trong đơn vị để gán mức; không suy từ lớp.",
+        "A": "Chưa đủ căn cứ tường minh trong đơn vị để gán mức; không suy từ lớp.",
+        "T": "Yêu cầu phát triển ý, liên hệ, giải thích, diễn đạt cảm nhận hoặc ý kiến. Không suy chất lượng thực hiện của học sinh."
+      }
+    },
+    {
+      "grade": 2,
+      "skill": "Đọc",
+      "section": "ĐỌC HIỂU · Văn bản văn học · Đọc mở rộng",
+      "context": "",
+      "page": 23,
+      "printedPage": 23,
+      "pageEnd": 23,
+      "sourceId": "CT-NV-2018",
+      "text": "Trong 1 năm học, đọc tối thiểu 35 văn bản văn học có thể loại và độ dài tương đương với các văn bản đã học.",
+      "id": "TV-L2-D-014",
+      "sourceUnitId": "CT18-U050",
+      "codes": {
+        "P": null,
+        "A": null,
+        "T": null
+      },
+      "reasons": {
+        "P": "Yêu cầu số lượng đọc/thuộc và tương đương ngữ liệu; cần ngữ cảnh ngữ liệu để đo cấu trúc, không suy mức từ lớp hoặc số văn bản.",
+        "A": "Chưa đủ căn cứ tường minh trong đơn vị để gán mức; không suy từ lớp.",
+        "T": "Không áp dụng hoặc chưa đủ căn cứ: trọng tâm là kỹ thuật đọc/viết hay số lượng đọc, chưa mô tả đầu ra thông tin cần mã hóa."
+      }
+    },
+    {
+      "grade": 2,
+      "skill": "Đọc",
+      "section": "ĐỌC HIỂU · Văn bản văn học · Đọc mở rộng",
+      "context": "",
+      "page": 23,
+      "printedPage": 23,
+      "pageEnd": 23,
+      "sourceId": "CT-NV-2018",
+      "text": "Thuộc lòng ít nhất 6 đoạn thơ, bài thơ hoặc đoạn văn đã học; mỗi đoạn thơ, bài thơ, đoạn văn có độ dài khoảng 30 – 45 chữ.",
+      "id": "TV-L2-D-015",
+      "sourceUnitId": "CT18-U051",
+      "codes": {
+        "P": null,
+        "A": null,
+        "T": null
+      },
+      "reasons": {
+        "P": "Yêu cầu số lượng đọc/thuộc và tương đương ngữ liệu; cần ngữ cảnh ngữ liệu để đo cấu trúc, không suy mức từ lớp hoặc số văn bản.",
+        "A": "Chưa đủ căn cứ tường minh trong đơn vị để gán mức; không suy từ lớp.",
+        "T": "Không áp dụng hoặc chưa đủ căn cứ: trọng tâm là kỹ thuật đọc/viết hay số lượng đọc, chưa mô tả đầu ra thông tin cần mã hóa."
+      }
+    },
+    {
+      "grade": 2,
+      "skill": "Đọc",
+      "section": "ĐỌC HIỂU · Văn bản thông tin · Đọc hiểu nội dung",
+      "context": "",
+      "page": 23,
+      "printedPage": 23,
+      "pageEnd": 23,
+      "sourceId": "CT-NV-2018",
+      "text": "Biết nêu và trả lời được câu hỏi về các chi tiết nổi bật của văn bản như: Ai? Cái gì? Làm gì? Khi nào? Ở đâu? Như thế nào? Vì sao?",
+      "id": "TV-L2-D-016",
+      "sourceUnitId": "CT18-U052",
+      "codes": {
+        "P": null,
+        "A": null,
+        "T": 1
+      },
+      "reasons": {
+        "P": "Chưa đủ căn cứ tường minh trong đơn vị để gán mức; không suy từ lớp.",
+        "A": "Chưa đủ căn cứ tường minh trong đơn vị để gán mức; không suy từ lớp.",
+        "T": "Yêu cầu nhận biết, trả lời, tái hiện hoặc điền thông tin trực tiếp; chưa nêu thao tác tạo ý/lập luận cao hơn."
+      }
+    },
+    {
+      "grade": 2,
+      "skill": "Đọc",
+      "section": "ĐỌC HIỂU · Văn bản thông tin · Đọc hiểu nội dung",
+      "context": "",
+      "page": 23,
+      "printedPage": 23,
+      "pageEnd": 23,
+      "sourceId": "CT-NV-2018",
+      "text": "Dựa vào gợi ý, trả lời được: Văn bản viết về cái gì và có những thông tin nào đáng chú ý dựa vào gợi ý.",
+      "id": "TV-L2-D-017",
+      "sourceUnitId": "CT18-U053",
+      "codes": {
+        "P": null,
+        "A": 1,
+        "T": 1
+      },
+      "reasons": {
+        "P": "Chưa đủ căn cứ tường minh trong đơn vị để gán mức; không suy từ lớp.",
+        "A": "Có mẫu, gợi ý, khung hoặc trợ giúp được nêu trực tiếp trong đơn vị.",
+        "T": "Yêu cầu nhận biết, trả lời, tái hiện hoặc điền thông tin trực tiếp; chưa nêu thao tác tạo ý/lập luận cao hơn."
+      }
+    },
+    {
+      "grade": 2,
+      "skill": "Đọc",
+      "section": "ĐỌC HIỂU · Văn bản thông tin · Đọc hiểu hình thức",
+      "context": "",
+      "page": 23,
+      "printedPage": 23,
+      "pageEnd": 24,
+      "sourceId": "CT-NV-2018",
+      "text": "Nhận biết được một số loại văn bản thông tin đơn giản, thông dụng qua đặc điểm của văn bản: mục lục sách, danh sách học sinh, thời khoá biểu, thời gian biểu, văn bản giới thiệu loài vật, đồ vật hoặc văn bản hướng dẫn thực hiện một hoạt động.",
+      "id": "TV-L2-D-018",
+      "sourceUnitId": "CT18-U054",
+      "codes": {
+        "P": 2,
+        "A": null,
+        "T": 2
+      },
+      "reasons": {
+        "P": "Nêu rõ đoạn hoặc dạng văn bản có cách tổ chức quen thuộc; chưa có căn cứ nhiều phần/tầng để gán mức cao hơn.",
+        "A": "Chưa đủ căn cứ tường minh trong đơn vị để gán mức; không suy từ lớp.",
+        "T": "Yêu cầu lựa chọn, sắp xếp, khái quát hoặc trình bày lại thông tin theo mục đích xác định."
+      }
+    },
+    {
+      "grade": 2,
+      "skill": "Đọc",
+      "section": "ĐỌC HIỂU · Văn bản thông tin · Đọc hiểu hình thức",
+      "context": "",
+      "page": 24,
+      "printedPage": 24,
+      "pageEnd": 24,
+      "sourceId": "CT-NV-2018",
+      "text": "Nhận biết được trình tự các sự việc, hiện tượng nêu trong văn bản.",
+      "id": "TV-L2-D-019",
+      "sourceUnitId": "CT18-U055",
+      "codes": {
+        "P": null,
+        "A": null,
+        "T": 2
+      },
+      "reasons": {
+        "P": "Chưa đủ căn cứ tường minh trong đơn vị để gán mức; không suy từ lớp.",
+        "A": "Chưa đủ căn cứ tường minh trong đơn vị để gán mức; không suy từ lớp.",
+        "T": "Yêu cầu lựa chọn, sắp xếp, khái quát hoặc trình bày lại thông tin theo mục đích xác định."
+      }
+    },
+    {
+      "grade": 2,
+      "skill": "Đọc",
+      "section": "ĐỌC HIỂU · Văn bản thông tin · Liên hệ, so sánh, kết nối",
+      "context": "",
+      "page": 24,
+      "printedPage": 24,
+      "pageEnd": 24,
+      "sourceId": "CT-NV-2018",
+      "text": "Nêu được các thông tin bổ ích đối với bản thân từ văn bản.",
+      "id": "TV-L2-D-020",
+      "sourceUnitId": "CT18-U056",
+      "codes": {
+        "P": null,
+        "A": null,
+        "T": null
+      },
+      "reasons": {
+        "P": "Chưa đủ căn cứ tường minh trong đơn vị để gán mức; không suy từ lớp.",
+        "A": "Chưa đủ căn cứ tường minh trong đơn vị để gán mức; không suy từ lớp.",
+        "T": "Không áp dụng hoặc chưa đủ căn cứ: yêu cầu chủ yếu về thái độ, nghi thức, lượt lời hay phương tiện biểu đạt; không tự suy mức tạo lập."
+      }
+    },
+    {
+      "grade": 2,
+      "skill": "Đọc",
+      "section": "ĐỌC HIỂU · Văn bản thông tin · Liên hệ, so sánh, kết nối",
+      "context": "",
+      "page": 24,
+      "printedPage": 24,
+      "pageEnd": 24,
+      "sourceId": "CT-NV-2018",
+      "text": "Nhận biết được thông tin cơ bản của văn bản thể hiện qua nhan đề, hình ảnh minh hoạ và chú thích hình ảnh.",
+      "id": "TV-L2-D-021",
+      "sourceUnitId": "CT18-U057",
+      "codes": {
+        "P": null,
+        "A": null,
+        "T": 1
+      },
+      "reasons": {
+        "P": "Chưa đủ căn cứ tường minh trong đơn vị để gán mức; không suy từ lớp.",
+        "A": "Chưa đủ căn cứ tường minh trong đơn vị để gán mức; không suy từ lớp.",
+        "T": "Yêu cầu nhận biết, trả lời, tái hiện hoặc điền thông tin trực tiếp; chưa nêu thao tác tạo ý/lập luận cao hơn."
+      }
+    },
+    {
+      "grade": 2,
+      "skill": "Đọc",
+      "section": "ĐỌC HIỂU · Văn bản thông tin · Đọc mở rộng",
+      "context": "",
+      "page": 24,
+      "printedPage": 24,
+      "pageEnd": 24,
+      "sourceId": "CT-NV-2018",
+      "text": "Trong 1 năm học, đọc tối thiểu 18 văn bản thông tin có kiểu văn bản và độ dài tương đương với các văn bản đã học.",
+      "id": "TV-L2-D-022",
+      "sourceUnitId": "CT18-U058",
+      "codes": {
+        "P": null,
+        "A": null,
+        "T": null
+      },
+      "reasons": {
+        "P": "Yêu cầu số lượng đọc/thuộc và tương đương ngữ liệu; cần ngữ cảnh ngữ liệu để đo cấu trúc, không suy mức từ lớp hoặc số văn bản.",
+        "A": "Chưa đủ căn cứ tường minh trong đơn vị để gán mức; không suy từ lớp.",
+        "T": "Không áp dụng hoặc chưa đủ căn cứ: trọng tâm là kỹ thuật đọc/viết hay số lượng đọc, chưa mô tả đầu ra thông tin cần mã hóa."
+      }
+    },
+    {
+      "grade": 2,
+      "skill": "Viết",
+      "section": "KĨ THUẬT VIẾT",
+      "context": "",
+      "page": 24,
+      "printedPage": 24,
+      "pageEnd": 24,
+      "sourceId": "CT-NV-2018",
+      "text": "Viết thành thạo chữ viết thường, viết đúng chữ viết hoa.",
+      "id": "TV-L2-V-001",
+      "sourceUnitId": "CT18-U059",
+      "codes": {
+        "P": null,
+        "A": null,
+        "T": null
+      },
+      "reasons": {
+        "P": "Không áp dụng thang cấu trúc văn bản cho yêu cầu kỹ thuật chữ viết/chính tả; dung lượng không tự chứng minh mức phức tạp.",
+        "A": "Chưa đủ căn cứ tường minh trong đơn vị để gán mức; không suy từ lớp.",
+        "T": "Không áp dụng hoặc chưa đủ căn cứ: trọng tâm là kỹ thuật đọc/viết hay số lượng đọc, chưa mô tả đầu ra thông tin cần mã hóa."
+      }
+    },
+    {
+      "grade": 2,
+      "skill": "Viết",
+      "section": "KĨ THUẬT VIẾT",
+      "context": "",
+      "page": 24,
+      "printedPage": 24,
+      "pageEnd": 24,
+      "sourceId": "CT-NV-2018",
+      "text": "Viết hoa chữ cái đầu câu, viết đúng tên người, tên địa lí phổ biến ở địa phương.",
+      "id": "TV-L2-V-002",
+      "sourceUnitId": "CT18-U060",
+      "codes": {
+        "P": null,
+        "A": null,
+        "T": null
+      },
+      "reasons": {
+        "P": "Không áp dụng thang cấu trúc văn bản cho yêu cầu kỹ thuật chữ viết/chính tả; dung lượng không tự chứng minh mức phức tạp.",
+        "A": "Chưa đủ căn cứ tường minh trong đơn vị để gán mức; không suy từ lớp.",
+        "T": "Không áp dụng hoặc chưa đủ căn cứ: trọng tâm là kỹ thuật đọc/viết hay số lượng đọc, chưa mô tả đầu ra thông tin cần mã hóa."
+      }
+    },
+    {
+      "grade": 2,
+      "skill": "Viết",
+      "section": "KĨ THUẬT VIẾT",
+      "context": "",
+      "page": 24,
+      "printedPage": 24,
+      "pageEnd": 24,
+      "sourceId": "CT-NV-2018",
+      "text": "Nghe – viết chính tả đoạn thơ, đoạn văn có độ dài khoảng 50 – 55 chữ, tốc độ khoảng 50 – 55 chữ trong 15 phút. Viết đúng một số từ dễ viết sai do đặc điểm phát âm địa phương.",
+      "id": "TV-L2-V-003",
+      "sourceUnitId": "CT18-U061",
+      "codes": {
+        "P": null,
+        "A": null,
+        "T": null
+      },
+      "reasons": {
+        "P": "Không áp dụng thang cấu trúc văn bản cho yêu cầu kỹ thuật chữ viết/chính tả; dung lượng không tự chứng minh mức phức tạp.",
+        "A": "Chưa đủ căn cứ tường minh trong đơn vị để gán mức; không suy từ lớp.",
+        "T": "Không áp dụng hoặc chưa đủ căn cứ: trọng tâm là kỹ thuật đọc/viết hay số lượng đọc, chưa mô tả đầu ra thông tin cần mã hóa."
+      }
+    },
+    {
+      "grade": 2,
+      "skill": "Viết",
+      "section": "KĨ THUẬT VIẾT",
+      "context": "",
+      "page": 24,
+      "printedPage": 24,
+      "pageEnd": 24,
+      "sourceId": "CT-NV-2018",
+      "text": "Trình bày bài viết sạch sẽ, đúng quy định.",
+      "id": "TV-L2-V-004",
+      "sourceUnitId": "CT18-U062",
+      "codes": {
+        "P": null,
+        "A": null,
+        "T": null
+      },
+      "reasons": {
+        "P": "Không áp dụng thang cấu trúc văn bản cho yêu cầu kỹ thuật chữ viết/chính tả; dung lượng không tự chứng minh mức phức tạp.",
+        "A": "Chưa đủ căn cứ tường minh trong đơn vị để gán mức; không suy từ lớp.",
+        "T": "Không áp dụng hoặc chưa đủ căn cứ: trọng tâm là kỹ thuật đọc/viết hay số lượng đọc, chưa mô tả đầu ra thông tin cần mã hóa."
+      }
+    },
+    {
+      "grade": 2,
+      "skill": "Viết",
+      "section": "VIẾT ĐOẠN VĂN NGẮN · Quy trình viết",
+      "context": "",
+      "page": 24,
+      "printedPage": 24,
+      "pageEnd": 25,
+      "sourceId": "CT-NV-2018",
+      "text": "Xác định được nội dung bằng cách trả lời câu hỏi: “Viết về cái gì?”; viết nháp; dựa vào hỗ trợ của giáo viên, chỉnh sửa được lỗi dấu kết thúc câu, cách viết hoa, cách dùng từ ngữ.",
+      "id": "TV-L2-V-005",
+      "sourceUnitId": "CT18-U063",
+      "codes": {
+        "P": null,
+        "A": 2,
+        "T": 1
+      },
+      "reasons": {
+        "P": "Chưa đủ căn cứ tường minh trong đơn vị để gán mức; không suy từ lớp.",
+        "A": "Quy trình nêu các bước và phần chỉnh sửa. Chưa đủ căn cứ để coi toàn bộ quá trình là tự chủ hoàn toàn.",
+        "T": "Yêu cầu nhận biết, trả lời, tái hiện hoặc điền thông tin trực tiếp; chưa nêu thao tác tạo ý/lập luận cao hơn."
+      }
+    },
+    {
+      "grade": 2,
+      "skill": "Viết",
+      "section": "VIẾT ĐOẠN VĂN NGẮN · Thực hành viết",
+      "context": "",
+      "page": 25,
+      "printedPage": 25,
+      "pageEnd": 25,
+      "sourceId": "CT-NV-2018",
+      "text": "Viết được 4 – 5 câu thuật lại một sự việc đã chứng kiến hoặc tham gia dựa vào gợi ý.",
+      "id": "TV-L2-V-006",
+      "sourceUnitId": "CT18-U064",
+      "codes": {
+        "P": null,
+        "A": 1,
+        "T": 3
+      },
+      "reasons": {
+        "P": "Chưa đủ căn cứ tường minh trong đơn vị để gán mức; không suy từ lớp.",
+        "A": "Có mẫu, gợi ý, khung hoặc trợ giúp được nêu trực tiếp trong đơn vị.",
+        "T": "Yêu cầu phát triển nội dung thành đoạn/bài hoặc chuỗi câu có chủ đề, vượt điền thông tin hoặc tái hiện ngắn."
+      }
+    },
+    {
+      "grade": 2,
+      "skill": "Viết",
+      "section": "VIẾT ĐOẠN VĂN NGẮN · Thực hành viết",
+      "context": "",
+      "page": 25,
+      "printedPage": 25,
+      "pageEnd": 25,
+      "sourceId": "CT-NV-2018",
+      "text": "Viết được 4 – 5 câu tả một đồ vật gần gũi, quen thuộc dựa vào gợi ý.",
+      "id": "TV-L2-V-007",
+      "sourceUnitId": "CT18-U065",
+      "codes": {
+        "P": null,
+        "A": 1,
+        "T": 3
+      },
+      "reasons": {
+        "P": "Chưa đủ căn cứ tường minh trong đơn vị để gán mức; không suy từ lớp.",
+        "A": "Có mẫu, gợi ý, khung hoặc trợ giúp được nêu trực tiếp trong đơn vị.",
+        "T": "Yêu cầu phát triển nội dung thành đoạn/bài hoặc chuỗi câu có chủ đề, vượt điền thông tin hoặc tái hiện ngắn."
+      }
+    },
+    {
+      "grade": 2,
+      "skill": "Viết",
+      "section": "VIẾT ĐOẠN VĂN NGẮN · Thực hành viết",
+      "context": "",
+      "page": 25,
+      "printedPage": 25,
+      "pageEnd": 25,
+      "sourceId": "CT-NV-2018",
+      "text": "Viết được 4 – 5 câu nói về tình cảm của mình đối với người thân hoặc sự việc dựa vào gợi ý.",
+      "id": "TV-L2-V-008",
+      "sourceUnitId": "CT18-U066",
+      "codes": {
+        "P": null,
+        "A": 1,
+        "T": 3
+      },
+      "reasons": {
+        "P": "Chưa đủ căn cứ tường minh trong đơn vị để gán mức; không suy từ lớp.",
+        "A": "Có mẫu, gợi ý, khung hoặc trợ giúp được nêu trực tiếp trong đơn vị.",
+        "T": "Yêu cầu phát triển ý, liên hệ, giải thích, diễn đạt cảm nhận hoặc ý kiến. Không suy chất lượng thực hiện của học sinh."
+      }
+    },
+    {
+      "grade": 2,
+      "skill": "Viết",
+      "section": "VIẾT ĐOẠN VĂN NGẮN · Thực hành viết",
+      "context": "",
+      "page": 25,
+      "printedPage": 25,
+      "pageEnd": 25,
+      "sourceId": "CT-NV-2018",
+      "text": "Viết được 4 – 5 câu giới thiệu về một đồ vật quen thuộc dựa vào gợi ý.",
+      "id": "TV-L2-V-009",
+      "sourceUnitId": "CT18-U067",
+      "codes": {
+        "P": null,
+        "A": 1,
+        "T": 3
+      },
+      "reasons": {
+        "P": "Chưa đủ căn cứ tường minh trong đơn vị để gán mức; không suy từ lớp.",
+        "A": "Có mẫu, gợi ý, khung hoặc trợ giúp được nêu trực tiếp trong đơn vị.",
+        "T": "Yêu cầu phát triển nội dung thành đoạn/bài hoặc chuỗi câu có chủ đề, vượt điền thông tin hoặc tái hiện ngắn."
+      }
+    },
+    {
+      "grade": 2,
+      "skill": "Viết",
+      "section": "VIẾT ĐOẠN VĂN NGẮN · Thực hành viết",
+      "context": "",
+      "page": 25,
+      "printedPage": 25,
+      "pageEnd": 25,
+      "sourceId": "CT-NV-2018",
+      "text": "Biết đặt tên cho một bức tranh.",
+      "id": "TV-L2-V-010",
+      "sourceUnitId": "CT18-U068",
+      "codes": {
+        "P": null,
+        "A": null,
+        "T": 1
+      },
+      "reasons": {
+        "P": "Chưa đủ căn cứ tường minh trong đơn vị để gán mức; không suy từ lớp.",
+        "A": "Chưa đủ căn cứ tường minh trong đơn vị để gán mức; không suy từ lớp.",
+        "T": "Yêu cầu nhận biết, trả lời, tái hiện hoặc điền thông tin trực tiếp; chưa nêu thao tác tạo ý/lập luận cao hơn."
+      }
+    },
+    {
+      "grade": 2,
+      "skill": "Viết",
+      "section": "VIẾT ĐOẠN VĂN NGẮN · Thực hành viết",
+      "context": "",
+      "page": 25,
+      "printedPage": 25,
+      "pageEnd": 25,
+      "sourceId": "CT-NV-2018",
+      "text": "Biết viết thời gian biểu, bưu thiếp, tin nhắn, lời cảm ơn, lời xin lỗi.",
+      "id": "TV-L2-V-011",
+      "sourceUnitId": "CT18-U069",
+      "codes": {
+        "P": 2,
+        "A": null,
+        "T": null
+      },
+      "reasons": {
+        "P": "Nêu rõ đoạn hoặc dạng văn bản có cách tổ chức quen thuộc; chưa có căn cứ nhiều phần/tầng để gán mức cao hơn.",
+        "A": "Chưa đủ căn cứ tường minh trong đơn vị để gán mức; không suy từ lớp.",
+        "T": "Không áp dụng hoặc chưa đủ căn cứ: yêu cầu chủ yếu về thái độ, nghi thức, lượt lời hay phương tiện biểu đạt; không tự suy mức tạo lập."
+      }
+    },
+    {
+      "grade": 2,
+      "skill": "Nói",
+      "section": "Nói và Nghe · Nói",
+      "context": "",
+      "page": 25,
+      "printedPage": 25,
+      "pageEnd": 25,
+      "sourceId": "CT-NV-2018",
+      "text": "Nói rõ ràng, có thói quen nhìn vào người nghe.",
+      "id": "TV-L2-N-001",
+      "sourceUnitId": "CT18-U070",
+      "codes": {
+        "P": null,
+        "A": null,
+        "T": null
+      },
+      "reasons": {
+        "P": "Chưa đủ căn cứ tường minh trong đơn vị để gán mức; không suy từ lớp.",
+        "A": "Chưa đủ căn cứ tường minh trong đơn vị để gán mức; không suy từ lớp.",
+        "T": "Không áp dụng hoặc chưa đủ căn cứ: yêu cầu chủ yếu về thái độ, nghi thức, lượt lời hay phương tiện biểu đạt; không tự suy mức tạo lập."
+      }
+    },
+    {
+      "grade": 2,
+      "skill": "Nói",
+      "section": "Nói và Nghe · Nói",
+      "context": "",
+      "page": 25,
+      "printedPage": 25,
+      "pageEnd": 25,
+      "sourceId": "CT-NV-2018",
+      "text": "Biết nói và đáp lại lời chào hỏi, chia tay, cảm ơn, xin lỗi, lời mời, lời đề nghị, chúc mừng, chia buồn, an ủi, khen ngợi, bày tỏ sự ngạc nhiên; đồng ý, không đồng ý, từ chối phù hợp với đối tượng người nghe.",
+      "id": "TV-L2-N-002",
+      "sourceUnitId": "CT18-U071",
+      "codes": {
+        "P": null,
+        "A": null,
+        "T": 1
+      },
+      "reasons": {
+        "P": "Chưa đủ căn cứ tường minh trong đơn vị để gán mức; không suy từ lớp.",
+        "A": "Chưa đủ căn cứ tường minh trong đơn vị để gán mức; không suy từ lớp.",
+        "T": "Yêu cầu nhận biết, trả lời, tái hiện hoặc điền thông tin trực tiếp; chưa nêu thao tác tạo ý/lập luận cao hơn."
+      }
+    },
+    {
+      "grade": 2,
+      "skill": "Nói",
+      "section": "Nói và Nghe · Nói",
+      "context": "",
+      "page": 25,
+      "printedPage": 25,
+      "pageEnd": 25,
+      "sourceId": "CT-NV-2018",
+      "text": "Kể được một câu chuyện đơn giản (có hình ảnh) đã đọc, nghe, xem.",
+      "id": "TV-L2-N-003",
+      "sourceUnitId": "CT18-U072",
+      "codes": {
+        "P": 1,
+        "A": null,
+        "T": 1
+      },
+      "reasons": {
+        "P": "Đối tượng được nêu rõ ngắn/đơn giản; không nâng mức chỉ vì có từ \"đoạn văn\" khi chưa có quan hệ cấu trúc cao hơn.",
+        "A": "Chưa đủ căn cứ tường minh trong đơn vị để gán mức; không suy từ lớp.",
+        "T": "Yêu cầu nhận biết, trả lời, tái hiện hoặc điền thông tin trực tiếp; chưa nêu thao tác tạo ý/lập luận cao hơn."
+      }
+    },
+    {
+      "grade": 2,
+      "skill": "Nói",
+      "section": "Nói và Nghe · Nói",
+      "context": "",
+      "page": 25,
+      "printedPage": 25,
+      "pageEnd": 25,
+      "sourceId": "CT-NV-2018",
+      "text": "Nói ngắn gọn về một câu chuyện hoặc bài thơ đã đọc theo lựa chọn của cá nhân (tên văn bản, nội dung văn bản, nhân vật yêu thích).",
+      "id": "TV-L2-N-004",
+      "sourceUnitId": "CT18-U073",
+      "codes": {
+        "P": null,
+        "A": null,
+        "T": 2
+      },
+      "reasons": {
+        "P": "Chưa đủ căn cứ tường minh trong đơn vị để gán mức; không suy từ lớp.",
+        "A": "Chưa đủ căn cứ tường minh trong đơn vị để gán mức; không suy từ lớp.",
+        "T": "Yêu cầu lựa chọn, sắp xếp, khái quát hoặc trình bày lại thông tin theo mục đích xác định."
+      }
+    },
+    {
+      "grade": 2,
+      "skill": "Nghe",
+      "section": "Nói và Nghe · Nghe",
+      "context": "",
+      "page": 26,
+      "printedPage": 26,
+      "pageEnd": 26,
+      "sourceId": "CT-NV-2018",
+      "text": "Có thói quen và thái độ chú ý nghe người khác nói. Đặt được câu hỏi về những gì chưa rõ khi nghe.",
+      "id": "TV-L2-NG-001",
+      "sourceUnitId": "CT18-U074",
+      "codes": {
+        "P": null,
+        "A": null,
+        "T": 2
+      },
+      "reasons": {
+        "P": "Chưa đủ căn cứ tường minh trong đơn vị để gán mức; không suy từ lớp.",
+        "A": "Chưa đủ căn cứ tường minh trong đơn vị để gán mức; không suy từ lớp.",
+        "T": "Tạo câu hỏi để làm rõ thông tin đã nghe; mã lựa chọn/diễn đạt thông tin, chưa đủ căn cứ lập luận mới."
+      }
+    },
+    {
+      "grade": 2,
+      "skill": "Nghe",
+      "section": "Nói và Nghe · Nghe",
+      "context": "",
+      "page": 26,
+      "printedPage": 26,
+      "pageEnd": 26,
+      "sourceId": "CT-NV-2018",
+      "text": "Nghe một bài thơ hoặc bài hát, dựa vào gợi ý, nói một vài câu nêu cảm nhận của mình về bài thơ hoặc bài hát đó.",
+      "id": "TV-L2-NG-002",
+      "sourceUnitId": "CT18-U075",
+      "codes": {
+        "P": null,
+        "A": 1,
+        "T": 3
+      },
+      "reasons": {
+        "P": "Chưa đủ căn cứ tường minh trong đơn vị để gán mức; không suy từ lớp.",
+        "A": "Có mẫu, gợi ý, khung hoặc trợ giúp được nêu trực tiếp trong đơn vị.",
+        "T": "Yêu cầu phát triển ý, liên hệ, giải thích, diễn đạt cảm nhận hoặc ý kiến. Không suy chất lượng thực hiện của học sinh."
+      }
+    },
+    {
+      "grade": 2,
+      "skill": "Nghe",
+      "section": "Nói và Nghe · Nghe",
+      "context": "",
+      "page": 26,
+      "printedPage": 26,
+      "pageEnd": 26,
+      "sourceId": "CT-NV-2018",
+      "text": "Nghe câu chuyện, dựa vào gợi ý, nêu ý kiến về nhân vật chính hoặc một sự việc trong câu chuyện.",
+      "id": "TV-L2-NG-003",
+      "sourceUnitId": "CT18-U076",
+      "codes": {
+        "P": null,
+        "A": 1,
+        "T": 3
+      },
+      "reasons": {
+        "P": "Chưa đủ căn cứ tường minh trong đơn vị để gán mức; không suy từ lớp.",
+        "A": "Có mẫu, gợi ý, khung hoặc trợ giúp được nêu trực tiếp trong đơn vị.",
+        "T": "Yêu cầu phát triển ý, liên hệ, giải thích, diễn đạt cảm nhận hoặc ý kiến. Không suy chất lượng thực hiện của học sinh."
+      }
+    },
+    {
+      "grade": 2,
+      "skill": "Nói",
+      "section": "Nói và Nghe · Nói nghe tương tác",
+      "context": "Yêu cầu trong mục Nói nghe tương tác; gắn kỹ năng chính theo hành vi. Có thể bao gồm cả nghe và nói; không nhân bản để tránh đếm trùng.",
+      "page": 26,
+      "printedPage": 26,
+      "pageEnd": 26,
+      "sourceId": "CT-NV-2018",
+      "text": "Biết trao đổi trong nhóm về các nhân vật trong một câu chuyện dựa vào gợi ý.",
+      "id": "TV-L2-N-005",
+      "sourceUnitId": "CT18-U077",
+      "codes": {
+        "P": null,
+        "A": 1,
+        "T": null
+      },
+      "reasons": {
+        "P": "Chưa đủ căn cứ tường minh trong đơn vị để gán mức; không suy từ lớp.",
+        "A": "Có mẫu, gợi ý, khung hoặc trợ giúp được nêu trực tiếp trong đơn vị.",
+        "T": "Không áp dụng hoặc chưa đủ căn cứ: yêu cầu chủ yếu về thái độ, nghi thức, lượt lời hay phương tiện biểu đạt; không tự suy mức tạo lập."
+      }
+    },
+    {
+      "grade": 2,
+      "skill": "Nói",
+      "section": "Nói và Nghe · Nói nghe tương tác",
+      "context": "Yêu cầu trong mục Nói nghe tương tác; gắn kỹ năng chính theo hành vi. Có thể bao gồm cả nghe và nói; không nhân bản để tránh đếm trùng.",
+      "page": 26,
+      "printedPage": 26,
+      "pageEnd": 26,
+      "sourceId": "CT-NV-2018",
+      "text": "Biết trao đổi trong nhóm về một vấn đề: chú ý lắng nghe người khác, đóng góp ý kiến của mình, không nói chen ngang khi người khác đang nói.",
+      "id": "TV-L2-N-006",
+      "sourceUnitId": "CT18-U078",
+      "codes": {
+        "P": null,
+        "A": null,
+        "T": 3
+      },
+      "reasons": {
+        "P": "Chưa đủ căn cứ tường minh trong đơn vị để gán mức; không suy từ lớp.",
+        "A": "Chưa đủ căn cứ tường minh trong đơn vị để gán mức; không suy từ lớp.",
+        "T": "Yêu cầu phát triển ý, liên hệ, giải thích, diễn đạt cảm nhận hoặc ý kiến. Không suy chất lượng thực hiện của học sinh."
+      }
+    },
+    {
+      "grade": 3,
+      "skill": "Đọc",
+      "section": "KĨ THUẬT ĐỌC",
+      "context": "",
+      "page": 26,
+      "printedPage": 26,
+      "pageEnd": 26,
+      "sourceId": "CT-NV-2018",
+      "text": "Đọc đúng và bước đầu biết đọc diễn cảm các đoạn văn miêu tả, câu chuyện, bài thơ; tốc độ đọc khoảng 70 – 80 tiếng trong 1 phút. Biết nghỉ hơi ở chỗ có dấu câu hay chỗ ngắt nhịp thơ.",
+      "id": "TV-L3-D-001",
+      "sourceUnitId": "CT18-U079",
+      "codes": {
+        "P": 2,
+        "A": null,
+        "T": null
+      },
+      "reasons": {
+        "P": "Nêu rõ đoạn hoặc dạng văn bản có cách tổ chức quen thuộc; chưa có căn cứ nhiều phần/tầng để gán mức cao hơn.",
+        "A": "Chưa đủ căn cứ tường minh trong đơn vị để gán mức; không suy từ lớp.",
+        "T": "Không áp dụng hoặc chưa đủ căn cứ: trọng tâm là kỹ thuật đọc/viết hay số lượng đọc, chưa mô tả đầu ra thông tin cần mã hóa."
+      }
+    },
+    {
+      "grade": 3,
+      "skill": "Đọc",
+      "section": "KĨ THUẬT ĐỌC",
+      "context": "",
+      "page": 26,
+      "printedPage": 26,
+      "pageEnd": 27,
+      "sourceId": "CT-NV-2018",
+      "text": "Đọc theo ngữ điệu phù hợp với vai được phân trong một đoạn đối thoại có hai hoặc ba nhân vật.",
+      "id": "TV-L3-D-002",
+      "sourceUnitId": "CT18-U080",
+      "codes": {
+        "P": null,
+        "A": null,
+        "T": null
+      },
+      "reasons": {
+        "P": "Chưa đủ căn cứ tường minh trong đơn vị để gán mức; không suy từ lớp.",
+        "A": "Chưa đủ căn cứ tường minh trong đơn vị để gán mức; không suy từ lớp.",
+        "T": "Không áp dụng hoặc chưa đủ căn cứ: trọng tâm là kỹ thuật đọc/viết hay số lượng đọc, chưa mô tả đầu ra thông tin cần mã hóa."
+      }
+    },
+    {
+      "grade": 3,
+      "skill": "Đọc",
+      "section": "KĨ THUẬT ĐỌC",
+      "context": "",
+      "page": 27,
+      "printedPage": 27,
+      "pageEnd": 27,
+      "sourceId": "CT-NV-2018",
+      "text": "Đọc thầm với tốc độ nhanh hơn lớp 2.",
+      "id": "TV-L3-D-003",
+      "sourceUnitId": "CT18-U081",
+      "codes": {
+        "P": null,
+        "A": null,
+        "T": null
+      },
+      "reasons": {
+        "P": "Chưa đủ căn cứ tường minh trong đơn vị để gán mức; không suy từ lớp.",
+        "A": "Chưa đủ căn cứ tường minh trong đơn vị để gán mức; không suy từ lớp.",
+        "T": "Không áp dụng hoặc chưa đủ căn cứ: trọng tâm là kỹ thuật đọc/viết hay số lượng đọc, chưa mô tả đầu ra thông tin cần mã hóa."
+      }
+    },
+    {
+      "grade": 3,
+      "skill": "Đọc",
+      "section": "KĨ THUẬT ĐỌC",
+      "context": "",
+      "page": 27,
+      "printedPage": 27,
+      "pageEnd": 27,
+      "sourceId": "CT-NV-2018",
+      "text": "Đánh dấu được đoạn sách đang đọc.",
+      "id": "TV-L3-D-004",
+      "sourceUnitId": "CT18-U082",
+      "codes": {
+        "P": null,
+        "A": null,
+        "T": null
+      },
+      "reasons": {
+        "P": "Chưa đủ căn cứ tường minh trong đơn vị để gán mức; không suy từ lớp.",
+        "A": "Chưa đủ căn cứ tường minh trong đơn vị để gán mức; không suy từ lớp.",
+        "T": "Không áp dụng hoặc chưa đủ căn cứ: trọng tâm là kỹ thuật đọc/viết hay số lượng đọc, chưa mô tả đầu ra thông tin cần mã hóa."
+      }
+    },
+    {
+      "grade": 3,
+      "skill": "Đọc",
+      "section": "KĨ THUẬT ĐỌC",
+      "context": "",
+      "page": 27,
+      "printedPage": 27,
+      "pageEnd": 27,
+      "sourceId": "CT-NV-2018",
+      "text": "Ghi chép ngắn gọn những nội dung quan trọng vào phiếu đọc sách hoặc sổ tay.",
+      "id": "TV-L3-D-005",
+      "sourceUnitId": "CT18-U083",
+      "codes": {
+        "P": null,
+        "A": null,
+        "T": 2
+      },
+      "reasons": {
+        "P": "Chưa đủ căn cứ tường minh trong đơn vị để gán mức; không suy từ lớp.",
+        "A": "Chưa đủ căn cứ tường minh trong đơn vị để gán mức; không suy từ lớp.",
+        "T": "Yêu cầu chọn và ghi lại thông tin quan trọng, vượt sao chép đơn thuần."
+      }
+    },
+    {
+      "grade": 3,
+      "skill": "Đọc",
+      "section": "ĐỌC HIỂU · Văn bản văn học · Đọc hiểu nội dung",
+      "context": "",
+      "page": 27,
+      "printedPage": 27,
+      "pageEnd": 27,
+      "sourceId": "CT-NV-2018",
+      "text": "Nhận biết được chi tiết và nội dung chính. Hiểu được nội dung hàm ẩn của văn bản với những suy luận đơn giản.",
+      "id": "TV-L3-D-006",
+      "sourceUnitId": "CT18-U084",
+      "codes": {
+        "P": null,
+        "A": null,
+        "T": 3
+      },
+      "reasons": {
+        "P": "Chưa đủ căn cứ tường minh trong đơn vị để gán mức; không suy từ lớp.",
+        "A": "Chưa đủ căn cứ tường minh trong đơn vị để gán mức; không suy từ lớp.",
+        "T": "Yêu cầu phát triển ý, liên hệ, giải thích, diễn đạt cảm nhận hoặc ý kiến. Không suy chất lượng thực hiện của học sinh."
+      }
+    },
+    {
+      "grade": 3,
+      "skill": "Đọc",
+      "section": "ĐỌC HIỂU · Văn bản văn học · Đọc hiểu nội dung",
+      "context": "",
+      "page": 27,
+      "printedPage": 27,
+      "pageEnd": 27,
+      "sourceId": "CT-NV-2018",
+      "text": "Tìm được ý chính của từng đoạn văn dựa trên các câu hỏi gợi ý.",
+      "id": "TV-L3-D-007",
+      "sourceUnitId": "CT18-U085",
+      "codes": {
+        "P": 2,
+        "A": 1,
+        "T": 2
+      },
+      "reasons": {
+        "P": "Nêu rõ đoạn hoặc dạng văn bản có cách tổ chức quen thuộc; chưa có căn cứ nhiều phần/tầng để gán mức cao hơn.",
+        "A": "Có mẫu, gợi ý, khung hoặc trợ giúp được nêu trực tiếp trong đơn vị.",
+        "T": "Yêu cầu lựa chọn, sắp xếp, khái quát hoặc trình bày lại thông tin theo mục đích xác định."
+      }
+    },
+    {
+      "grade": 3,
+      "skill": "Đọc",
+      "section": "ĐỌC HIỂU · Văn bản văn học · Đọc hiểu nội dung",
+      "context": "",
+      "page": 27,
+      "printedPage": 27,
+      "pageEnd": 27,
+      "sourceId": "CT-NV-2018",
+      "text": "Hiểu được điều tác giả muốn nói qua văn bản dựa vào gợi ý.",
+      "id": "TV-L3-D-008",
+      "sourceUnitId": "CT18-U086",
+      "codes": {
+        "P": null,
+        "A": 1,
+        "T": 1
+      },
+      "reasons": {
+        "P": "Chưa đủ căn cứ tường minh trong đơn vị để gán mức; không suy từ lớp.",
+        "A": "Có mẫu, gợi ý, khung hoặc trợ giúp được nêu trực tiếp trong đơn vị.",
+        "T": "Yêu cầu nhận biết, trả lời, tái hiện hoặc điền thông tin trực tiếp; chưa nêu thao tác tạo ý/lập luận cao hơn."
+      }
+    },
+    {
+      "grade": 3,
+      "skill": "Đọc",
+      "section": "ĐỌC HIỂU · Văn bản văn học · Đọc hiểu hình thức",
+      "context": "",
+      "page": 27,
+      "printedPage": 27,
+      "pageEnd": 27,
+      "sourceId": "CT-NV-2018",
+      "text": "Nhận biết được điệu bộ, hành động của nhân vật qua một số từ ngữ trong văn bản.",
+      "id": "TV-L3-D-009",
+      "sourceUnitId": "CT18-U087",
+      "codes": {
+        "P": null,
+        "A": null,
+        "T": 1
+      },
+      "reasons": {
+        "P": "Chưa đủ căn cứ tường minh trong đơn vị để gán mức; không suy từ lớp.",
+        "A": "Chưa đủ căn cứ tường minh trong đơn vị để gán mức; không suy từ lớp.",
+        "T": "Yêu cầu nhận biết, trả lời, tái hiện hoặc điền thông tin trực tiếp; chưa nêu thao tác tạo ý/lập luận cao hơn."
+      }
+    },
+    {
+      "grade": 3,
+      "skill": "Đọc",
+      "section": "ĐỌC HIỂU · Văn bản văn học · Đọc hiểu hình thức",
+      "context": "",
+      "page": 27,
+      "printedPage": 27,
+      "pageEnd": 27,
+      "sourceId": "CT-NV-2018",
+      "text": "Nhận biết được thời gian, địa điểm và trình tự các sự việc trong câu chuyện.",
+      "id": "TV-L3-D-010",
+      "sourceUnitId": "CT18-U088",
+      "codes": {
+        "P": null,
+        "A": null,
+        "T": 2
+      },
+      "reasons": {
+        "P": "Chưa đủ căn cứ tường minh trong đơn vị để gán mức; không suy từ lớp.",
+        "A": "Chưa đủ căn cứ tường minh trong đơn vị để gán mức; không suy từ lớp.",
+        "T": "Yêu cầu lựa chọn, sắp xếp, khái quát hoặc trình bày lại thông tin theo mục đích xác định."
+      }
+    },
+    {
+      "grade": 3,
+      "skill": "Đọc",
+      "section": "ĐỌC HIỂU · Văn bản văn học · Đọc hiểu hình thức",
+      "context": "",
+      "page": 27,
+      "printedPage": 27,
+      "pageEnd": 27,
+      "sourceId": "CT-NV-2018",
+      "text": "Nhận biết được vần và biện pháp tu từ so sánh trong thơ.",
+      "id": "TV-L3-D-011",
+      "sourceUnitId": "CT18-U089",
+      "codes": {
+        "P": null,
+        "A": null,
+        "T": 1
+      },
+      "reasons": {
+        "P": "Chưa đủ căn cứ tường minh trong đơn vị để gán mức; không suy từ lớp.",
+        "A": "Chưa đủ căn cứ tường minh trong đơn vị để gán mức; không suy từ lớp.",
+        "T": "Yêu cầu nhận biết, trả lời, tái hiện hoặc điền thông tin trực tiếp; chưa nêu thao tác tạo ý/lập luận cao hơn."
+      }
+    },
+    {
+      "grade": 3,
+      "skill": "Đọc",
+      "section": "ĐỌC HIỂU · Văn bản văn học · Đọc hiểu hình thức",
+      "context": "",
+      "page": 27,
+      "printedPage": 27,
+      "pageEnd": 27,
+      "sourceId": "CT-NV-2018",
+      "text": "Nhận xét được về hình dáng, điệu bộ, hành động của nhân vật trong truyện tranh hoặc phim hoạt hình.",
+      "id": "TV-L3-D-012",
+      "sourceUnitId": "CT18-U090",
+      "codes": {
+        "P": null,
+        "A": null,
+        "T": 3
+      },
+      "reasons": {
+        "P": "Chưa đủ căn cứ tường minh trong đơn vị để gán mức; không suy từ lớp.",
+        "A": "Chưa đủ căn cứ tường minh trong đơn vị để gán mức; không suy từ lớp.",
+        "T": "Yêu cầu phát triển ý, liên hệ, giải thích, diễn đạt cảm nhận hoặc ý kiến. Không suy chất lượng thực hiện của học sinh."
+      }
+    },
+    {
+      "grade": 3,
+      "skill": "Đọc",
+      "section": "ĐỌC HIỂU · Văn bản văn học · Liên hệ, so sánh, kết nối",
+      "context": "",
+      "page": 27,
+      "printedPage": 27,
+      "pageEnd": 27,
+      "sourceId": "CT-NV-2018",
+      "text": "Lựa chọn một nhân vật trong tác phẩm đã học hoặc đã đọc, nêu tình cảm và suy nghĩ về nhân vật đó.",
+      "id": "TV-L3-D-013",
+      "sourceUnitId": "CT18-U091",
+      "codes": {
+        "P": null,
+        "A": null,
+        "T": 3
+      },
+      "reasons": {
+        "P": "Chưa đủ căn cứ tường minh trong đơn vị để gán mức; không suy từ lớp.",
+        "A": "Chưa đủ căn cứ tường minh trong đơn vị để gán mức; không suy từ lớp.",
+        "T": "Yêu cầu phát triển ý, liên hệ, giải thích, diễn đạt cảm nhận hoặc ý kiến. Không suy chất lượng thực hiện của học sinh."
+      }
+    },
+    {
+      "grade": 3,
+      "skill": "Đọc",
+      "section": "ĐỌC HIỂU · Văn bản văn học · Liên hệ, so sánh, kết nối",
+      "context": "",
+      "page": 27,
+      "printedPage": 27,
+      "pageEnd": 28,
+      "sourceId": "CT-NV-2018",
+      "text": "Lựa chọn một nhân vật hoặc địa điểm trong tác phẩm đã học hoặc đã đọc, mô tả hoặc vẽ lại được nhân vật, địa điểm đó.",
+      "id": "TV-L3-D-014",
+      "sourceUnitId": "CT18-U092",
+      "codes": {
+        "P": null,
+        "A": null,
+        "T": 2
+      },
+      "reasons": {
+        "P": "Chưa đủ căn cứ tường minh trong đơn vị để gán mức; không suy từ lớp.",
+        "A": "Chưa đủ căn cứ tường minh trong đơn vị để gán mức; không suy từ lớp.",
+        "T": "Yêu cầu lựa chọn, sắp xếp, khái quát hoặc trình bày lại thông tin theo mục đích xác định."
+      }
+    },
+    {
+      "grade": 3,
+      "skill": "Đọc",
+      "section": "ĐỌC HIỂU · Văn bản văn học · Đọc mở rộng",
+      "context": "",
+      "page": 28,
+      "printedPage": 28,
+      "pageEnd": 28,
+      "sourceId": "CT-NV-2018",
+      "text": "Trong 1 năm học, đọc tối thiểu 35 văn bản văn học (bao gồm văn bản được hướng dẫn đọc trên mạng Internet) có thể loại và độ dài tương đương với các văn bản đã học.",
+      "id": "TV-L3-D-015",
+      "sourceUnitId": "CT18-U093",
+      "codes": {
+        "P": null,
+        "A": null,
+        "T": null
+      },
+      "reasons": {
+        "P": "Yêu cầu số lượng đọc/thuộc và tương đương ngữ liệu; cần ngữ cảnh ngữ liệu để đo cấu trúc, không suy mức từ lớp hoặc số văn bản.",
+        "A": "Chưa đủ căn cứ tường minh trong đơn vị để gán mức; không suy từ lớp.",
+        "T": "Không áp dụng hoặc chưa đủ căn cứ: trọng tâm là kỹ thuật đọc/viết hay số lượng đọc, chưa mô tả đầu ra thông tin cần mã hóa."
+      }
+    },
+    {
+      "grade": 3,
+      "skill": "Đọc",
+      "section": "ĐỌC HIỂU · Văn bản văn học · Đọc mở rộng",
+      "context": "",
+      "page": 28,
+      "printedPage": 28,
+      "pageEnd": 28,
+      "sourceId": "CT-NV-2018",
+      "text": "Thuộc lòng được ít nhất 8 đoạn thơ, bài thơ hoặc đoạn văn đã học; mỗi đoạn thơ, bài thơ, đoạn văn có độ dài khoảng 60 chữ.",
+      "id": "TV-L3-D-016",
+      "sourceUnitId": "CT18-U094",
+      "codes": {
+        "P": null,
+        "A": null,
+        "T": null
+      },
+      "reasons": {
+        "P": "Yêu cầu số lượng đọc/thuộc và tương đương ngữ liệu; cần ngữ cảnh ngữ liệu để đo cấu trúc, không suy mức từ lớp hoặc số văn bản.",
+        "A": "Chưa đủ căn cứ tường minh trong đơn vị để gán mức; không suy từ lớp.",
+        "T": "Không áp dụng hoặc chưa đủ căn cứ: trọng tâm là kỹ thuật đọc/viết hay số lượng đọc, chưa mô tả đầu ra thông tin cần mã hóa."
+      }
+    },
+    {
+      "grade": 3,
+      "skill": "Đọc",
+      "section": "ĐỌC HIỂU · Văn bản thông tin · Đọc hiểu nội dung",
+      "context": "",
+      "page": 28,
+      "printedPage": 28,
+      "pageEnd": 28,
+      "sourceId": "CT-NV-2018",
+      "text": "Trả lời được: Văn bản viết về cái gì và có những thông tin nào đáng chú ý?",
+      "id": "TV-L3-D-017",
+      "sourceUnitId": "CT18-U095",
+      "codes": {
+        "P": null,
+        "A": null,
+        "T": 1
+      },
+      "reasons": {
+        "P": "Chưa đủ căn cứ tường minh trong đơn vị để gán mức; không suy từ lớp.",
+        "A": "Chưa đủ căn cứ tường minh trong đơn vị để gán mức; không suy từ lớp.",
+        "T": "Yêu cầu nhận biết, trả lời, tái hiện hoặc điền thông tin trực tiếp; chưa nêu thao tác tạo ý/lập luận cao hơn."
+      }
+    },
+    {
+      "grade": 3,
+      "skill": "Đọc",
+      "section": "ĐỌC HIỂU · Văn bản thông tin · Đọc hiểu nội dung",
+      "context": "",
+      "page": 28,
+      "printedPage": 28,
+      "pageEnd": 28,
+      "sourceId": "CT-NV-2018",
+      "text": "Tìm được ý chính của từng đoạn trong văn bản.",
+      "id": "TV-L3-D-018",
+      "sourceUnitId": "CT18-U096",
+      "codes": {
+        "P": null,
+        "A": null,
+        "T": 2
+      },
+      "reasons": {
+        "P": "Chưa đủ căn cứ tường minh trong đơn vị để gán mức; không suy từ lớp.",
+        "A": "Chưa đủ căn cứ tường minh trong đơn vị để gán mức; không suy từ lớp.",
+        "T": "Yêu cầu lựa chọn, sắp xếp, khái quát hoặc trình bày lại thông tin theo mục đích xác định."
+      }
+    },
+    {
+      "grade": 3,
+      "skill": "Đọc",
+      "section": "ĐỌC HIỂU · Văn bản thông tin · Đọc hiểu hình thức",
+      "context": "",
+      "page": 28,
+      "printedPage": 28,
+      "pageEnd": 28,
+      "sourceId": "CT-NV-2018",
+      "text": "Nhận biết được một số loại văn bản thông tin thông dụng, đơn giản qua đặc điểm của văn bản: văn bản thuật lại một hiện tượng gồm 2 – 3 sự việc, văn bản giới thiệu một đồ vật, thông báo ngắn, tờ khai đơn giản.",
+      "id": "TV-L3-D-019",
+      "sourceUnitId": "CT18-U097",
+      "codes": {
+        "P": 2,
+        "A": null,
+        "T": 2
+      },
+      "reasons": {
+        "P": "Nêu rõ đoạn hoặc dạng văn bản có cách tổ chức quen thuộc; chưa có căn cứ nhiều phần/tầng để gán mức cao hơn.",
+        "A": "Chưa đủ căn cứ tường minh trong đơn vị để gán mức; không suy từ lớp.",
+        "T": "Yêu cầu lựa chọn, sắp xếp, khái quát hoặc trình bày lại thông tin theo mục đích xác định."
+      }
+    },
+    {
+      "grade": 3,
+      "skill": "Đọc",
+      "section": "ĐỌC HIỂU · Văn bản thông tin · Đọc hiểu hình thức",
+      "context": "",
+      "page": 28,
+      "printedPage": 28,
+      "pageEnd": 28,
+      "sourceId": "CT-NV-2018",
+      "text": "Nhận biết được cách sắp xếp thông tin trong văn bản theo trật tự thời gian.",
+      "id": "TV-L3-D-020",
+      "sourceUnitId": "CT18-U098",
+      "codes": {
+        "P": null,
+        "A": null,
+        "T": 2
+      },
+      "reasons": {
+        "P": "Chưa đủ căn cứ tường minh trong đơn vị để gán mức; không suy từ lớp.",
+        "A": "Chưa đủ căn cứ tường minh trong đơn vị để gán mức; không suy từ lớp.",
+        "T": "Yêu cầu lựa chọn, sắp xếp, khái quát hoặc trình bày lại thông tin theo mục đích xác định."
+      }
+    },
+    {
+      "grade": 3,
+      "skill": "Đọc",
+      "section": "ĐỌC HIỂU · Văn bản thông tin · Đọc hiểu hình thức",
+      "context": "",
+      "page": 28,
+      "printedPage": 28,
+      "pageEnd": 28,
+      "sourceId": "CT-NV-2018",
+      "text": "Nhận biết được thông tin qua hình ảnh, số liệu trong văn bản.",
+      "id": "TV-L3-D-021",
+      "sourceUnitId": "CT18-U099",
+      "codes": {
+        "P": null,
+        "A": null,
+        "T": 1
+      },
+      "reasons": {
+        "P": "Chưa đủ căn cứ tường minh trong đơn vị để gán mức; không suy từ lớp.",
+        "A": "Chưa đủ căn cứ tường minh trong đơn vị để gán mức; không suy từ lớp.",
+        "T": "Yêu cầu nhận biết, trả lời, tái hiện hoặc điền thông tin trực tiếp; chưa nêu thao tác tạo ý/lập luận cao hơn."
+      }
+    },
+    {
+      "grade": 3,
+      "skill": "Đọc",
+      "section": "ĐỌC HIỂU · Văn bản thông tin · Liên hệ, so sánh, kết nối",
+      "context": "",
+      "page": 28,
+      "printedPage": 28,
+      "pageEnd": 28,
+      "sourceId": "CT-NV-2018",
+      "text": "Nêu được những điều học được từ văn bản.",
+      "id": "TV-L3-D-022",
+      "sourceUnitId": "CT18-U100",
+      "codes": {
+        "P": null,
+        "A": null,
+        "T": 3
+      },
+      "reasons": {
+        "P": "Chưa đủ căn cứ tường minh trong đơn vị để gán mức; không suy từ lớp.",
+        "A": "Chưa đủ căn cứ tường minh trong đơn vị để gán mức; không suy từ lớp.",
+        "T": "Yêu cầu phát triển ý, liên hệ, giải thích, diễn đạt cảm nhận hoặc ý kiến. Không suy chất lượng thực hiện của học sinh."
+      }
+    },
+    {
+      "grade": 3,
+      "skill": "Đọc",
+      "section": "ĐỌC HIỂU · Văn bản thông tin · Đọc mở rộng",
+      "context": "",
+      "page": 28,
+      "printedPage": 28,
+      "pageEnd": 29,
+      "sourceId": "CT-NV-2018",
+      "text": "Trong 1 năm học, đọc tối thiểu 18 văn bản thông tin (bao gồm văn bản được hướng dẫn đọc trên mạng Internet) có kiểu văn bản và độ dài tương đương các văn bản đã học.",
+      "id": "TV-L3-D-023",
+      "sourceUnitId": "CT18-U101",
+      "codes": {
+        "P": null,
+        "A": null,
+        "T": null
+      },
+      "reasons": {
+        "P": "Yêu cầu số lượng đọc/thuộc và tương đương ngữ liệu; cần ngữ cảnh ngữ liệu để đo cấu trúc, không suy mức từ lớp hoặc số văn bản.",
+        "A": "Chưa đủ căn cứ tường minh trong đơn vị để gán mức; không suy từ lớp.",
+        "T": "Không áp dụng hoặc chưa đủ căn cứ: trọng tâm là kỹ thuật đọc/viết hay số lượng đọc, chưa mô tả đầu ra thông tin cần mã hóa."
+      }
+    },
+    {
+      "grade": 3,
+      "skill": "Viết",
+      "section": "KĨ THUẬT VIẾT",
+      "context": "",
+      "page": 29,
+      "printedPage": 29,
+      "pageEnd": 29,
+      "sourceId": "CT-NV-2018",
+      "text": "Viết thành thạo chữ viết thường, viết đúng chữ viết hoa.",
+      "id": "TV-L3-V-001",
+      "sourceUnitId": "CT18-U102",
+      "codes": {
+        "P": null,
+        "A": null,
+        "T": null
+      },
+      "reasons": {
+        "P": "Không áp dụng thang cấu trúc văn bản cho yêu cầu kỹ thuật chữ viết/chính tả; dung lượng không tự chứng minh mức phức tạp.",
+        "A": "Chưa đủ căn cứ tường minh trong đơn vị để gán mức; không suy từ lớp.",
+        "T": "Không áp dụng hoặc chưa đủ căn cứ: trọng tâm là kỹ thuật đọc/viết hay số lượng đọc, chưa mô tả đầu ra thông tin cần mã hóa."
+      }
+    },
+    {
+      "grade": 3,
+      "skill": "Viết",
+      "section": "KĨ THUẬT VIẾT",
+      "context": "",
+      "page": 29,
+      "printedPage": 29,
+      "pageEnd": 29,
+      "sourceId": "CT-NV-2018",
+      "text": "Biết viết đúng tên người, tên địa lí Việt Nam và một số tên nhân vật, tên địa lí nước ngoài đã học.",
+      "id": "TV-L3-V-002",
+      "sourceUnitId": "CT18-U103",
+      "codes": {
+        "P": null,
+        "A": null,
+        "T": null
+      },
+      "reasons": {
+        "P": "Không áp dụng thang cấu trúc văn bản cho yêu cầu kỹ thuật chữ viết/chính tả; dung lượng không tự chứng minh mức phức tạp.",
+        "A": "Chưa đủ căn cứ tường minh trong đơn vị để gán mức; không suy từ lớp.",
+        "T": "Không áp dụng hoặc chưa đủ căn cứ: trọng tâm là kỹ thuật đọc/viết hay số lượng đọc, chưa mô tả đầu ra thông tin cần mã hóa."
+      }
+    },
+    {
+      "grade": 3,
+      "skill": "Viết",
+      "section": "KĨ THUẬT VIẾT",
+      "context": "",
+      "page": 29,
+      "printedPage": 29,
+      "pageEnd": 29,
+      "sourceId": "CT-NV-2018",
+      "text": "Viết đúng những từ dễ viết sai do đặc điểm phát âm địa phương.",
+      "id": "TV-L3-V-003",
+      "sourceUnitId": "CT18-U104",
+      "codes": {
+        "P": null,
+        "A": null,
+        "T": null
+      },
+      "reasons": {
+        "P": "Không áp dụng thang cấu trúc văn bản cho yêu cầu kỹ thuật chữ viết/chính tả; dung lượng không tự chứng minh mức phức tạp.",
+        "A": "Chưa đủ căn cứ tường minh trong đơn vị để gán mức; không suy từ lớp.",
+        "T": "Không áp dụng hoặc chưa đủ căn cứ: trọng tâm là kỹ thuật đọc/viết hay số lượng đọc, chưa mô tả đầu ra thông tin cần mã hóa."
+      }
+    },
+    {
+      "grade": 3,
+      "skill": "Viết",
+      "section": "KĨ THUẬT VIẾT",
+      "context": "",
+      "page": 29,
+      "printedPage": 29,
+      "pageEnd": 29,
+      "sourceId": "CT-NV-2018",
+      "text": "Viết đúng chính tả đoạn thơ, đoạn văn theo hình thức nghe – viết hoặc nhớ viết một bài có độ dài khoảng 65 – 70 chữ, tốc độ khoảng 65 – 70 chữ trong 15 phút.",
+      "id": "TV-L3-V-004",
+      "sourceUnitId": "CT18-U105",
+      "codes": {
+        "P": null,
+        "A": null,
+        "T": null
+      },
+      "reasons": {
+        "P": "Không áp dụng thang cấu trúc văn bản cho yêu cầu kỹ thuật chữ viết/chính tả; dung lượng không tự chứng minh mức phức tạp.",
+        "A": "Chưa đủ căn cứ tường minh trong đơn vị để gán mức; không suy từ lớp.",
+        "T": "Không áp dụng hoặc chưa đủ căn cứ: trọng tâm là kỹ thuật đọc/viết hay số lượng đọc, chưa mô tả đầu ra thông tin cần mã hóa."
+      }
+    },
+    {
+      "grade": 3,
+      "skill": "Viết",
+      "section": "KĨ THUẬT VIẾT",
+      "context": "",
+      "page": 29,
+      "printedPage": 29,
+      "pageEnd": 29,
+      "sourceId": "CT-NV-2018",
+      "text": "Trình bày bài viết sạch sẽ, đúng quy định.",
+      "id": "TV-L3-V-005",
+      "sourceUnitId": "CT18-U106",
+      "codes": {
+        "P": null,
+        "A": null,
+        "T": null
+      },
+      "reasons": {
+        "P": "Không áp dụng thang cấu trúc văn bản cho yêu cầu kỹ thuật chữ viết/chính tả; dung lượng không tự chứng minh mức phức tạp.",
+        "A": "Chưa đủ căn cứ tường minh trong đơn vị để gán mức; không suy từ lớp.",
+        "T": "Không áp dụng hoặc chưa đủ căn cứ: trọng tâm là kỹ thuật đọc/viết hay số lượng đọc, chưa mô tả đầu ra thông tin cần mã hóa."
+      }
+    },
+    {
+      "grade": 3,
+      "skill": "Viết",
+      "section": "VIẾT ĐOẠN VĂN, VĂN BẢN · Quy trình viết",
+      "context": "",
+      "page": 29,
+      "printedPage": 29,
+      "pageEnd": 29,
+      "sourceId": "CT-NV-2018",
+      "text": "Biết viết theo các bước: xác định nội dung viết (viết về cái gì); hình thành một vài ý lớn; viết thành đoạn văn; chỉnh sửa lỗi (dùng từ, đặt câu, dấu câu, viết hoa) dựa vào gợi ý.",
+      "id": "TV-L3-V-006",
+      "sourceUnitId": "CT18-U107",
+      "codes": {
+        "P": 2,
+        "A": 2,
+        "T": 3
+      },
+      "reasons": {
+        "P": "Nêu rõ đoạn hoặc dạng văn bản có cách tổ chức quen thuộc; chưa có căn cứ nhiều phần/tầng để gán mức cao hơn.",
+        "A": "Quy trình nêu các bước và phần chỉnh sửa. Chưa đủ căn cứ để coi toàn bộ quá trình là tự chủ hoàn toàn.",
+        "T": "Quy trình yêu cầu hình thành và tổ chức ý thành sản phẩm, có thể gồm chỉnh sửa; không suy mức sáng tạo 4."
+      }
+    },
+    {
+      "grade": 3,
+      "skill": "Viết",
+      "section": "VIẾT ĐOẠN VĂN, VĂN BẢN · Thực hành viết",
+      "context": "",
+      "page": 29,
+      "printedPage": 29,
+      "pageEnd": 29,
+      "sourceId": "CT-NV-2018",
+      "text": "Viết được đoạn văn thuật lại một sự việc đã chứng kiến, tham gia.",
+      "id": "TV-L3-V-007",
+      "sourceUnitId": "CT18-U108",
+      "codes": {
+        "P": 2,
+        "A": null,
+        "T": 3
+      },
+      "reasons": {
+        "P": "Nêu rõ đoạn hoặc dạng văn bản có cách tổ chức quen thuộc; chưa có căn cứ nhiều phần/tầng để gán mức cao hơn.",
+        "A": "Chưa đủ căn cứ tường minh trong đơn vị để gán mức; không suy từ lớp.",
+        "T": "Yêu cầu phát triển nội dung thành đoạn/bài hoặc chuỗi câu có chủ đề, vượt điền thông tin hoặc tái hiện ngắn."
+      }
+    },
+    {
+      "grade": 3,
+      "skill": "Viết",
+      "section": "VIẾT ĐOẠN VĂN, VĂN BẢN · Thực hành viết",
+      "context": "",
+      "page": 29,
+      "printedPage": 29,
+      "pageEnd": 29,
+      "sourceId": "CT-NV-2018",
+      "text": "Viết được đoạn văn ngắn miêu tả đồ vật.",
+      "id": "TV-L3-V-008",
+      "sourceUnitId": "CT18-U109",
+      "codes": {
+        "P": 1,
+        "A": null,
+        "T": 3
+      },
+      "reasons": {
+        "P": "Đối tượng được nêu rõ ngắn/đơn giản; không nâng mức chỉ vì có từ \"đoạn văn\" khi chưa có quan hệ cấu trúc cao hơn.",
+        "A": "Chưa đủ căn cứ tường minh trong đơn vị để gán mức; không suy từ lớp.",
+        "T": "Yêu cầu phát triển nội dung thành đoạn/bài hoặc chuỗi câu có chủ đề, vượt điền thông tin hoặc tái hiện ngắn."
+      }
+    },
+    {
+      "grade": 3,
+      "skill": "Viết",
+      "section": "VIẾT ĐOẠN VĂN, VĂN BẢN · Thực hành viết",
+      "context": "",
+      "page": 29,
+      "printedPage": 29,
+      "pageEnd": 29,
+      "sourceId": "CT-NV-2018",
+      "text": "Viết được đoạn văn ngắn nêu tình cảm, cảm xúc về con người, cảnh vật dựa vào gợi ý.",
+      "id": "TV-L3-V-009",
+      "sourceUnitId": "CT18-U110",
+      "codes": {
+        "P": 1,
+        "A": 1,
+        "T": 3
+      },
+      "reasons": {
+        "P": "Đối tượng được nêu rõ ngắn/đơn giản; không nâng mức chỉ vì có từ \"đoạn văn\" khi chưa có quan hệ cấu trúc cao hơn.",
+        "A": "Có mẫu, gợi ý, khung hoặc trợ giúp được nêu trực tiếp trong đơn vị.",
+        "T": "Yêu cầu phát triển ý, liên hệ, giải thích, diễn đạt cảm nhận hoặc ý kiến. Không suy chất lượng thực hiện của học sinh."
+      }
+    },
+    {
+      "grade": 3,
+      "skill": "Viết",
+      "section": "VIẾT ĐOẠN VĂN, VĂN BẢN · Thực hành viết",
+      "context": "",
+      "page": 29,
+      "printedPage": 29,
+      "pageEnd": 29,
+      "sourceId": "CT-NV-2018",
+      "text": "Viết được đoạn văn ngắn nêu lí do vì sao mình thích hoặc không thích một nhân vật trong câu chuyện đã đọc hoặc đã nghe.",
+      "id": "TV-L3-V-010",
+      "sourceUnitId": "CT18-U111",
+      "codes": {
+        "P": 1,
+        "A": null,
+        "T": 3
+      },
+      "reasons": {
+        "P": "Đối tượng được nêu rõ ngắn/đơn giản; không nâng mức chỉ vì có từ \"đoạn văn\" khi chưa có quan hệ cấu trúc cao hơn.",
+        "A": "Chưa đủ căn cứ tường minh trong đơn vị để gán mức; không suy từ lớp.",
+        "T": "Yêu cầu phát triển ý, liên hệ, giải thích, diễn đạt cảm nhận hoặc ý kiến. Không suy chất lượng thực hiện của học sinh."
+      }
+    },
+    {
+      "grade": 3,
+      "skill": "Viết",
+      "section": "VIẾT ĐOẠN VĂN, VĂN BẢN · Thực hành viết",
+      "context": "",
+      "page": 30,
+      "printedPage": 30,
+      "pageEnd": 30,
+      "sourceId": "CT-NV-2018",
+      "text": "Viết được đoạn văn ngắn giới thiệu về bản thân, nêu được những thông tin quan trọng như: họ và tên, ngày sinh, nơi sinh, sở thích, ước mơ của bản thân.",
+      "id": "TV-L3-V-011",
+      "sourceUnitId": "CT18-U112",
+      "codes": {
+        "P": 1,
+        "A": null,
+        "T": 3
+      },
+      "reasons": {
+        "P": "Đối tượng được nêu rõ ngắn/đơn giản; không nâng mức chỉ vì có từ \"đoạn văn\" khi chưa có quan hệ cấu trúc cao hơn.",
+        "A": "Chưa đủ căn cứ tường minh trong đơn vị để gán mức; không suy từ lớp.",
+        "T": "Yêu cầu phát triển nội dung thành đoạn/bài hoặc chuỗi câu có chủ đề, vượt điền thông tin hoặc tái hiện ngắn."
+      }
+    },
+    {
+      "grade": 3,
+      "skill": "Viết",
+      "section": "VIẾT ĐOẠN VĂN, VĂN BẢN · Thực hành viết",
+      "context": "",
+      "page": 30,
+      "printedPage": 30,
+      "pageEnd": 30,
+      "sourceId": "CT-NV-2018",
+      "text": "Viết được thông báo hay bản tin ngắn theo mẫu; điền được thông tin vào một số tờ khai in sẵn; viết được thư cho người thân hay bạn bè (thư viết tay hoặc thư điện tử).",
+      "id": "TV-L3-V-012",
+      "sourceUnitId": "CT18-U113",
+      "codes": {
+        "P": 2,
+        "A": 1,
+        "T": 1
+      },
+      "reasons": {
+        "P": "Nêu rõ đoạn hoặc dạng văn bản có cách tổ chức quen thuộc; chưa có căn cứ nhiều phần/tầng để gán mức cao hơn.",
+        "A": "Có mẫu, gợi ý, khung hoặc trợ giúp được nêu trực tiếp trong đơn vị.",
+        "T": "Yêu cầu nhận biết, trả lời, tái hiện hoặc điền thông tin trực tiếp; chưa nêu thao tác tạo ý/lập luận cao hơn."
+      }
+    },
+    {
+      "grade": 3,
+      "skill": "Nói",
+      "section": "Nói và Nghe · Nói",
+      "context": "",
+      "page": 30,
+      "printedPage": 30,
+      "pageEnd": 30,
+      "sourceId": "CT-NV-2018",
+      "text": "Nói rõ ràng, tập trung vào mục đích nói và đề tài được nói tới; có thái độ tự tin và có thói quen nhìn vào người nghe, biết tránh dùng từ ngữ kém văn hoá.",
+      "id": "TV-L3-N-001",
+      "sourceUnitId": "CT18-U114",
+      "codes": {
+        "P": null,
+        "A": null,
+        "T": 2
+      },
+      "reasons": {
+        "P": "Chưa đủ căn cứ tường minh trong đơn vị để gán mức; không suy từ lớp.",
+        "A": "Chưa đủ căn cứ tường minh trong đơn vị để gán mức; không suy từ lớp.",
+        "T": "Yêu cầu lựa chọn, sắp xếp, khái quát hoặc trình bày lại thông tin theo mục đích xác định."
+      }
+    },
+    {
+      "grade": 3,
+      "skill": "Nói",
+      "section": "Nói và Nghe · Nói",
+      "context": "",
+      "page": 30,
+      "printedPage": 30,
+      "pageEnd": 30,
+      "sourceId": "CT-NV-2018",
+      "text": "Biết phát biểu ý kiến trước nhóm, tổ, lớp; giới thiệu các thành viên, các hoạt động của nhóm, tổ, lớp.",
+      "id": "TV-L3-N-002",
+      "sourceUnitId": "CT18-U115",
+      "codes": {
+        "P": null,
+        "A": null,
+        "T": 3
+      },
+      "reasons": {
+        "P": "Chưa đủ căn cứ tường minh trong đơn vị để gán mức; không suy từ lớp.",
+        "A": "Chưa đủ căn cứ tường minh trong đơn vị để gán mức; không suy từ lớp.",
+        "T": "Yêu cầu phát triển ý, liên hệ, giải thích, diễn đạt cảm nhận hoặc ý kiến. Không suy chất lượng thực hiện của học sinh."
+      }
+    },
+    {
+      "grade": 3,
+      "skill": "Nói",
+      "section": "Nói và Nghe · Nói",
+      "context": "",
+      "page": 30,
+      "printedPage": 30,
+      "pageEnd": 30,
+      "sourceId": "CT-NV-2018",
+      "text": "Nói được về một con người, đồ vật, vật nuôi dựa vào gợi ý.",
+      "id": "TV-L3-N-003",
+      "sourceUnitId": "CT18-U116",
+      "codes": {
+        "P": null,
+        "A": 1,
+        "T": null
+      },
+      "reasons": {
+        "P": "Chưa đủ căn cứ tường minh trong đơn vị để gán mức; không suy từ lớp.",
+        "A": "Có mẫu, gợi ý, khung hoặc trợ giúp được nêu trực tiếp trong đơn vị.",
+        "T": "Không áp dụng hoặc chưa đủ căn cứ: yêu cầu chủ yếu về thái độ, nghi thức, lượt lời hay phương tiện biểu đạt; không tự suy mức tạo lập."
+      }
+    },
+    {
+      "grade": 3,
+      "skill": "Nói",
+      "section": "Nói và Nghe · Nói",
+      "context": "",
+      "page": 30,
+      "printedPage": 30,
+      "pageEnd": 30,
+      "sourceId": "CT-NV-2018",
+      "text": "Kể được một câu chuyện đơn giản đã đọc, nghe hoặc xem (có sự hỗ trợ, gợi ý); kết hợp lời kể, điệu bộ thể hiện cảm xúc về câu chuyện. Nói 2 – 3 câu về một tình huống do em tưởng tượng.",
+      "id": "TV-L3-N-004",
+      "sourceUnitId": "CT18-U117",
+      "codes": {
+        "P": 1,
+        "A": 1,
+        "T": 4
+      },
+      "reasons": {
+        "P": "Đối tượng được nêu rõ ngắn/đơn giản; không nâng mức chỉ vì có từ \"đoạn văn\" khi chưa có quan hệ cấu trúc cao hơn.",
+        "A": "Có mẫu, gợi ý, khung hoặc trợ giúp được nêu trực tiếp trong đơn vị.",
+        "T": "Nêu trực tiếp sáng tạo/tưởng tượng hoặc xây dựng lí lẽ, dẫn chứng để củng cố/thuyết phục; dùng trần yêu cầu của đơn vị."
+      }
+    },
+    {
+      "grade": 3,
+      "skill": "Nói",
+      "section": "Nói và Nghe · Nói",
+      "context": "",
+      "page": 30,
+      "printedPage": 30,
+      "pageEnd": 30,
+      "sourceId": "CT-NV-2018",
+      "text": "Nói được về một số đặc điểm của nhân vật thể hiện qua hình ảnh trong truyện tranh hay phim hoạt hình.",
+      "id": "TV-L3-N-005",
+      "sourceUnitId": "CT18-U118",
+      "codes": {
+        "P": null,
+        "A": null,
+        "T": null
+      },
+      "reasons": {
+        "P": "Chưa đủ căn cứ tường minh trong đơn vị để gán mức; không suy từ lớp.",
+        "A": "Chưa đủ căn cứ tường minh trong đơn vị để gán mức; không suy từ lớp.",
+        "T": "Không áp dụng hoặc chưa đủ căn cứ: yêu cầu chủ yếu về thái độ, nghi thức, lượt lời hay phương tiện biểu đạt; không tự suy mức tạo lập."
+      }
+    },
+    {
+      "grade": 3,
+      "skill": "Nghe",
+      "section": "Nói và Nghe · Nghe",
+      "context": "",
+      "page": 30,
+      "printedPage": 30,
+      "pageEnd": 30,
+      "sourceId": "CT-NV-2018",
+      "text": "Chú ý nghe người khác nói. Đặt được những câu hỏi có liên quan để hiểu đúng nội dung đã nghe.",
+      "id": "TV-L3-NG-001",
+      "sourceUnitId": "CT18-U119",
+      "codes": {
+        "P": null,
+        "A": null,
+        "T": 2
+      },
+      "reasons": {
+        "P": "Chưa đủ căn cứ tường minh trong đơn vị để gán mức; không suy từ lớp.",
+        "A": "Chưa đủ căn cứ tường minh trong đơn vị để gán mức; không suy từ lớp.",
+        "T": "Tạo câu hỏi để làm rõ thông tin đã nghe; mã lựa chọn/diễn đạt thông tin, chưa đủ căn cứ lập luận mới."
+      }
+    },
+    {
+      "grade": 3,
+      "skill": "Nghe",
+      "section": "Nói và Nghe · Nghe",
+      "context": "",
+      "page": 30,
+      "printedPage": 30,
+      "pageEnd": 30,
+      "sourceId": "CT-NV-2018",
+      "text": "Biết hỏi và đáp kết hợp với cử chỉ, điệu bộ thích hợp.",
+      "id": "TV-L3-NG-002",
+      "sourceUnitId": "CT18-U120",
+      "codes": {
+        "P": null,
+        "A": null,
+        "T": 1
+      },
+      "reasons": {
+        "P": "Chưa đủ căn cứ tường minh trong đơn vị để gán mức; không suy từ lớp.",
+        "A": "Chưa đủ căn cứ tường minh trong đơn vị để gán mức; không suy từ lớp.",
+        "T": "Yêu cầu nhận biết, trả lời, tái hiện hoặc điền thông tin trực tiếp; chưa nêu thao tác tạo ý/lập luận cao hơn."
+      }
+    },
+    {
+      "grade": 3,
+      "skill": "Nghe",
+      "section": "Nói và Nghe · Nghe",
+      "context": "",
+      "page": 30,
+      "printedPage": 30,
+      "pageEnd": 30,
+      "sourceId": "CT-NV-2018",
+      "text": "Nghe một câu chuyện, tưởng tượng và diễn tả lại dáng vẻ hoặc hành động, lời nói của một nhân vật trong câu chuyện đó.",
+      "id": "TV-L3-NG-003",
+      "sourceUnitId": "CT18-U121",
+      "codes": {
+        "P": null,
+        "A": null,
+        "T": 4
+      },
+      "reasons": {
+        "P": "Chưa đủ căn cứ tường minh trong đơn vị để gán mức; không suy từ lớp.",
+        "A": "Chưa đủ căn cứ tường minh trong đơn vị để gán mức; không suy từ lớp.",
+        "T": "Nêu trực tiếp sáng tạo/tưởng tượng hoặc xây dựng lí lẽ, dẫn chứng để củng cố/thuyết phục; dùng trần yêu cầu của đơn vị."
+      }
+    },
+    {
+      "grade": 3,
+      "skill": "Nghe",
+      "section": "Nói và Nghe · Nói nghe tương tác",
+      "context": "Yêu cầu trong mục Nói nghe tương tác; gắn kỹ năng chính theo hành vi. Có thể bao gồm cả nghe và nói; không nhân bản để tránh đếm trùng.",
+      "page": 31,
+      "printedPage": 31,
+      "pageEnd": 31,
+      "sourceId": "CT-NV-2018",
+      "text": "Chú ý lắng nghe, tập trung vào vấn đề trao đổi, không nói lạc đề.",
+      "id": "TV-L3-NG-004",
+      "sourceUnitId": "CT18-U122",
+      "codes": {
+        "P": null,
+        "A": null,
+        "T": null
+      },
+      "reasons": {
+        "P": "Chưa đủ căn cứ tường minh trong đơn vị để gán mức; không suy từ lớp.",
+        "A": "Chưa đủ căn cứ tường minh trong đơn vị để gán mức; không suy từ lớp.",
+        "T": "Không áp dụng hoặc chưa đủ căn cứ: yêu cầu chủ yếu về thái độ, nghi thức, lượt lời hay phương tiện biểu đạt; không tự suy mức tạo lập."
+      }
+    },
+    {
+      "grade": 3,
+      "skill": "Nói",
+      "section": "Nói và Nghe · Nói nghe tương tác",
+      "context": "Yêu cầu trong mục Nói nghe tương tác; gắn kỹ năng chính theo hành vi. Có thể bao gồm cả nghe và nói; không nhân bản để tránh đếm trùng.",
+      "page": 31,
+      "printedPage": 31,
+      "pageEnd": 31,
+      "sourceId": "CT-NV-2018",
+      "text": "Biết nói chuyện qua điện thoại với cách mở đầu và kết thúc phù hợp; lắng nghe để hiểu đúng thông tin; nói rõ ràng và tỏ thái độ thích hợp; tập trung vào mục đích cuộc nói chuyện.",
+      "id": "TV-L3-N-006",
+      "sourceUnitId": "CT18-U123",
+      "codes": {
+        "P": null,
+        "A": null,
+        "T": 2
+      },
+      "reasons": {
+        "P": "Chưa đủ căn cứ tường minh trong đơn vị để gán mức; không suy từ lớp.",
+        "A": "Chưa đủ căn cứ tường minh trong đơn vị để gán mức; không suy từ lớp.",
+        "T": "Yêu cầu lựa chọn, sắp xếp, khái quát hoặc trình bày lại thông tin theo mục đích xác định."
+      }
+    },
+    {
+      "grade": 4,
+      "skill": "Đọc",
+      "section": "KĨ THUẬT ĐỌC",
+      "context": "",
+      "page": 31,
+      "printedPage": 31,
+      "pageEnd": 31,
+      "sourceId": "CT-NV-2018",
+      "text": "Đọc đúng và diễn cảm các văn bản truyện, kịch, thơ, văn bản miêu tả: nhấn giọng đúng từ ngữ; thể hiện cảm xúc qua giọng đọc. Tốc độ đọc khoảng 80 – 90 tiếng trong 1 phút.",
+      "id": "TV-L4-D-001",
+      "sourceUnitId": "CT18-U124",
+      "codes": {
+        "P": null,
+        "A": null,
+        "T": null
+      },
+      "reasons": {
+        "P": "Chưa đủ căn cứ tường minh trong đơn vị để gán mức; không suy từ lớp.",
+        "A": "Chưa đủ căn cứ tường minh trong đơn vị để gán mức; không suy từ lớp.",
+        "T": "Không áp dụng hoặc chưa đủ căn cứ: trọng tâm là kỹ thuật đọc/viết hay số lượng đọc, chưa mô tả đầu ra thông tin cần mã hóa."
+      }
+    },
+    {
+      "grade": 4,
+      "skill": "Đọc",
+      "section": "KĨ THUẬT ĐỌC",
+      "context": "",
+      "page": 31,
+      "printedPage": 31,
+      "pageEnd": 31,
+      "sourceId": "CT-NV-2018",
+      "text": "Đọc thầm với tốc độ nhanh hơn lớp 3.",
+      "id": "TV-L4-D-002",
+      "sourceUnitId": "CT18-U125",
+      "codes": {
+        "P": null,
+        "A": null,
+        "T": null
+      },
+      "reasons": {
+        "P": "Chưa đủ căn cứ tường minh trong đơn vị để gán mức; không suy từ lớp.",
+        "A": "Chưa đủ căn cứ tường minh trong đơn vị để gán mức; không suy từ lớp.",
+        "T": "Không áp dụng hoặc chưa đủ căn cứ: trọng tâm là kỹ thuật đọc/viết hay số lượng đọc, chưa mô tả đầu ra thông tin cần mã hóa."
+      }
+    },
+    {
+      "grade": 4,
+      "skill": "Đọc",
+      "section": "KĨ THUẬT ĐỌC",
+      "context": "",
+      "page": 31,
+      "printedPage": 31,
+      "pageEnd": 31,
+      "sourceId": "CT-NV-2018",
+      "text": "Sử dụng được từ điển học sinh để tìm từ và nghĩa của các từ ngữ mới.",
+      "id": "TV-L4-D-003",
+      "sourceUnitId": "CT18-U126",
+      "codes": {
+        "P": null,
+        "A": null,
+        "T": 1
+      },
+      "reasons": {
+        "P": "Chưa đủ căn cứ tường minh trong đơn vị để gán mức; không suy từ lớp.",
+        "A": "Chưa đủ căn cứ tường minh trong đơn vị để gán mức; không suy từ lớp.",
+        "T": "Yêu cầu nhận biết hoặc tra cứu thông tin trực tiếp, chưa nêu phát triển ý."
+      }
+    },
+    {
+      "grade": 4,
+      "skill": "Đọc",
+      "section": "KĨ THUẬT ĐỌC",
+      "context": "",
+      "page": 31,
+      "printedPage": 31,
+      "pageEnd": 31,
+      "sourceId": "CT-NV-2018",
+      "text": "Ghi chép được vắn tắt những ý tưởng, chi tiết quan trọng vào phiếu đọc sách hoặc sổ tay.",
+      "id": "TV-L4-D-004",
+      "sourceUnitId": "CT18-U127",
+      "codes": {
+        "P": null,
+        "A": null,
+        "T": 2
+      },
+      "reasons": {
+        "P": "Chưa đủ căn cứ tường minh trong đơn vị để gán mức; không suy từ lớp.",
+        "A": "Chưa đủ căn cứ tường minh trong đơn vị để gán mức; không suy từ lớp.",
+        "T": "Yêu cầu chọn và ghi lại thông tin quan trọng, vượt sao chép đơn thuần."
+      }
+    },
+    {
+      "grade": 4,
+      "skill": "Đọc",
+      "section": "ĐỌC HIỂU · Văn bản văn học · Đọc hiểu nội dung",
+      "context": "",
+      "page": 31,
+      "printedPage": 31,
+      "pageEnd": 32,
+      "sourceId": "CT-NV-2018",
+      "text": "Nhận biết được một số chi tiết và nội dung chính của văn bản; dựa vào gợi ý hiểu được điều tác giả muốn nói qua văn bản.",
+      "id": "TV-L4-D-005",
+      "sourceUnitId": "CT18-U128",
+      "codes": {
+        "P": null,
+        "A": 1,
+        "T": 2
+      },
+      "reasons": {
+        "P": "Chưa đủ căn cứ tường minh trong đơn vị để gán mức; không suy từ lớp.",
+        "A": "Có mẫu, gợi ý, khung hoặc trợ giúp được nêu trực tiếp trong đơn vị.",
+        "T": "Yêu cầu lựa chọn, sắp xếp, khái quát hoặc trình bày lại thông tin theo mục đích xác định."
+      }
+    },
+    {
+      "grade": 4,
+      "skill": "Đọc",
+      "section": "ĐỌC HIỂU · Văn bản văn học · Đọc hiểu nội dung",
+      "context": "",
+      "page": 32,
+      "printedPage": 32,
+      "pageEnd": 32,
+      "sourceId": "CT-NV-2018",
+      "text": "Tóm tắt được văn bản truyện đơn giản.",
+      "id": "TV-L4-D-006",
+      "sourceUnitId": "CT18-U129",
+      "codes": {
+        "P": null,
+        "A": null,
+        "T": 2
+      },
+      "reasons": {
+        "P": "Chưa đủ căn cứ tường minh trong đơn vị để gán mức; không suy từ lớp.",
+        "A": "Chưa đủ căn cứ tường minh trong đơn vị để gán mức; không suy từ lớp.",
+        "T": "Yêu cầu lựa chọn, sắp xếp, khái quát hoặc trình bày lại thông tin theo mục đích xác định."
+      }
+    },
+    {
+      "grade": 4,
+      "skill": "Đọc",
+      "section": "ĐỌC HIỂU · Văn bản văn học · Đọc hiểu nội dung",
+      "context": "",
+      "page": 32,
+      "printedPage": 32,
+      "pageEnd": 32,
+      "sourceId": "CT-NV-2018",
+      "text": "Nhận biết được chủ đề văn bản.",
+      "id": "TV-L4-D-007",
+      "sourceUnitId": "CT18-U130",
+      "codes": {
+        "P": null,
+        "A": null,
+        "T": 1
+      },
+      "reasons": {
+        "P": "Chưa đủ căn cứ tường minh trong đơn vị để gán mức; không suy từ lớp.",
+        "A": "Chưa đủ căn cứ tường minh trong đơn vị để gán mức; không suy từ lớp.",
+        "T": "Yêu cầu nhận biết, trả lời, tái hiện hoặc điền thông tin trực tiếp; chưa nêu thao tác tạo ý/lập luận cao hơn."
+      }
+    },
+    {
+      "grade": 4,
+      "skill": "Đọc",
+      "section": "ĐỌC HIỂU · Văn bản văn học · Đọc hiểu hình thức",
+      "context": "",
+      "page": 32,
+      "printedPage": 32,
+      "pageEnd": 32,
+      "sourceId": "CT-NV-2018",
+      "text": "Nhận biết được đặc điểm của nhân vật thể hiện qua hình dáng, điệu bộ, hành động, lời thoại.",
+      "id": "TV-L4-D-008",
+      "sourceUnitId": "CT18-U131",
+      "codes": {
+        "P": null,
+        "A": null,
+        "T": 1
+      },
+      "reasons": {
+        "P": "Chưa đủ căn cứ tường minh trong đơn vị để gán mức; không suy từ lớp.",
+        "A": "Chưa đủ căn cứ tường minh trong đơn vị để gán mức; không suy từ lớp.",
+        "T": "Yêu cầu nhận biết, trả lời, tái hiện hoặc điền thông tin trực tiếp; chưa nêu thao tác tạo ý/lập luận cao hơn."
+      }
+    },
+    {
+      "grade": 4,
+      "skill": "Đọc",
+      "section": "ĐỌC HIỂU · Văn bản văn học · Đọc hiểu hình thức",
+      "context": "",
+      "page": 32,
+      "printedPage": 32,
+      "pageEnd": 32,
+      "sourceId": "CT-NV-2018",
+      "text": "Nhận biết được trình tự sắp xếp các sự việc trong câu chuyện theo quan hệ nhân quả.",
+      "id": "TV-L4-D-009",
+      "sourceUnitId": "CT18-U132",
+      "codes": {
+        "P": 3,
+        "A": null,
+        "T": 2
+      },
+      "reasons": {
+        "P": "Văn bản nêu bài hoàn chỉnh, bố cục nhiều phần hoặc quan hệ giữa các chi tiết; đây là căn cứ cấu trúc, không phải tên lớp.",
+        "A": "Chưa đủ căn cứ tường minh trong đơn vị để gán mức; không suy từ lớp.",
+        "T": "Yêu cầu lựa chọn, sắp xếp, khái quát hoặc trình bày lại thông tin theo mục đích xác định."
+      }
+    },
+    {
+      "grade": 4,
+      "skill": "Đọc",
+      "section": "ĐỌC HIỂU · Văn bản văn học · Đọc hiểu hình thức",
+      "context": "",
+      "page": 32,
+      "printedPage": 32,
+      "pageEnd": 32,
+      "sourceId": "CT-NV-2018",
+      "text": "Nhận biết được quan hệ giữa các nhân vật trong câu chuyện thể hiện qua cách xưng hô.",
+      "id": "TV-L4-D-010",
+      "sourceUnitId": "CT18-U133",
+      "codes": {
+        "P": null,
+        "A": null,
+        "T": 1
+      },
+      "reasons": {
+        "P": "Chưa đủ căn cứ tường minh trong đơn vị để gán mức; không suy từ lớp.",
+        "A": "Chưa đủ căn cứ tường minh trong đơn vị để gán mức; không suy từ lớp.",
+        "T": "Yêu cầu nhận biết, trả lời, tái hiện hoặc điền thông tin trực tiếp; chưa nêu thao tác tạo ý/lập luận cao hơn."
+      }
+    },
+    {
+      "grade": 4,
+      "skill": "Đọc",
+      "section": "ĐỌC HIỂU · Văn bản văn học · Đọc hiểu hình thức",
+      "context": "",
+      "page": 32,
+      "printedPage": 32,
+      "pageEnd": 32,
+      "sourceId": "CT-NV-2018",
+      "text": "Nhận biết được hình ảnh trong thơ, lời thoại trong văn bản kịch",
+      "id": "TV-L4-D-011",
+      "sourceUnitId": "CT18-U134",
+      "codes": {
+        "P": null,
+        "A": null,
+        "T": 1
+      },
+      "reasons": {
+        "P": "Chưa đủ căn cứ tường minh trong đơn vị để gán mức; không suy từ lớp.",
+        "A": "Chưa đủ căn cứ tường minh trong đơn vị để gán mức; không suy từ lớp.",
+        "T": "Yêu cầu nhận biết, trả lời, tái hiện hoặc điền thông tin trực tiếp; chưa nêu thao tác tạo ý/lập luận cao hơn."
+      }
+    },
+    {
+      "grade": 4,
+      "skill": "Đọc",
+      "section": "ĐỌC HIỂU · Văn bản văn học · Đọc hiểu hình thức",
+      "context": "",
+      "page": 32,
+      "printedPage": 32,
+      "pageEnd": 32,
+      "sourceId": "CT-NV-2018",
+      "text": "Hiểu tác dụng của biện pháp tu từ nhân hoá.",
+      "id": "TV-L4-D-012",
+      "sourceUnitId": "CT18-U135",
+      "codes": {
+        "P": null,
+        "A": null,
+        "T": 1
+      },
+      "reasons": {
+        "P": "Chưa đủ căn cứ tường minh trong đơn vị để gán mức; không suy từ lớp.",
+        "A": "Chưa đủ căn cứ tường minh trong đơn vị để gán mức; không suy từ lớp.",
+        "T": "Yêu cầu nhận biết, trả lời, tái hiện hoặc điền thông tin trực tiếp; chưa nêu thao tác tạo ý/lập luận cao hơn."
+      }
+    },
+    {
+      "grade": 4,
+      "skill": "Đọc",
+      "section": "ĐỌC HIỂU · Văn bản văn học · Liên hệ, so sánh, kết nối",
+      "context": "",
+      "page": 32,
+      "printedPage": 32,
+      "pageEnd": 32,
+      "sourceId": "CT-NV-2018",
+      "text": "Nêu được tình cảm, suy nghĩ của bản thân sau khi đọc văn bản.",
+      "id": "TV-L4-D-013",
+      "sourceUnitId": "CT18-U136",
+      "codes": {
+        "P": null,
+        "A": null,
+        "T": 3
+      },
+      "reasons": {
+        "P": "Chưa đủ căn cứ tường minh trong đơn vị để gán mức; không suy từ lớp.",
+        "A": "Chưa đủ căn cứ tường minh trong đơn vị để gán mức; không suy từ lớp.",
+        "T": "Yêu cầu phát triển ý, liên hệ, giải thích, diễn đạt cảm nhận hoặc ý kiến. Không suy chất lượng thực hiện của học sinh."
+      }
+    },
+    {
+      "grade": 4,
+      "skill": "Đọc",
+      "section": "ĐỌC HIỂU · Văn bản văn học · Liên hệ, so sánh, kết nối",
+      "context": "",
+      "page": 32,
+      "printedPage": 32,
+      "pageEnd": 32,
+      "sourceId": "CT-NV-2018",
+      "text": "Nêu được câu chuyện, bài hoặc đoạn thơ mà mình yêu thích nhất và giải thích vì sao.",
+      "id": "TV-L4-D-014",
+      "sourceUnitId": "CT18-U137",
+      "codes": {
+        "P": null,
+        "A": null,
+        "T": 3
+      },
+      "reasons": {
+        "P": "Chưa đủ căn cứ tường minh trong đơn vị để gán mức; không suy từ lớp.",
+        "A": "Chưa đủ căn cứ tường minh trong đơn vị để gán mức; không suy từ lớp.",
+        "T": "Yêu cầu phát triển ý, liên hệ, giải thích, diễn đạt cảm nhận hoặc ý kiến. Không suy chất lượng thực hiện của học sinh."
+      }
+    },
+    {
+      "grade": 4,
+      "skill": "Đọc",
+      "section": "ĐỌC HIỂU · Văn bản văn học · Liên hệ, so sánh, kết nối",
+      "context": "",
+      "page": 32,
+      "printedPage": 32,
+      "pageEnd": 32,
+      "sourceId": "CT-NV-2018",
+      "text": "Nêu được cách ứng xử của bản thân nếu gặp những tình huống tương tự như tình huống của nhân vật trong tác phẩm.",
+      "id": "TV-L4-D-015",
+      "sourceUnitId": "CT18-U138",
+      "codes": {
+        "P": null,
+        "A": null,
+        "T": null
+      },
+      "reasons": {
+        "P": "Chưa đủ căn cứ tường minh trong đơn vị để gán mức; không suy từ lớp.",
+        "A": "Chưa đủ căn cứ tường minh trong đơn vị để gán mức; không suy từ lớp.",
+        "T": "Không áp dụng hoặc chưa đủ căn cứ: yêu cầu chủ yếu về thái độ, nghi thức, lượt lời hay phương tiện biểu đạt; không tự suy mức tạo lập."
+      }
+    },
+    {
+      "grade": 4,
+      "skill": "Đọc",
+      "section": "ĐỌC HIỂU · Văn bản văn học · Đọc mở rộng",
+      "context": "",
+      "page": 32,
+      "printedPage": 32,
+      "pageEnd": 32,
+      "sourceId": "CT-NV-2018",
+      "text": "Trong 1 năm học, đọc tối thiểu 35 văn bản văn học (bao gồm văn bản được hướng dẫn đọc trên mạng Internet) có thể loại và độ dài tương đương với các văn bản đã học.",
+      "id": "TV-L4-D-016",
+      "sourceUnitId": "CT18-U139",
+      "codes": {
+        "P": null,
+        "A": null,
+        "T": null
+      },
+      "reasons": {
+        "P": "Yêu cầu số lượng đọc/thuộc và tương đương ngữ liệu; cần ngữ cảnh ngữ liệu để đo cấu trúc, không suy mức từ lớp hoặc số văn bản.",
+        "A": "Chưa đủ căn cứ tường minh trong đơn vị để gán mức; không suy từ lớp.",
+        "T": "Không áp dụng hoặc chưa đủ căn cứ: trọng tâm là kỹ thuật đọc/viết hay số lượng đọc, chưa mô tả đầu ra thông tin cần mã hóa."
+      }
+    },
+    {
+      "grade": 4,
+      "skill": "Đọc",
+      "section": "ĐỌC HIỂU · Văn bản văn học · Đọc mở rộng",
+      "context": "",
+      "page": 32,
+      "printedPage": 32,
+      "pageEnd": 32,
+      "sourceId": "CT-NV-2018",
+      "text": "Thuộc lòng ít nhất 10 đoạn thơ, bài thơ hoặc đoạn văn đã học; mỗi đoạn thơ, bài thơ, đoạn văn có độ dài khoảng 80 chữ.",
+      "id": "TV-L4-D-017",
+      "sourceUnitId": "CT18-U140",
+      "codes": {
+        "P": null,
+        "A": null,
+        "T": null
+      },
+      "reasons": {
+        "P": "Yêu cầu số lượng đọc/thuộc và tương đương ngữ liệu; cần ngữ cảnh ngữ liệu để đo cấu trúc, không suy mức từ lớp hoặc số văn bản.",
+        "A": "Chưa đủ căn cứ tường minh trong đơn vị để gán mức; không suy từ lớp.",
+        "T": "Không áp dụng hoặc chưa đủ căn cứ: trọng tâm là kỹ thuật đọc/viết hay số lượng đọc, chưa mô tả đầu ra thông tin cần mã hóa."
+      }
+    },
+    {
+      "grade": 4,
+      "skill": "Đọc",
+      "section": "ĐỌC HIỂU · Văn bản thông tin · Đọc hiểu nội dung",
+      "context": "",
+      "page": 33,
+      "printedPage": 33,
+      "pageEnd": 33,
+      "sourceId": "CT-NV-2018",
+      "text": "Nhận biết được những thông tin chính trong văn bản.",
+      "id": "TV-L4-D-018",
+      "sourceUnitId": "CT18-U141",
+      "codes": {
+        "P": null,
+        "A": null,
+        "T": 2
+      },
+      "reasons": {
+        "P": "Chưa đủ căn cứ tường minh trong đơn vị để gán mức; không suy từ lớp.",
+        "A": "Chưa đủ căn cứ tường minh trong đơn vị để gán mức; không suy từ lớp.",
+        "T": "Yêu cầu lựa chọn, sắp xếp, khái quát hoặc trình bày lại thông tin theo mục đích xác định."
+      }
+    },
+    {
+      "grade": 4,
+      "skill": "Đọc",
+      "section": "ĐỌC HIỂU · Văn bản thông tin · Đọc hiểu nội dung",
+      "context": "",
+      "page": 33,
+      "printedPage": 33,
+      "pageEnd": 33,
+      "sourceId": "CT-NV-2018",
+      "text": "Biết tóm tắt văn bản.",
+      "id": "TV-L4-D-019",
+      "sourceUnitId": "CT18-U142",
+      "codes": {
+        "P": null,
+        "A": null,
+        "T": 2
+      },
+      "reasons": {
+        "P": "Chưa đủ căn cứ tường minh trong đơn vị để gán mức; không suy từ lớp.",
+        "A": "Chưa đủ căn cứ tường minh trong đơn vị để gán mức; không suy từ lớp.",
+        "T": "Yêu cầu lựa chọn, sắp xếp, khái quát hoặc trình bày lại thông tin theo mục đích xác định."
+      }
+    },
+    {
+      "grade": 4,
+      "skill": "Đọc",
+      "section": "ĐỌC HIỂU · Văn bản thông tin · Đọc hiểu hình thức",
+      "context": "",
+      "page": 33,
+      "printedPage": 33,
+      "pageEnd": 33,
+      "sourceId": "CT-NV-2018",
+      "text": "Nhận biết được đặc điểm của một số loại văn bản thông dụng, đơn giản và mối quan hệ giữa đặc điểm văn bản với mục đích của nó: văn bản chỉ dẫn các bước thực hiện một công việc hoặc cách làm, cách sử dụng một sản phẩm; thư thăm hỏi, thư cảm ơn hoặc xin lỗi; đơn (xin nghỉ học, xin nhập học); giấy mời, báo cáo công việc.",
+      "id": "TV-L4-D-020",
+      "sourceUnitId": "CT18-U143",
+      "codes": {
+        "P": 2,
+        "A": null,
+        "T": 1
+      },
+      "reasons": {
+        "P": "Nêu rõ đoạn hoặc dạng văn bản có cách tổ chức quen thuộc; chưa có căn cứ nhiều phần/tầng để gán mức cao hơn.",
+        "A": "Chưa đủ căn cứ tường minh trong đơn vị để gán mức; không suy từ lớp.",
+        "T": "Yêu cầu nhận biết, trả lời, tái hiện hoặc điền thông tin trực tiếp; chưa nêu thao tác tạo ý/lập luận cao hơn."
+      }
+    },
+    {
+      "grade": 4,
+      "skill": "Đọc",
+      "section": "ĐỌC HIỂU · Văn bản thông tin · Đọc hiểu hình thức",
+      "context": "",
+      "page": 33,
+      "printedPage": 33,
+      "pageEnd": 33,
+      "sourceId": "CT-NV-2018",
+      "text": "Nhận biết được bố cục của một văn bản thông tin thông thường: phần đầu, phần giữa (chính) và phần cuối.",
+      "id": "TV-L4-D-021",
+      "sourceUnitId": "CT18-U144",
+      "codes": {
+        "P": 3,
+        "A": null,
+        "T": 1
+      },
+      "reasons": {
+        "P": "Văn bản nêu bài hoàn chỉnh, bố cục nhiều phần hoặc quan hệ giữa các chi tiết; đây là căn cứ cấu trúc, không phải tên lớp.",
+        "A": "Chưa đủ căn cứ tường minh trong đơn vị để gán mức; không suy từ lớp.",
+        "T": "Yêu cầu nhận biết, trả lời, tái hiện hoặc điền thông tin trực tiếp; chưa nêu thao tác tạo ý/lập luận cao hơn."
+      }
+    },
+    {
+      "grade": 4,
+      "skill": "Đọc",
+      "section": "ĐỌC HIỂU · Văn bản thông tin · Liên hệ, so sánh, kết nối",
+      "context": "",
+      "page": 33,
+      "printedPage": 33,
+      "pageEnd": 33,
+      "sourceId": "CT-NV-2018",
+      "text": "Nêu được một vấn đề có ý nghĩa đối với bản thân hay cộng đồng được gợi ra từ văn bản đã đọc.",
+      "id": "TV-L4-D-022",
+      "sourceUnitId": "CT18-U145",
+      "codes": {
+        "P": null,
+        "A": null,
+        "T": null
+      },
+      "reasons": {
+        "P": "Chưa đủ căn cứ tường minh trong đơn vị để gán mức; không suy từ lớp.",
+        "A": "Chưa đủ căn cứ tường minh trong đơn vị để gán mức; không suy từ lớp.",
+        "T": "Không áp dụng hoặc chưa đủ căn cứ: yêu cầu chủ yếu về thái độ, nghi thức, lượt lời hay phương tiện biểu đạt; không tự suy mức tạo lập."
+      }
+    },
+    {
+      "grade": 4,
+      "skill": "Đọc",
+      "section": "ĐỌC HIỂU · Văn bản thông tin · Liên hệ, so sánh, kết nối",
+      "context": "",
+      "page": 33,
+      "printedPage": 33,
+      "pageEnd": 33,
+      "sourceId": "CT-NV-2018",
+      "text": "Nhận biết được thông tin qua hình ảnh, số liệu trong văn bản (văn bản in hoặc văn bản điện tử).",
+      "id": "TV-L4-D-023",
+      "sourceUnitId": "CT18-U146",
+      "codes": {
+        "P": null,
+        "A": null,
+        "T": 1
+      },
+      "reasons": {
+        "P": "Chưa đủ căn cứ tường minh trong đơn vị để gán mức; không suy từ lớp.",
+        "A": "Chưa đủ căn cứ tường minh trong đơn vị để gán mức; không suy từ lớp.",
+        "T": "Yêu cầu nhận biết, trả lời, tái hiện hoặc điền thông tin trực tiếp; chưa nêu thao tác tạo ý/lập luận cao hơn."
+      }
+    },
+    {
+      "grade": 4,
+      "skill": "Đọc",
+      "section": "ĐỌC HIỂU · Văn bản thông tin · Đọc mở rộng",
+      "context": "",
+      "page": 33,
+      "printedPage": 33,
+      "pageEnd": 33,
+      "sourceId": "CT-NV-2018",
+      "text": "Trong 1 năm học, đọc tối thiểu 18 văn bản thông tin (bao gồm văn bản được hướng dẫn đọc trên mạng Internet) có kiểu văn bản và độ dài tương đương với các văn bản đã học.",
+      "id": "TV-L4-D-024",
+      "sourceUnitId": "CT18-U147",
+      "codes": {
+        "P": null,
+        "A": null,
+        "T": null
+      },
+      "reasons": {
+        "P": "Yêu cầu số lượng đọc/thuộc và tương đương ngữ liệu; cần ngữ cảnh ngữ liệu để đo cấu trúc, không suy mức từ lớp hoặc số văn bản.",
+        "A": "Chưa đủ căn cứ tường minh trong đơn vị để gán mức; không suy từ lớp.",
+        "T": "Không áp dụng hoặc chưa đủ căn cứ: trọng tâm là kỹ thuật đọc/viết hay số lượng đọc, chưa mô tả đầu ra thông tin cần mã hóa."
+      }
+    },
+    {
+      "grade": 4,
+      "skill": "Viết",
+      "section": "KĨ THUẬT VIẾT",
+      "context": "",
+      "page": 34,
+      "printedPage": 34,
+      "pageEnd": 34,
+      "sourceId": "CT-NV-2018",
+      "text": "Viết đúng các tên riêng của tổ chức, cơ quan.",
+      "id": "TV-L4-V-001",
+      "sourceUnitId": "CT18-U148",
+      "codes": {
+        "P": null,
+        "A": null,
+        "T": null
+      },
+      "reasons": {
+        "P": "Không áp dụng thang cấu trúc văn bản cho yêu cầu kỹ thuật chữ viết/chính tả; dung lượng không tự chứng minh mức phức tạp.",
+        "A": "Chưa đủ căn cứ tường minh trong đơn vị để gán mức; không suy từ lớp.",
+        "T": "Không áp dụng hoặc chưa đủ căn cứ: trọng tâm là kỹ thuật đọc/viết hay số lượng đọc, chưa mô tả đầu ra thông tin cần mã hóa."
+      }
+    },
+    {
+      "grade": 4,
+      "skill": "Viết",
+      "section": "VIẾT ĐOẠN VĂN, VĂN BẢN · Quy trình viết",
+      "context": "",
+      "page": 34,
+      "printedPage": 34,
+      "pageEnd": 34,
+      "sourceId": "CT-NV-2018",
+      "text": "Biết viết theo các bước: xác định nội dung viết (viết về cái gì); quan sát và tìm tư liệu để viết; hình thành ý chính cho đoạn, bài viết; viết đoạn, bài; chỉnh sửa (bố cục, dùng từ, đặt câu, chính tả).",
+      "id": "TV-L4-V-002",
+      "sourceUnitId": "CT18-U149",
+      "codes": {
+        "P": 3,
+        "A": 2,
+        "T": 3
+      },
+      "reasons": {
+        "P": "Văn bản nêu bài hoàn chỉnh, bố cục nhiều phần hoặc quan hệ giữa các chi tiết; đây là căn cứ cấu trúc, không phải tên lớp.",
+        "A": "Quy trình nêu các bước và phần chỉnh sửa. Chưa đủ căn cứ để coi toàn bộ quá trình là tự chủ hoàn toàn.",
+        "T": "Quy trình yêu cầu hình thành và tổ chức ý thành sản phẩm, có thể gồm chỉnh sửa; không suy mức sáng tạo 4."
+      }
+    },
+    {
+      "grade": 4,
+      "skill": "Viết",
+      "section": "VIẾT ĐOẠN VĂN, VĂN BẢN · Quy trình viết",
+      "context": "",
+      "page": 34,
+      "printedPage": 34,
+      "pageEnd": 34,
+      "sourceId": "CT-NV-2018",
+      "text": "Viết đoạn văn, bài văn thể hiện chủ đề, ý tưởng chính; phù hợp với yêu cầu về kiểu, loại văn bản; có mở đầu, triển khai, kết thúc; các câu, đoạn có mối liên kết với nhau.",
+      "id": "TV-L4-V-003",
+      "sourceUnitId": "CT18-U150",
+      "codes": {
+        "P": 3,
+        "A": null,
+        "T": 3
+      },
+      "reasons": {
+        "P": "Văn bản nêu bài hoàn chỉnh, bố cục nhiều phần hoặc quan hệ giữa các chi tiết; đây là căn cứ cấu trúc, không phải tên lớp.",
+        "A": "Chưa đủ căn cứ tường minh trong đơn vị để gán mức; không suy từ lớp.",
+        "T": "Quy trình yêu cầu hình thành và tổ chức ý thành sản phẩm, có thể gồm chỉnh sửa; không suy mức sáng tạo 4."
+      }
+    },
+    {
+      "grade": 4,
+      "skill": "Viết",
+      "section": "VIẾT ĐOẠN VĂN, VĂN BẢN · Thực hành viết",
+      "context": "",
+      "page": 34,
+      "printedPage": 34,
+      "pageEnd": 34,
+      "sourceId": "CT-NV-2018",
+      "text": "Viết được bài văn thuật lại một sự việc đã chứng kiến (nhìn, xem) hoặc tham gia và chia sẻ suy nghĩ, tình cảm của mình về sự việc đó.",
+      "id": "TV-L4-V-004",
+      "sourceUnitId": "CT18-U151",
+      "codes": {
+        "P": 3,
+        "A": null,
+        "T": 3
+      },
+      "reasons": {
+        "P": "Văn bản nêu bài hoàn chỉnh, bố cục nhiều phần hoặc quan hệ giữa các chi tiết; đây là căn cứ cấu trúc, không phải tên lớp.",
+        "A": "Chưa đủ căn cứ tường minh trong đơn vị để gán mức; không suy từ lớp.",
+        "T": "Yêu cầu phát triển ý, liên hệ, giải thích, diễn đạt cảm nhận hoặc ý kiến. Không suy chất lượng thực hiện của học sinh."
+      }
+    },
+    {
+      "grade": 4,
+      "skill": "Viết",
+      "section": "VIẾT ĐOẠN VĂN, VĂN BẢN · Thực hành viết",
+      "context": "",
+      "page": 34,
+      "printedPage": 34,
+      "pageEnd": 34,
+      "sourceId": "CT-NV-2018",
+      "text": "Viết được bài văn kể lại câu chuyện đã đọc, đã nghe hoặc viết đoạn văn tưởng tượng dựa vào câu chuyện đã đọc, đã nghe.",
+      "id": "TV-L4-V-005",
+      "sourceUnitId": "CT18-U152",
+      "codes": {
+        "P": 3,
+        "A": null,
+        "T": 4
+      },
+      "reasons": {
+        "P": "Văn bản nêu bài hoàn chỉnh, bố cục nhiều phần hoặc quan hệ giữa các chi tiết; đây là căn cứ cấu trúc, không phải tên lớp.",
+        "A": "Chưa đủ căn cứ tường minh trong đơn vị để gán mức; không suy từ lớp.",
+        "T": "Nêu trực tiếp sáng tạo/tưởng tượng hoặc xây dựng lí lẽ, dẫn chứng để củng cố/thuyết phục; dùng trần yêu cầu của đơn vị."
+      }
+    },
+    {
+      "grade": 4,
+      "skill": "Viết",
+      "section": "VIẾT ĐOẠN VĂN, VĂN BẢN · Thực hành viết",
+      "context": "",
+      "page": 34,
+      "printedPage": 34,
+      "pageEnd": 34,
+      "sourceId": "CT-NV-2018",
+      "text": "Viết được bài văn miêu tả con vật, cây cối; sử dụng nhân hoá và những từ ngữ gợi lên đặc điểm nổi bật của đối tượng được tả.",
+      "id": "TV-L4-V-006",
+      "sourceUnitId": "CT18-U153",
+      "codes": {
+        "P": 3,
+        "A": null,
+        "T": 3
+      },
+      "reasons": {
+        "P": "Văn bản nêu bài hoàn chỉnh, bố cục nhiều phần hoặc quan hệ giữa các chi tiết; đây là căn cứ cấu trúc, không phải tên lớp.",
+        "A": "Chưa đủ căn cứ tường minh trong đơn vị để gán mức; không suy từ lớp.",
+        "T": "Yêu cầu phát triển nội dung thành đoạn/bài hoặc chuỗi câu có chủ đề, vượt điền thông tin hoặc tái hiện ngắn."
+      }
+    },
+    {
+      "grade": 4,
+      "skill": "Viết",
+      "section": "VIẾT ĐOẠN VĂN, VĂN BẢN · Thực hành viết",
+      "context": "",
+      "page": 34,
+      "printedPage": 34,
+      "pageEnd": 34,
+      "sourceId": "CT-NV-2018",
+      "text": "Viết được đoạn văn nêu tình cảm, cảm xúc của bản thân về một nhân vật trong văn học hoặc một người gần gũi, thân thiết.",
+      "id": "TV-L4-V-007",
+      "sourceUnitId": "CT18-U154",
+      "codes": {
+        "P": 2,
+        "A": null,
+        "T": 3
+      },
+      "reasons": {
+        "P": "Nêu rõ đoạn hoặc dạng văn bản có cách tổ chức quen thuộc; chưa có căn cứ nhiều phần/tầng để gán mức cao hơn.",
+        "A": "Chưa đủ căn cứ tường minh trong đơn vị để gán mức; không suy từ lớp.",
+        "T": "Yêu cầu phát triển ý, liên hệ, giải thích, diễn đạt cảm nhận hoặc ý kiến. Không suy chất lượng thực hiện của học sinh."
+      }
+    },
+    {
+      "grade": 4,
+      "skill": "Viết",
+      "section": "VIẾT ĐOẠN VĂN, VĂN BẢN · Thực hành viết",
+      "context": "",
+      "page": 34,
+      "printedPage": 34,
+      "pageEnd": 34,
+      "sourceId": "CT-NV-2018",
+      "text": "Viết được đoạn văn ngắn nêu lí do vì sao mình thích câu chuyện đã đọc hoặc đã nghe.",
+      "id": "TV-L4-V-008",
+      "sourceUnitId": "CT18-U155",
+      "codes": {
+        "P": 1,
+        "A": null,
+        "T": 3
+      },
+      "reasons": {
+        "P": "Đối tượng được nêu rõ ngắn/đơn giản; không nâng mức chỉ vì có từ \"đoạn văn\" khi chưa có quan hệ cấu trúc cao hơn.",
+        "A": "Chưa đủ căn cứ tường minh trong đơn vị để gán mức; không suy từ lớp.",
+        "T": "Yêu cầu phát triển ý, liên hệ, giải thích, diễn đạt cảm nhận hoặc ý kiến. Không suy chất lượng thực hiện của học sinh."
+      }
+    },
+    {
+      "grade": 4,
+      "skill": "Viết",
+      "section": "VIẾT ĐOẠN VĂN, VĂN BẢN · Thực hành viết",
+      "context": "",
+      "page": 34,
+      "printedPage": 34,
+      "pageEnd": 34,
+      "sourceId": "CT-NV-2018",
+      "text": "Viết được văn bản ngắn hướng dẫn các bước thực hiện một công việc hoặc làm, sử dụng một sản phẩm gồm 2 – 3 bước.",
+      "id": "TV-L4-V-009",
+      "sourceUnitId": "CT18-U156",
+      "codes": {
+        "P": 1,
+        "A": null,
+        "T": null
+      },
+      "reasons": {
+        "P": "Đối tượng được nêu rõ ngắn/đơn giản; không nâng mức chỉ vì có từ \"đoạn văn\" khi chưa có quan hệ cấu trúc cao hơn.",
+        "A": "Chưa đủ căn cứ tường minh trong đơn vị để gán mức; không suy từ lớp.",
+        "T": "Không áp dụng hoặc chưa đủ căn cứ: yêu cầu chủ yếu về thái độ, nghi thức, lượt lời hay phương tiện biểu đạt; không tự suy mức tạo lập."
+      }
+    },
+    {
+      "grade": 4,
+      "skill": "Viết",
+      "section": "VIẾT ĐOẠN VĂN, VĂN BẢN · Thực hành viết",
+      "context": "",
+      "page": 34,
+      "printedPage": 34,
+      "pageEnd": 34,
+      "sourceId": "CT-NV-2018",
+      "text": "Viết được báo cáo thảo luận nhóm, đơn theo mẫu, thư cho người thân, bạn bè.",
+      "id": "TV-L4-V-010",
+      "sourceUnitId": "CT18-U157",
+      "codes": {
+        "P": 2,
+        "A": 1,
+        "T": null
+      },
+      "reasons": {
+        "P": "Nêu rõ đoạn hoặc dạng văn bản có cách tổ chức quen thuộc; chưa có căn cứ nhiều phần/tầng để gán mức cao hơn.",
+        "A": "Có mẫu, gợi ý, khung hoặc trợ giúp được nêu trực tiếp trong đơn vị.",
+        "T": "Không áp dụng hoặc chưa đủ căn cứ: yêu cầu chủ yếu về thái độ, nghi thức, lượt lời hay phương tiện biểu đạt; không tự suy mức tạo lập."
+      }
+    },
+    {
+      "grade": 4,
+      "skill": "Nói",
+      "section": "Nói và Nghe · Nói",
+      "context": "",
+      "page": 35,
+      "printedPage": 35,
+      "pageEnd": 35,
+      "sourceId": "CT-NV-2018",
+      "text": "Nói rõ ràng, tập trung vào mục đích và đề tài; có thái độ tự tin; biết kết hợp cử chỉ, điệu bộ để tăng hiệu quả giao tiếp.",
+      "id": "TV-L4-N-001",
+      "sourceUnitId": "CT18-U158",
+      "codes": {
+        "P": null,
+        "A": null,
+        "T": 2
+      },
+      "reasons": {
+        "P": "Chưa đủ căn cứ tường minh trong đơn vị để gán mức; không suy từ lớp.",
+        "A": "Chưa đủ căn cứ tường minh trong đơn vị để gán mức; không suy từ lớp.",
+        "T": "Yêu cầu lựa chọn, sắp xếp, khái quát hoặc trình bày lại thông tin theo mục đích xác định."
+      }
+    },
+    {
+      "grade": 4,
+      "skill": "Nói",
+      "section": "Nói và Nghe · Nói",
+      "context": "",
+      "page": 35,
+      "printedPage": 35,
+      "pageEnd": 35,
+      "sourceId": "CT-NV-2018",
+      "text": "Nói được về một đề tài có sử dụng các phương tiện hỗ trợ (ví dụ: tranh ảnh, sơ đồ,...).",
+      "id": "TV-L4-N-002",
+      "sourceUnitId": "CT18-U159",
+      "codes": {
+        "P": null,
+        "A": null,
+        "T": null
+      },
+      "reasons": {
+        "P": "Chưa đủ căn cứ tường minh trong đơn vị để gán mức; không suy từ lớp.",
+        "A": "Chưa đủ căn cứ tường minh trong đơn vị để gán mức; không suy từ lớp.",
+        "T": "Không áp dụng hoặc chưa đủ căn cứ: yêu cầu chủ yếu về thái độ, nghi thức, lượt lời hay phương tiện biểu đạt; không tự suy mức tạo lập."
+      }
+    },
+    {
+      "grade": 4,
+      "skill": "Nói",
+      "section": "Nói và Nghe · Nói",
+      "context": "",
+      "page": 35,
+      "printedPage": 35,
+      "pageEnd": 35,
+      "sourceId": "CT-NV-2018",
+      "text": "Kể lại được một sự việc đã tham gia và chia sẻ cảm xúc, suy nghĩ về sự việc đó.",
+      "id": "TV-L4-N-003",
+      "sourceUnitId": "CT18-U160",
+      "codes": {
+        "P": null,
+        "A": null,
+        "T": 3
+      },
+      "reasons": {
+        "P": "Chưa đủ căn cứ tường minh trong đơn vị để gán mức; không suy từ lớp.",
+        "A": "Chưa đủ căn cứ tường minh trong đơn vị để gán mức; không suy từ lớp.",
+        "T": "Yêu cầu phát triển ý, liên hệ, giải thích, diễn đạt cảm nhận hoặc ý kiến. Không suy chất lượng thực hiện của học sinh."
+      }
+    },
+    {
+      "grade": 4,
+      "skill": "Nói",
+      "section": "Nói và Nghe · Nói",
+      "context": "",
+      "page": 35,
+      "printedPage": 35,
+      "pageEnd": 35,
+      "sourceId": "CT-NV-2018",
+      "text": "Trình bày được lí lẽ để củng cố cho một ý kiến hoặc nhận định về một vấn đề gần gũi với đời sống.",
+      "id": "TV-L4-N-004",
+      "sourceUnitId": "CT18-U161",
+      "codes": {
+        "P": null,
+        "A": null,
+        "T": 4
+      },
+      "reasons": {
+        "P": "Chưa đủ căn cứ tường minh trong đơn vị để gán mức; không suy từ lớp.",
+        "A": "Chưa đủ căn cứ tường minh trong đơn vị để gán mức; không suy từ lớp.",
+        "T": "Nêu trực tiếp sáng tạo/tưởng tượng hoặc xây dựng lí lẽ, dẫn chứng để củng cố/thuyết phục; dùng trần yêu cầu của đơn vị."
+      }
+    },
+    {
+      "grade": 4,
+      "skill": "Nghe",
+      "section": "Nói và Nghe · Nghe",
+      "context": "",
+      "page": 35,
+      "printedPage": 35,
+      "pageEnd": 35,
+      "sourceId": "CT-NV-2018",
+      "text": "Nghe và hiểu chủ đề, những chi tiết quan trọng trong câu chuyện.",
+      "id": "TV-L4-NG-001",
+      "sourceUnitId": "CT18-U162",
+      "codes": {
+        "P": null,
+        "A": null,
+        "T": 1
+      },
+      "reasons": {
+        "P": "Chưa đủ căn cứ tường minh trong đơn vị để gán mức; không suy từ lớp.",
+        "A": "Chưa đủ căn cứ tường minh trong đơn vị để gán mức; không suy từ lớp.",
+        "T": "Yêu cầu nhận biết, trả lời, tái hiện hoặc điền thông tin trực tiếp; chưa nêu thao tác tạo ý/lập luận cao hơn."
+      }
+    },
+    {
+      "grade": 4,
+      "skill": "Nghe",
+      "section": "Nói và Nghe · Nghe",
+      "context": "",
+      "page": 35,
+      "printedPage": 35,
+      "pageEnd": 35,
+      "sourceId": "CT-NV-2018",
+      "text": "Ghi lại được những nội dung quan trọng khi nghe ý kiến phát biểu của người khác.",
+      "id": "TV-L4-NG-002",
+      "sourceUnitId": "CT18-U163",
+      "codes": {
+        "P": null,
+        "A": null,
+        "T": 2
+      },
+      "reasons": {
+        "P": "Chưa đủ căn cứ tường minh trong đơn vị để gán mức; không suy từ lớp.",
+        "A": "Chưa đủ căn cứ tường minh trong đơn vị để gán mức; không suy từ lớp.",
+        "T": "Chọn và ghi nội dung quan trọng khi nghe; đối tượng là ý kiến của người khác, không phải yêu cầu tự phát triển ý kiến."
+      }
+    },
+    {
+      "grade": 4,
+      "skill": "Nói",
+      "section": "Nói và Nghe · Nói nghe tương tác",
+      "context": "Yêu cầu trong mục Nói nghe tương tác; gắn kỹ năng chính theo hành vi. Có thể bao gồm cả nghe và nói; không nhân bản để tránh đếm trùng.",
+      "page": 35,
+      "printedPage": 35,
+      "pageEnd": 35,
+      "sourceId": "CT-NV-2018",
+      "text": "Thực hiện đúng những quy định trong thảo luận: nguyên tắc luân phiên lượt lời, tập trung vào vấn đề thảo luận.",
+      "id": "TV-L4-N-005",
+      "sourceUnitId": "CT18-U164",
+      "codes": {
+        "P": null,
+        "A": null,
+        "T": null
+      },
+      "reasons": {
+        "P": "Chưa đủ căn cứ tường minh trong đơn vị để gán mức; không suy từ lớp.",
+        "A": "Chưa đủ căn cứ tường minh trong đơn vị để gán mức; không suy từ lớp.",
+        "T": "Không áp dụng hoặc chưa đủ căn cứ: yêu cầu chủ yếu về thái độ, nghi thức, lượt lời hay phương tiện biểu đạt; không tự suy mức tạo lập."
+      }
+    },
+    {
+      "grade": 4,
+      "skill": "Nói",
+      "section": "Nói và Nghe · Nói nghe tương tác",
+      "context": "Yêu cầu trong mục Nói nghe tương tác; gắn kỹ năng chính theo hành vi. Có thể bao gồm cả nghe và nói; không nhân bản để tránh đếm trùng.",
+      "page": 35,
+      "printedPage": 35,
+      "pageEnd": 35,
+      "sourceId": "CT-NV-2018",
+      "text": "Biết đóng góp ý kiến trong việc thảo luận về một vấn đề đáng quan tâm hoặc một nhiệm vụ mà nhóm, lớp phải thực hiện.",
+      "id": "TV-L4-N-006",
+      "sourceUnitId": "CT18-U165",
+      "codes": {
+        "P": null,
+        "A": null,
+        "T": 3
+      },
+      "reasons": {
+        "P": "Chưa đủ căn cứ tường minh trong đơn vị để gán mức; không suy từ lớp.",
+        "A": "Chưa đủ căn cứ tường minh trong đơn vị để gán mức; không suy từ lớp.",
+        "T": "Yêu cầu phát triển ý, liên hệ, giải thích, diễn đạt cảm nhận hoặc ý kiến. Không suy chất lượng thực hiện của học sinh."
+      }
+    },
+    {
+      "grade": 5,
+      "skill": "Đọc",
+      "section": "KĨ THUẬT ĐỌC",
+      "context": "",
+      "page": 36,
+      "printedPage": 36,
+      "pageEnd": 36,
+      "sourceId": "CT-NV-2018",
+      "text": "Đọc đúng và diễn cảm các văn bản truyện, kịch bản, bài thơ, bài miêu tả, tốc độ đọc khoảng 90 – 100 tiếng trong 1 phút.",
+      "id": "TV-L5-D-001",
+      "sourceUnitId": "CT18-U166",
+      "codes": {
+        "P": null,
+        "A": null,
+        "T": null
+      },
+      "reasons": {
+        "P": "Chưa đủ căn cứ tường minh trong đơn vị để gán mức; không suy từ lớp.",
+        "A": "Chưa đủ căn cứ tường minh trong đơn vị để gán mức; không suy từ lớp.",
+        "T": "Không áp dụng hoặc chưa đủ căn cứ: trọng tâm là kỹ thuật đọc/viết hay số lượng đọc, chưa mô tả đầu ra thông tin cần mã hóa."
+      }
+    },
+    {
+      "grade": 5,
+      "skill": "Đọc",
+      "section": "KĨ THUẬT ĐỌC",
+      "context": "",
+      "page": 36,
+      "printedPage": 36,
+      "pageEnd": 36,
+      "sourceId": "CT-NV-2018",
+      "text": "Đọc thầm với tốc độ nhanh hơn lớp 4.",
+      "id": "TV-L5-D-002",
+      "sourceUnitId": "CT18-U167",
+      "codes": {
+        "P": null,
+        "A": null,
+        "T": null
+      },
+      "reasons": {
+        "P": "Chưa đủ căn cứ tường minh trong đơn vị để gán mức; không suy từ lớp.",
+        "A": "Chưa đủ căn cứ tường minh trong đơn vị để gán mức; không suy từ lớp.",
+        "T": "Không áp dụng hoặc chưa đủ căn cứ: trọng tâm là kỹ thuật đọc/viết hay số lượng đọc, chưa mô tả đầu ra thông tin cần mã hóa."
+      }
+    },
+    {
+      "grade": 5,
+      "skill": "Đọc",
+      "section": "KĨ THUẬT ĐỌC",
+      "context": "",
+      "page": 36,
+      "printedPage": 36,
+      "pageEnd": 36,
+      "sourceId": "CT-NV-2018",
+      "text": "Sử dụng được một số từ điển tiếng Việt thông dụng để tìm từ, nghĩa của từ, cách dùng từ và tra cứu thông tin khác.",
+      "id": "TV-L5-D-003",
+      "sourceUnitId": "CT18-U168",
+      "codes": {
+        "P": null,
+        "A": null,
+        "T": 1
+      },
+      "reasons": {
+        "P": "Chưa đủ căn cứ tường minh trong đơn vị để gán mức; không suy từ lớp.",
+        "A": "Chưa đủ căn cứ tường minh trong đơn vị để gán mức; không suy từ lớp.",
+        "T": "Yêu cầu nhận biết hoặc tra cứu thông tin trực tiếp, chưa nêu phát triển ý."
+      }
+    },
+    {
+      "grade": 5,
+      "skill": "Đọc",
+      "section": "KĨ THUẬT ĐỌC",
+      "context": "",
+      "page": 36,
+      "printedPage": 36,
+      "pageEnd": 36,
+      "sourceId": "CT-NV-2018",
+      "text": "Biết đọc theo những cách khác nhau (đọc lướt và đọc kĩ).",
+      "id": "TV-L5-D-004",
+      "sourceUnitId": "CT18-U169",
+      "codes": {
+        "P": null,
+        "A": null,
+        "T": null
+      },
+      "reasons": {
+        "P": "Chưa đủ căn cứ tường minh trong đơn vị để gán mức; không suy từ lớp.",
+        "A": "Chưa đủ căn cứ tường minh trong đơn vị để gán mức; không suy từ lớp.",
+        "T": "Không áp dụng hoặc chưa đủ căn cứ: trọng tâm là kỹ thuật đọc/viết hay số lượng đọc, chưa mô tả đầu ra thông tin cần mã hóa."
+      }
+    },
+    {
+      "grade": 5,
+      "skill": "Đọc",
+      "section": "KĨ THUẬT ĐỌC",
+      "context": "",
+      "page": 36,
+      "printedPage": 36,
+      "pageEnd": 36,
+      "sourceId": "CT-NV-2018",
+      "text": "Ghi chép được vắn tắt những ý tưởng, chi tiết quan trọng vào phiếu đọc sách hoặc sổ tay.",
+      "id": "TV-L5-D-005",
+      "sourceUnitId": "CT18-U170",
+      "codes": {
+        "P": null,
+        "A": null,
+        "T": 2
+      },
+      "reasons": {
+        "P": "Chưa đủ căn cứ tường minh trong đơn vị để gán mức; không suy từ lớp.",
+        "A": "Chưa đủ căn cứ tường minh trong đơn vị để gán mức; không suy từ lớp.",
+        "T": "Yêu cầu chọn và ghi lại thông tin quan trọng, vượt sao chép đơn thuần."
+      }
+    },
+    {
+      "grade": 5,
+      "skill": "Đọc",
+      "section": "ĐỌC HIỂU · Văn bản văn học · Đọc hiểu nội dung",
+      "context": "",
+      "page": 36,
+      "printedPage": 36,
+      "pageEnd": 36,
+      "sourceId": "CT-NV-2018",
+      "text": "Nhận biết được một số chi tiết tiêu biểu và nội dung chính của văn bản. Hiểu được nội dung hàm ẩn dễ nhận biết của văn bản.",
+      "id": "TV-L5-D-006",
+      "sourceUnitId": "CT18-U171",
+      "codes": {
+        "P": null,
+        "A": null,
+        "T": 3
+      },
+      "reasons": {
+        "P": "Chưa đủ căn cứ tường minh trong đơn vị để gán mức; không suy từ lớp.",
+        "A": "Chưa đủ căn cứ tường minh trong đơn vị để gán mức; không suy từ lớp.",
+        "T": "Yêu cầu phát triển ý, liên hệ, giải thích, diễn đạt cảm nhận hoặc ý kiến. Không suy chất lượng thực hiện của học sinh."
+      }
+    },
+    {
+      "grade": 5,
+      "skill": "Đọc",
+      "section": "ĐỌC HIỂU · Văn bản văn học · Đọc hiểu nội dung",
+      "context": "",
+      "page": 36,
+      "printedPage": 36,
+      "pageEnd": 36,
+      "sourceId": "CT-NV-2018",
+      "text": "Chỉ ra được mối liên hệ giữa các chi tiết. Biết tóm tắt văn bản.",
+      "id": "TV-L5-D-007",
+      "sourceUnitId": "CT18-U172",
+      "codes": {
+        "P": 3,
+        "A": null,
+        "T": 2
+      },
+      "reasons": {
+        "P": "Văn bản nêu bài hoàn chỉnh, bố cục nhiều phần hoặc quan hệ giữa các chi tiết; đây là căn cứ cấu trúc, không phải tên lớp.",
+        "A": "Chưa đủ căn cứ tường minh trong đơn vị để gán mức; không suy từ lớp.",
+        "T": "Yêu cầu lựa chọn, sắp xếp, khái quát hoặc trình bày lại thông tin theo mục đích xác định."
+      }
+    },
+    {
+      "grade": 5,
+      "skill": "Đọc",
+      "section": "ĐỌC HIỂU · Văn bản văn học · Đọc hiểu nội dung",
+      "context": "",
+      "page": 36,
+      "printedPage": 36,
+      "pageEnd": 36,
+      "sourceId": "CT-NV-2018",
+      "text": "Hiểu chủ đề của văn bản.",
+      "id": "TV-L5-D-008",
+      "sourceUnitId": "CT18-U173",
+      "codes": {
+        "P": null,
+        "A": null,
+        "T": 1
+      },
+      "reasons": {
+        "P": "Chưa đủ căn cứ tường minh trong đơn vị để gán mức; không suy từ lớp.",
+        "A": "Chưa đủ căn cứ tường minh trong đơn vị để gán mức; không suy từ lớp.",
+        "T": "Yêu cầu nhận biết, trả lời, tái hiện hoặc điền thông tin trực tiếp; chưa nêu thao tác tạo ý/lập luận cao hơn."
+      }
+    },
+    {
+      "grade": 5,
+      "skill": "Đọc",
+      "section": "ĐỌC HIỂU · Văn bản văn học · Đọc hiểu hình thức",
+      "context": "",
+      "page": 36,
+      "printedPage": 36,
+      "pageEnd": 36,
+      "sourceId": "CT-NV-2018",
+      "text": "Nhận biết được văn bản viết theo tưởng tượng và văn bản viết về người thật, việc thật.",
+      "id": "TV-L5-D-009",
+      "sourceUnitId": "CT18-U174",
+      "codes": {
+        "P": null,
+        "A": null,
+        "T": 1
+      },
+      "reasons": {
+        "P": "Chưa đủ căn cứ tường minh trong đơn vị để gán mức; không suy từ lớp.",
+        "A": "Chưa đủ căn cứ tường minh trong đơn vị để gán mức; không suy từ lớp.",
+        "T": "Nhận biết hai loại văn bản là nhận diện thông tin; từ \"tưởng tượng\" mô tả đối tượng, không yêu cầu tạo sản phẩm tưởng tượng."
+      }
+    },
+    {
+      "grade": 5,
+      "skill": "Đọc",
+      "section": "ĐỌC HIỂU · Văn bản văn học · Đọc hiểu hình thức",
+      "context": "",
+      "page": 36,
+      "printedPage": 36,
+      "pageEnd": 36,
+      "sourceId": "CT-NV-2018",
+      "text": "Nhận biết được thời gian, địa điểm và tác dụng của chúng trong câu chuyện.",
+      "id": "TV-L5-D-010",
+      "sourceUnitId": "CT18-U175",
+      "codes": {
+        "P": null,
+        "A": null,
+        "T": 1
+      },
+      "reasons": {
+        "P": "Chưa đủ căn cứ tường minh trong đơn vị để gán mức; không suy từ lớp.",
+        "A": "Chưa đủ căn cứ tường minh trong đơn vị để gán mức; không suy từ lớp.",
+        "T": "Yêu cầu nhận biết, trả lời, tái hiện hoặc điền thông tin trực tiếp; chưa nêu thao tác tạo ý/lập luận cao hơn."
+      }
+    },
+    {
+      "grade": 5,
+      "skill": "Đọc",
+      "section": "ĐỌC HIỂU · Văn bản văn học · Đọc hiểu hình thức",
+      "context": "",
+      "page": 36,
+      "printedPage": 36,
+      "pageEnd": 36,
+      "sourceId": "CT-NV-2018",
+      "text": "Hiểu từ ngữ, hình ảnh, biện pháp so sánh, nhân hoá trong văn bản.",
+      "id": "TV-L5-D-011",
+      "sourceUnitId": "CT18-U176",
+      "codes": {
+        "P": null,
+        "A": null,
+        "T": 1
+      },
+      "reasons": {
+        "P": "Chưa đủ căn cứ tường minh trong đơn vị để gán mức; không suy từ lớp.",
+        "A": "Chưa đủ căn cứ tường minh trong đơn vị để gán mức; không suy từ lớp.",
+        "T": "Yêu cầu nhận biết, trả lời, tái hiện hoặc điền thông tin trực tiếp; chưa nêu thao tác tạo ý/lập luận cao hơn."
+      }
+    },
+    {
+      "grade": 5,
+      "skill": "Đọc",
+      "section": "ĐỌC HIỂU · Văn bản văn học · Liên hệ, so sánh, kết nối",
+      "context": "",
+      "page": 36,
+      "printedPage": 36,
+      "pageEnd": 37,
+      "sourceId": "CT-NV-2018",
+      "text": "Biết nhận xét về thời gian, địa điểm, hình dáng, tính cách của nhân vật qua hình ảnh trong truyện tranh hoặc phim hoạt hình.",
+      "id": "TV-L5-D-012",
+      "sourceUnitId": "CT18-U177",
+      "codes": {
+        "P": null,
+        "A": null,
+        "T": 3
+      },
+      "reasons": {
+        "P": "Chưa đủ căn cứ tường minh trong đơn vị để gán mức; không suy từ lớp.",
+        "A": "Chưa đủ căn cứ tường minh trong đơn vị để gán mức; không suy từ lớp.",
+        "T": "Yêu cầu phát triển ý, liên hệ, giải thích, diễn đạt cảm nhận hoặc ý kiến. Không suy chất lượng thực hiện của học sinh."
+      }
+    },
+    {
+      "grade": 5,
+      "skill": "Đọc",
+      "section": "ĐỌC HIỂU · Văn bản văn học · Liên hệ, so sánh, kết nối",
+      "context": "",
+      "page": 37,
+      "printedPage": 37,
+      "pageEnd": 37,
+      "sourceId": "CT-NV-2018",
+      "text": "Tìm được một cách kết thúc khác cho câu chuyện.",
+      "id": "TV-L5-D-013",
+      "sourceUnitId": "CT18-U178",
+      "codes": {
+        "P": null,
+        "A": null,
+        "T": 4
+      },
+      "reasons": {
+        "P": "Chưa đủ căn cứ tường minh trong đơn vị để gán mức; không suy từ lớp.",
+        "A": "Chưa đủ căn cứ tường minh trong đơn vị để gán mức; không suy từ lớp.",
+        "T": "Tạo một kết thúc khác cho câu chuyện là đề xuất phương án mới, không chỉ tái hiện kết thúc đã đọc."
+      }
+    },
+    {
+      "grade": 5,
+      "skill": "Đọc",
+      "section": "ĐỌC HIỂU · Văn bản văn học · Liên hệ, so sánh, kết nối",
+      "context": "",
+      "page": 37,
+      "printedPage": 37,
+      "pageEnd": 37,
+      "sourceId": "CT-NV-2018",
+      "text": "Nêu những điều học được từ câu chuyện, bài thơ, màn kịch; lựa chọn điều tâm đắc nhất và giải thích vì sao.",
+      "id": "TV-L5-D-014",
+      "sourceUnitId": "CT18-U179",
+      "codes": {
+        "P": null,
+        "A": null,
+        "T": 3
+      },
+      "reasons": {
+        "P": "Chưa đủ căn cứ tường minh trong đơn vị để gán mức; không suy từ lớp.",
+        "A": "Chưa đủ căn cứ tường minh trong đơn vị để gán mức; không suy từ lớp.",
+        "T": "Yêu cầu phát triển ý, liên hệ, giải thích, diễn đạt cảm nhận hoặc ý kiến. Không suy chất lượng thực hiện của học sinh."
+      }
+    },
+    {
+      "grade": 5,
+      "skill": "Đọc",
+      "section": "ĐỌC HIỂU · Văn bản văn học · Đọc mở rộng",
+      "context": "",
+      "page": 37,
+      "printedPage": 37,
+      "pageEnd": 37,
+      "sourceId": "CT-NV-2018",
+      "text": "Trong 1 năm học, đọc tối thiểu 35 văn bản văn học (bao gồm văn bản được hướng dẫn đọc trên mạng Internet) có thể loại và độ dài tương đương với các văn bản đã học.",
+      "id": "TV-L5-D-015",
+      "sourceUnitId": "CT18-U180",
+      "codes": {
+        "P": null,
+        "A": null,
+        "T": null
+      },
+      "reasons": {
+        "P": "Yêu cầu số lượng đọc/thuộc và tương đương ngữ liệu; cần ngữ cảnh ngữ liệu để đo cấu trúc, không suy mức từ lớp hoặc số văn bản.",
+        "A": "Chưa đủ căn cứ tường minh trong đơn vị để gán mức; không suy từ lớp.",
+        "T": "Không áp dụng hoặc chưa đủ căn cứ: trọng tâm là kỹ thuật đọc/viết hay số lượng đọc, chưa mô tả đầu ra thông tin cần mã hóa."
+      }
+    },
+    {
+      "grade": 5,
+      "skill": "Đọc",
+      "section": "ĐỌC HIỂU · Văn bản văn học · Đọc mở rộng",
+      "context": "",
+      "page": 37,
+      "printedPage": 37,
+      "pageEnd": 37,
+      "sourceId": "CT-NV-2018",
+      "text": "Thuộc lòng ít nhất 10 – 12 đoạn thơ, bài thơ hoặc đoạn văn đã học; mỗi đoạn thơ, bài thơ, đoạn văn có độ dài khoảng 100 chữ.",
+      "id": "TV-L5-D-016",
+      "sourceUnitId": "CT18-U181",
+      "codes": {
+        "P": null,
+        "A": null,
+        "T": null
+      },
+      "reasons": {
+        "P": "Yêu cầu số lượng đọc/thuộc và tương đương ngữ liệu; cần ngữ cảnh ngữ liệu để đo cấu trúc, không suy mức từ lớp hoặc số văn bản.",
+        "A": "Chưa đủ căn cứ tường minh trong đơn vị để gán mức; không suy từ lớp.",
+        "T": "Không áp dụng hoặc chưa đủ căn cứ: trọng tâm là kỹ thuật đọc/viết hay số lượng đọc, chưa mô tả đầu ra thông tin cần mã hóa."
+      }
+    },
+    {
+      "grade": 5,
+      "skill": "Đọc",
+      "section": "ĐỌC HIỂU · Văn bản thông tin · Đọc hiểu nội dung",
+      "context": "",
+      "page": 37,
+      "printedPage": 37,
+      "pageEnd": 37,
+      "sourceId": "CT-NV-2018",
+      "text": "Nhận biết được những chi tiết tiêu biểu và các thông tin chính của văn bản.",
+      "id": "TV-L5-D-017",
+      "sourceUnitId": "CT18-U182",
+      "codes": {
+        "P": null,
+        "A": null,
+        "T": 2
+      },
+      "reasons": {
+        "P": "Chưa đủ căn cứ tường minh trong đơn vị để gán mức; không suy từ lớp.",
+        "A": "Chưa đủ căn cứ tường minh trong đơn vị để gán mức; không suy từ lớp.",
+        "T": "Yêu cầu lựa chọn, sắp xếp, khái quát hoặc trình bày lại thông tin theo mục đích xác định."
+      }
+    },
+    {
+      "grade": 5,
+      "skill": "Đọc",
+      "section": "ĐỌC HIỂU · Văn bản thông tin · Đọc hiểu nội dung",
+      "context": "",
+      "page": 37,
+      "printedPage": 37,
+      "pageEnd": 37,
+      "sourceId": "CT-NV-2018",
+      "text": "Dựa vào nhan đề và các đề mục lớn, xác định được đề tài, thông tin chính của văn bản.",
+      "id": "TV-L5-D-018",
+      "sourceUnitId": "CT18-U183",
+      "codes": {
+        "P": null,
+        "A": null,
+        "T": 2
+      },
+      "reasons": {
+        "P": "Chưa đủ căn cứ tường minh trong đơn vị để gán mức; không suy từ lớp.",
+        "A": "Chưa đủ căn cứ tường minh trong đơn vị để gán mức; không suy từ lớp.",
+        "T": "Yêu cầu lựa chọn, sắp xếp, khái quát hoặc trình bày lại thông tin theo mục đích xác định."
+      }
+    },
+    {
+      "grade": 5,
+      "skill": "Đọc",
+      "section": "ĐỌC HIỂU · Văn bản thông tin · Đọc hiểu nội dung",
+      "context": "",
+      "page": 37,
+      "printedPage": 37,
+      "pageEnd": 37,
+      "sourceId": "CT-NV-2018",
+      "text": "Nhận biết được mối liên hệ giữa các chi tiết. Biết tóm tắt văn bản.",
+      "id": "TV-L5-D-019",
+      "sourceUnitId": "CT18-U184",
+      "codes": {
+        "P": 3,
+        "A": null,
+        "T": 2
+      },
+      "reasons": {
+        "P": "Văn bản nêu bài hoàn chỉnh, bố cục nhiều phần hoặc quan hệ giữa các chi tiết; đây là căn cứ cấu trúc, không phải tên lớp.",
+        "A": "Chưa đủ căn cứ tường minh trong đơn vị để gán mức; không suy từ lớp.",
+        "T": "Yêu cầu lựa chọn, sắp xếp, khái quát hoặc trình bày lại thông tin theo mục đích xác định."
+      }
+    },
+    {
+      "grade": 5,
+      "skill": "Đọc",
+      "section": "ĐỌC HIỂU · Văn bản thông tin · Đọc hiểu hình thức",
+      "context": "",
+      "page": 37,
+      "printedPage": 37,
+      "pageEnd": 37,
+      "sourceId": "CT-NV-2018",
+      "text": "Nhận biết được mục đích và đặc điểm của văn bản giải thích về một hiện tượng tự nhiên; văn bản giới thiệu sách hoặc phim; văn bản quảng cáo, văn bản chương trình hoạt động.",
+      "id": "TV-L5-D-020",
+      "sourceUnitId": "CT18-U185",
+      "codes": {
+        "P": 2,
+        "A": null,
+        "T": 2
+      },
+      "reasons": {
+        "P": "Nêu rõ đoạn hoặc dạng văn bản có cách tổ chức quen thuộc; chưa có căn cứ nhiều phần/tầng để gán mức cao hơn.",
+        "A": "Chưa đủ căn cứ tường minh trong đơn vị để gán mức; không suy từ lớp.",
+        "T": "Yêu cầu lựa chọn, sắp xếp, khái quát hoặc trình bày lại thông tin theo mục đích xác định."
+      }
+    },
+    {
+      "grade": 5,
+      "skill": "Đọc",
+      "section": "ĐỌC HIỂU · Văn bản thông tin · Đọc hiểu hình thức",
+      "context": "",
+      "page": 37,
+      "printedPage": 37,
+      "pageEnd": 37,
+      "sourceId": "CT-NV-2018",
+      "text": "Nhận biết được bố cục (phần đầu, phần giữa (chính), phần cuối) và các yếu tố (nhan đề, đoạn văn, câu chủ đề) của một văn bản thông tin đơn giản.",
+      "id": "TV-L5-D-021",
+      "sourceUnitId": "CT18-U186",
+      "codes": {
+        "P": 3,
+        "A": null,
+        "T": 1
+      },
+      "reasons": {
+        "P": "Văn bản nêu bài hoàn chỉnh, bố cục nhiều phần hoặc quan hệ giữa các chi tiết; đây là căn cứ cấu trúc, không phải tên lớp.",
+        "A": "Chưa đủ căn cứ tường minh trong đơn vị để gán mức; không suy từ lớp.",
+        "T": "Yêu cầu nhận biết, trả lời, tái hiện hoặc điền thông tin trực tiếp; chưa nêu thao tác tạo ý/lập luận cao hơn."
+      }
+    },
+    {
+      "grade": 5,
+      "skill": "Đọc",
+      "section": "ĐỌC HIỂU · Văn bản thông tin · Đọc hiểu hình thức",
+      "context": "",
+      "page": 37,
+      "printedPage": 37,
+      "pageEnd": 38,
+      "sourceId": "CT-NV-2018",
+      "text": "Nhận biết được cách triển khai ý tưởng và thông tin trong văn bản theo trật tự thời gian hoặc theo tầm quan trọng.",
+      "id": "TV-L5-D-022",
+      "sourceUnitId": "CT18-U187",
+      "codes": {
+        "P": null,
+        "A": null,
+        "T": 1
+      },
+      "reasons": {
+        "P": "Chưa đủ căn cứ tường minh trong đơn vị để gán mức; không suy từ lớp.",
+        "A": "Chưa đủ căn cứ tường minh trong đơn vị để gán mức; không suy từ lớp.",
+        "T": "Yêu cầu nhận biết, trả lời, tái hiện hoặc điền thông tin trực tiếp; chưa nêu thao tác tạo ý/lập luận cao hơn."
+      }
+    },
+    {
+      "grade": 5,
+      "skill": "Đọc",
+      "section": "ĐỌC HIỂU · Văn bản thông tin · Đọc hiểu hình thức",
+      "context": "",
+      "page": 38,
+      "printedPage": 38,
+      "pageEnd": 38,
+      "sourceId": "CT-NV-2018",
+      "text": "Nhận biết được vai trò của hình ảnh, kí hiệu hoặc số liệu trong việc thể hiện thông tin chính của văn bản (văn bản in hoặc văn bản điện tử).",
+      "id": "TV-L5-D-023",
+      "sourceUnitId": "CT18-U188",
+      "codes": {
+        "P": null,
+        "A": null,
+        "T": 2
+      },
+      "reasons": {
+        "P": "Chưa đủ căn cứ tường minh trong đơn vị để gán mức; không suy từ lớp.",
+        "A": "Chưa đủ căn cứ tường minh trong đơn vị để gán mức; không suy từ lớp.",
+        "T": "Yêu cầu lựa chọn, sắp xếp, khái quát hoặc trình bày lại thông tin theo mục đích xác định."
+      }
+    },
+    {
+      "grade": 5,
+      "skill": "Đọc",
+      "section": "ĐỌC HIỂU · Văn bản thông tin · Liên hệ, so sánh, kết nối",
+      "context": "",
+      "page": 38,
+      "printedPage": 38,
+      "pageEnd": 38,
+      "sourceId": "CT-NV-2018",
+      "text": "Nêu được những thay đổi trong hiểu biết, tình cảm, cách ứng xử của bản thân sau khi đọc văn bản.",
+      "id": "TV-L5-D-024",
+      "sourceUnitId": "CT18-U189",
+      "codes": {
+        "P": null,
+        "A": null,
+        "T": 3
+      },
+      "reasons": {
+        "P": "Chưa đủ căn cứ tường minh trong đơn vị để gán mức; không suy từ lớp.",
+        "A": "Chưa đủ căn cứ tường minh trong đơn vị để gán mức; không suy từ lớp.",
+        "T": "Yêu cầu phát triển ý, liên hệ, giải thích, diễn đạt cảm nhận hoặc ý kiến. Không suy chất lượng thực hiện của học sinh."
+      }
+    },
+    {
+      "grade": 5,
+      "skill": "Đọc",
+      "section": "ĐỌC HIỂU · Văn bản thông tin · Đọc mở rộng",
+      "context": "",
+      "page": 38,
+      "printedPage": 38,
+      "pageEnd": 38,
+      "sourceId": "CT-NV-2018",
+      "text": "Trong 1 năm học, đọc tối thiểu 18 văn bản thông tin (bao gồm văn bản được hướng dẫn đọc trên mạng Internet) có kiểu văn bản và độ dài tương đương với các văn bản đã học.",
+      "id": "TV-L5-D-025",
+      "sourceUnitId": "CT18-U190",
+      "codes": {
+        "P": null,
+        "A": null,
+        "T": null
+      },
+      "reasons": {
+        "P": "Yêu cầu số lượng đọc/thuộc và tương đương ngữ liệu; cần ngữ cảnh ngữ liệu để đo cấu trúc, không suy mức từ lớp hoặc số văn bản.",
+        "A": "Chưa đủ căn cứ tường minh trong đơn vị để gán mức; không suy từ lớp.",
+        "T": "Không áp dụng hoặc chưa đủ căn cứ: trọng tâm là kỹ thuật đọc/viết hay số lượng đọc, chưa mô tả đầu ra thông tin cần mã hóa."
+      }
+    },
+    {
+      "grade": 5,
+      "skill": "Viết",
+      "section": "KĨ THUẬT VIẾT",
+      "context": "",
+      "page": 38,
+      "printedPage": 38,
+      "pageEnd": 38,
+      "sourceId": "CT-NV-2018",
+      "text": "Biết viết hoa danh từ chung trong một số trường hợp đặc biệt khi muốn thể hiện sự tôn kính. Biết viết đúng tên người, tên địa lí nước ngoài.",
+      "id": "TV-L5-V-001",
+      "sourceUnitId": "CT18-U191",
+      "codes": {
+        "P": null,
+        "A": null,
+        "T": null
+      },
+      "reasons": {
+        "P": "Không áp dụng thang cấu trúc văn bản cho yêu cầu kỹ thuật chữ viết/chính tả; dung lượng không tự chứng minh mức phức tạp.",
+        "A": "Chưa đủ căn cứ tường minh trong đơn vị để gán mức; không suy từ lớp.",
+        "T": "Không áp dụng hoặc chưa đủ căn cứ: trọng tâm là kỹ thuật đọc/viết hay số lượng đọc, chưa mô tả đầu ra thông tin cần mã hóa."
+      }
+    },
+    {
+      "grade": 5,
+      "skill": "Viết",
+      "section": "VIẾT ĐOẠN VĂN, VĂN BẢN · Quy trình viết",
+      "context": "",
+      "page": 38,
+      "printedPage": 38,
+      "pageEnd": 38,
+      "sourceId": "CT-NV-2018",
+      "text": "Biết viết theo các bước: xác định mục đích và nội dung viết (viết để làm gì, về cái gì); quan sát và tìm tư liệu để viết; hình thành ý chính, lập dàn ý cho bài viết; viết đoạn, bài; chỉnh sửa (bố cục, dùng từ, đặt câu, chính tả).",
+      "id": "TV-L5-V-002",
+      "sourceUnitId": "CT18-U192",
+      "codes": {
+        "P": 3,
+        "A": 2,
+        "T": 3
+      },
+      "reasons": {
+        "P": "Văn bản nêu bài hoàn chỉnh, bố cục nhiều phần hoặc quan hệ giữa các chi tiết; đây là căn cứ cấu trúc, không phải tên lớp.",
+        "A": "Quy trình nêu các bước và phần chỉnh sửa. Chưa đủ căn cứ để coi toàn bộ quá trình là tự chủ hoàn toàn.",
+        "T": "Quy trình yêu cầu hình thành và tổ chức ý thành sản phẩm, có thể gồm chỉnh sửa; không suy mức sáng tạo 4."
+      }
+    },
+    {
+      "grade": 5,
+      "skill": "Viết",
+      "section": "VIẾT ĐOẠN VĂN, VĂN BẢN · Quy trình viết",
+      "context": "",
+      "page": 38,
+      "printedPage": 38,
+      "pageEnd": 38,
+      "sourceId": "CT-NV-2018",
+      "text": "Viết được đoạn văn, văn bản thể hiện rõ ràng và mạch lạc chủ đề, thông tin chính; phù hợp với yêu cầu về kiểu, loại; có mở đầu, triển khai, kết thúc; các câu, đoạn liên kết với nhau.",
+      "id": "TV-L5-V-003",
+      "sourceUnitId": "CT18-U193",
+      "codes": {
+        "P": 3,
+        "A": null,
+        "T": 3
+      },
+      "reasons": {
+        "P": "Văn bản nêu bài hoàn chỉnh, bố cục nhiều phần hoặc quan hệ giữa các chi tiết; đây là căn cứ cấu trúc, không phải tên lớp.",
+        "A": "Chưa đủ căn cứ tường minh trong đơn vị để gán mức; không suy từ lớp.",
+        "T": "Quy trình yêu cầu hình thành và tổ chức ý thành sản phẩm, có thể gồm chỉnh sửa; không suy mức sáng tạo 4."
+      }
+    },
+    {
+      "grade": 5,
+      "skill": "Viết",
+      "section": "VIẾT ĐOẠN VĂN, VĂN BẢN · Thực hành viết",
+      "context": "",
+      "page": 39,
+      "printedPage": 39,
+      "pageEnd": 39,
+      "sourceId": "CT-NV-2018",
+      "text": "Viết được bài văn kể lại câu chuyện đã đọc, đã nghe với những chi tiết sáng tạo.",
+      "id": "TV-L5-V-004",
+      "sourceUnitId": "CT18-U194",
+      "codes": {
+        "P": 3,
+        "A": null,
+        "T": 4
+      },
+      "reasons": {
+        "P": "Văn bản nêu bài hoàn chỉnh, bố cục nhiều phần hoặc quan hệ giữa các chi tiết; đây là căn cứ cấu trúc, không phải tên lớp.",
+        "A": "Chưa đủ căn cứ tường minh trong đơn vị để gán mức; không suy từ lớp.",
+        "T": "Nêu trực tiếp sáng tạo/tưởng tượng hoặc xây dựng lí lẽ, dẫn chứng để củng cố/thuyết phục; dùng trần yêu cầu của đơn vị."
+      }
+    },
+    {
+      "grade": 5,
+      "skill": "Viết",
+      "section": "VIẾT ĐOẠN VĂN, VĂN BẢN · Thực hành viết",
+      "context": "",
+      "page": 39,
+      "printedPage": 39,
+      "pageEnd": 39,
+      "sourceId": "CT-NV-2018",
+      "text": "Viết được bài tả người, phong cảnh có sử dụng so sánh, nhân hoá và những từ ngữ gợi tả để làm nổi bật đặc điểm của đối tượng được tả.",
+      "id": "TV-L5-V-005",
+      "sourceUnitId": "CT18-U195",
+      "codes": {
+        "P": 3,
+        "A": null,
+        "T": 3
+      },
+      "reasons": {
+        "P": "Văn bản nêu bài hoàn chỉnh, bố cục nhiều phần hoặc quan hệ giữa các chi tiết; đây là căn cứ cấu trúc, không phải tên lớp.",
+        "A": "Chưa đủ căn cứ tường minh trong đơn vị để gán mức; không suy từ lớp.",
+        "T": "Yêu cầu phát triển nội dung thành đoạn/bài hoặc chuỗi câu có chủ đề, vượt điền thông tin hoặc tái hiện ngắn."
+      }
+    },
+    {
+      "grade": 5,
+      "skill": "Viết",
+      "section": "VIẾT ĐOẠN VĂN, VĂN BẢN · Thực hành viết",
+      "context": "",
+      "page": 39,
+      "printedPage": 39,
+      "pageEnd": 39,
+      "sourceId": "CT-NV-2018",
+      "text": "Viết được đoạn văn thể hiện tình cảm, cảm xúc của bản thân trước một sự việc hoặc một bài thơ, câu chuyện.",
+      "id": "TV-L5-V-006",
+      "sourceUnitId": "CT18-U196",
+      "codes": {
+        "P": 2,
+        "A": null,
+        "T": 3
+      },
+      "reasons": {
+        "P": "Nêu rõ đoạn hoặc dạng văn bản có cách tổ chức quen thuộc; chưa có căn cứ nhiều phần/tầng để gán mức cao hơn.",
+        "A": "Chưa đủ căn cứ tường minh trong đơn vị để gán mức; không suy từ lớp.",
+        "T": "Yêu cầu phát triển ý, liên hệ, giải thích, diễn đạt cảm nhận hoặc ý kiến. Không suy chất lượng thực hiện của học sinh."
+      }
+    },
+    {
+      "grade": 5,
+      "skill": "Viết",
+      "section": "VIẾT ĐOẠN VĂN, VĂN BẢN · Thực hành viết",
+      "context": "",
+      "page": 39,
+      "printedPage": 39,
+      "pageEnd": 39,
+      "sourceId": "CT-NV-2018",
+      "text": "Viết được đoạn văn nêu lí do vì sao tán thành hoặc phản đối về một hiện tượng, sự việc có ý nghĩa trong cuộc sống.",
+      "id": "TV-L5-V-007",
+      "sourceUnitId": "CT18-U197",
+      "codes": {
+        "P": 2,
+        "A": null,
+        "T": 3
+      },
+      "reasons": {
+        "P": "Nêu rõ đoạn hoặc dạng văn bản có cách tổ chức quen thuộc; chưa có căn cứ nhiều phần/tầng để gán mức cao hơn.",
+        "A": "Chưa đủ căn cứ tường minh trong đơn vị để gán mức; không suy từ lớp.",
+        "T": "Yêu cầu phát triển ý, liên hệ, giải thích, diễn đạt cảm nhận hoặc ý kiến. Không suy chất lượng thực hiện của học sinh."
+      }
+    },
+    {
+      "grade": 5,
+      "skill": "Viết",
+      "section": "VIẾT ĐOẠN VĂN, VĂN BẢN · Thực hành viết",
+      "context": "",
+      "page": 39,
+      "printedPage": 39,
+      "pageEnd": 39,
+      "sourceId": "CT-NV-2018",
+      "text": "Viết được đoạn văn giới thiệu về một nhân vật trong một cuốn sách hoặc bộ phim hoạt hình đã xem (hình dáng, cử chỉ, hành động, ngôn ngữ).",
+      "id": "TV-L5-V-008",
+      "sourceUnitId": "CT18-U198",
+      "codes": {
+        "P": 2,
+        "A": null,
+        "T": 3
+      },
+      "reasons": {
+        "P": "Nêu rõ đoạn hoặc dạng văn bản có cách tổ chức quen thuộc; chưa có căn cứ nhiều phần/tầng để gán mức cao hơn.",
+        "A": "Chưa đủ căn cứ tường minh trong đơn vị để gán mức; không suy từ lớp.",
+        "T": "Yêu cầu phát triển nội dung thành đoạn/bài hoặc chuỗi câu có chủ đề, vượt điền thông tin hoặc tái hiện ngắn."
+      }
+    },
+    {
+      "grade": 5,
+      "skill": "Viết",
+      "section": "VIẾT ĐOẠN VĂN, VĂN BẢN · Thực hành viết",
+      "context": "",
+      "page": 39,
+      "printedPage": 39,
+      "pageEnd": 39,
+      "sourceId": "CT-NV-2018",
+      "text": "Viết được báo cáo công việc, chương trình hoạt động, có sử dụng bảng biểu.",
+      "id": "TV-L5-V-009",
+      "sourceUnitId": "CT18-U199",
+      "codes": {
+        "P": 2,
+        "A": null,
+        "T": null
+      },
+      "reasons": {
+        "P": "Nêu rõ đoạn hoặc dạng văn bản có cách tổ chức quen thuộc; chưa có căn cứ nhiều phần/tầng để gán mức cao hơn.",
+        "A": "Chưa đủ căn cứ tường minh trong đơn vị để gán mức; không suy từ lớp.",
+        "T": "Không áp dụng hoặc chưa đủ căn cứ: yêu cầu chủ yếu về thái độ, nghi thức, lượt lời hay phương tiện biểu đạt; không tự suy mức tạo lập."
+      }
+    },
+    {
+      "grade": 5,
+      "skill": "Nói",
+      "section": "Nói và Nghe · Nói",
+      "context": "",
+      "page": 39,
+      "printedPage": 39,
+      "pageEnd": 39,
+      "sourceId": "CT-NV-2018",
+      "text": "Điều chỉnh được lời nói (từ ngữ, tốc độ, âm lượng) cho phù hợp với người nghe. Trình bày ý tưởng rõ ràng, có cảm xúc; có thái độ tự tin khi nói trước nhiều người; sử dụng lời nói, cử chỉ, điệu bộ thích hợp.",
+      "id": "TV-L5-N-001",
+      "sourceUnitId": "CT18-U200",
+      "codes": {
+        "P": null,
+        "A": 3,
+        "T": 3
+      },
+      "reasons": {
+        "P": "Chưa đủ căn cứ tường minh trong đơn vị để gán mức; không suy từ lớp.",
+        "A": "Yêu cầu tường minh điều chỉnh từ ngữ, tốc độ, âm lượng cho người nghe. Chỉ diễn giải tự điều chỉnh trong tình huống nói.",
+        "T": "Yêu cầu phát triển ý, liên hệ, giải thích, diễn đạt cảm nhận hoặc ý kiến. Không suy chất lượng thực hiện của học sinh."
+      }
+    },
+    {
+      "grade": 5,
+      "skill": "Nói",
+      "section": "Nói và Nghe · Nói",
+      "context": "",
+      "page": 39,
+      "printedPage": 39,
+      "pageEnd": 39,
+      "sourceId": "CT-NV-2018",
+      "text": "Sử dụng được các phương tiện hỗ trợ phù hợp để tăng hiệu quả biểu đạt.",
+      "id": "TV-L5-N-002",
+      "sourceUnitId": "CT18-U201",
+      "codes": {
+        "P": null,
+        "A": null,
+        "T": null
+      },
+      "reasons": {
+        "P": "Chưa đủ căn cứ tường minh trong đơn vị để gán mức; không suy từ lớp.",
+        "A": "Chưa đủ căn cứ tường minh trong đơn vị để gán mức; không suy từ lớp.",
+        "T": "Không áp dụng hoặc chưa đủ căn cứ: yêu cầu chủ yếu về thái độ, nghi thức, lượt lời hay phương tiện biểu đạt; không tự suy mức tạo lập."
+      }
+    },
+    {
+      "grade": 5,
+      "skill": "Nói",
+      "section": "Nói và Nghe · Nói",
+      "context": "",
+      "page": 39,
+      "printedPage": 39,
+      "pageEnd": 39,
+      "sourceId": "CT-NV-2018",
+      "text": "Biết dựa trên gợi ý, giới thiệu về một di tích, một địa điểm tham quan hoặc một địa chỉ vui chơi.",
+      "id": "TV-L5-N-003",
+      "sourceUnitId": "CT18-U202",
+      "codes": {
+        "P": null,
+        "A": 1,
+        "T": 2
+      },
+      "reasons": {
+        "P": "Chưa đủ căn cứ tường minh trong đơn vị để gán mức; không suy từ lớp.",
+        "A": "Có mẫu, gợi ý, khung hoặc trợ giúp được nêu trực tiếp trong đơn vị.",
+        "T": "Yêu cầu lựa chọn, sắp xếp, khái quát hoặc trình bày lại thông tin theo mục đích xác định."
+      }
+    },
+    {
+      "grade": 5,
+      "skill": "Nghe",
+      "section": "Nói và Nghe · Nghe",
+      "context": "",
+      "page": 39,
+      "printedPage": 39,
+      "pageEnd": 39,
+      "sourceId": "CT-NV-2018",
+      "text": "Biết vừa nghe vừa ghi những nội dung quan trọng từ ý kiến của người khác.",
+      "id": "TV-L5-NG-001",
+      "sourceUnitId": "CT18-U203",
+      "codes": {
+        "P": null,
+        "A": null,
+        "T": 2
+      },
+      "reasons": {
+        "P": "Chưa đủ căn cứ tường minh trong đơn vị để gán mức; không suy từ lớp.",
+        "A": "Chưa đủ căn cứ tường minh trong đơn vị để gán mức; không suy từ lớp.",
+        "T": "Vừa nghe vừa chọn và ghi nội dung quan trọng; không có yêu cầu phát triển ý mới."
+      }
+    },
+    {
+      "grade": 5,
+      "skill": "Nghe",
+      "section": "Nói và Nghe · Nghe",
+      "context": "",
+      "page": 39,
+      "printedPage": 39,
+      "pageEnd": 40,
+      "sourceId": "CT-NV-2018",
+      "text": "Nhận biết được một số lí lẽ và dẫn chứng mà người nói sử dụng để thuyết phục người nghe.",
+      "id": "TV-L5-NG-002",
+      "sourceUnitId": "CT18-U204",
+      "codes": {
+        "P": null,
+        "A": null,
+        "T": 2
+      },
+      "reasons": {
+        "P": "Chưa đủ căn cứ tường minh trong đơn vị để gán mức; không suy từ lớp.",
+        "A": "Chưa đủ căn cứ tường minh trong đơn vị để gán mức; không suy từ lớp.",
+        "T": "Nhận diện lí lẽ/dẫn chứng đã nghe, chưa phải tự xây dựng lập luận; mã 2 thay vì 4."
+      }
+    },
+    {
+      "grade": 5,
+      "skill": "Nói",
+      "section": "Nói và Nghe · Nói nghe tương tác",
+      "context": "Yêu cầu trong mục Nói nghe tương tác; gắn kỹ năng chính theo hành vi. Có thể bao gồm cả nghe và nói; không nhân bản để tránh đếm trùng.",
+      "page": 40,
+      "printedPage": 40,
+      "pageEnd": 40,
+      "sourceId": "CT-NV-2018",
+      "text": "Biết thảo luận về một vấn đề có các ý kiến khác biệt; biết dùng lí lẽ và dẫn chứng để thuyết phục người đối thoại, biết tôn trọng sự khác biệt trong thảo luận, thể hiện sự nhã nhặn, lịch sự khi trình bày ý kiến trái ngược với người khác.",
+      "id": "TV-L5-N-004",
+      "sourceUnitId": "CT18-U205",
+      "codes": {
+        "P": null,
+        "A": null,
+        "T": 4
+      },
+      "reasons": {
+        "P": "Chưa đủ căn cứ tường minh trong đơn vị để gán mức; không suy từ lớp.",
+        "A": "Chưa đủ căn cứ tường minh trong đơn vị để gán mức; không suy từ lớp.",
+        "T": "Nêu trực tiếp sáng tạo/tưởng tượng hoặc xây dựng lí lẽ, dẫn chứng để củng cố/thuyết phục; dùng trần yêu cầu của đơn vị."
+      }
+    }
+  ],
+  "findings": [
+    {
+      "skill": "Đọc",
+      "title": "Mở rộng cách đọc và liên kết thông tin",
+      "text": "Lớp 1 yêu cầu trả lời nội dung cơ bản dựa vào gợi ý; lớp 3 tìm ý chính từng đoạn; lớp 5 nêu mối liên hệ giữa chi tiết và tóm tắt. Điều kiện hỗ trợ ở lớp dưới phải được giữ trong đối chiếu.",
+      "ids": ["TV-L1-D-007", "TV-L3-D-007", "TV-L5-D-007"]
+    },
+    {
+      "skill": "Viết",
+      "title": "Từ câu có gợi ý đến bài có cấu trúc",
+      "text": "Lớp 1 viết câu và điền thông tin có gợi ý; lớp 3 viết đoạn thuật sự việc; lớp 5 lập dàn ý và tạo bài kể có chi tiết sáng tạo. Sự phát triển thể hiện ở cấu trúc và thao tác tạo lập, không chỉ số chữ.",
+      "ids": ["TV-L1-V-008", "TV-L3-V-007", "TV-L5-V-004"]
+    },
+    {
+      "skill": "Nói",
+      "title": "Từ giao tiếp gần gũi đến bảo vệ ý kiến",
+      "text": "Lớp 1 giới thiệu bản thân dựa trên gợi ý; lớp 4 trình bày lí lẽ để củng cố ý kiến; lớp 5 thảo luận ý kiến khác biệt và dùng lí lẽ, dẫn chứng. Đây là tiến trình yêu cầu dự kiến của chương trình.",
+      "ids": ["TV-L1-N-004", "TV-L4-N-004", "TV-L5-N-004"]
+    },
+    {
+      "skill": "Nghe",
+      "title": "Từ nghe hiểu đến chọn ý và nhận diện lí lẽ",
+      "text": "Lớp 1 nghe chuyện và trả lời câu hỏi trực tiếp; lớp 4 ghi nội dung quan trọng; lớp 5 vừa nghe vừa ghi và nhận biết lí lẽ, dẫn chứng. Nhận biết lập luận của người khác được phân biệt với tự tạo lập luận.",
+      "ids": ["TV-L1-NG-003", "TV-L4-NG-002", "TV-L5-NG-002"]
+    }
+  ],
+  "connections": [
+    {
+      "from": "Đọc",
+      "to": "Viết",
+      "title": "Tiếp nhận câu chuyện để tạo sản phẩm viết",
+      "text": "Ở lớp 1, yêu cầu viết câu dưới tranh gắn với câu chuyện đã đọc hoặc nghe cho thấy kết nối trực tiếp. Ở lớp 5, viết bài kể có chi tiết sáng tạo sử dụng câu chuyện đã đọc hoặc nghe.",
+      "type": "Có liên hệ trực tiếp trong YCCĐ",
+      "ids": ["TV-L1-V-006", "TV-L5-V-004"]
+    },
+    {
+      "from": "Nghe",
+      "to": "Nói",
+      "title": "Từ lắng nghe đến phản hồi có nội dung",
+      "text": "Lớp 2 nghe thơ/bài hát và nói cảm nhận theo gợi ý. Lớp 5 nhận biết lí lẽ khi nghe và thảo luận có dẫn chứng tạo cơ sở đề xuất chuỗi nghe–trao đổi; hiệu quả thực tế cần được kiểm tra.",
+      "type": "Trực tiếp ở lớp 2; đề xuất tích hợp ở lớp 5",
+      "ids": ["TV-L2-NG-002", "TV-L5-NG-002", "TV-L5-N-004"]
+    },
+    {
+      "from": "Nói",
+      "to": "Viết",
+      "title": "Chuyển ý tưởng bằng lời sang câu viết",
+      "text": "Yêu cầu lớp 1 nêu rõ viết lại câu đã nói để giới thiệu bản thân. Từ đó có thể đề xuất hoạt động nói thử–viết–đọc lại, giữ hỗ trợ gợi ý như điều kiện trong nguồn.",
+      "type": "Liên hệ trực tiếp; hoạt động là đề xuất",
+      "ids": ["TV-L1-V-008", "TV-L1-N-004"]
+    }
+  ],
+  "source": {
+    "id": "CT-NV-2018",
+    "url": "https://thbausen.hcm.edu.vn/chuong-trinh-chinh-thuc/chuong-trinh-giao-duc-pho-thong-2018-mon-ngu-van/ct/85329/442904",
+    "title": "Chương trình giáo dục phổ thông môn Ngữ văn 2018",
+    "sha256": "9574fb20c0d6d0cdadbd7c55210dc60ca0e5c46ea758772447cadafe04f3b955",
+    "pages": 110,
+    "scope": "YCCĐ lớp 1–5, trang PDF 18–40",
+    "accessed": "2026-11-28"
+  },
+  "referenceReview": {
+    "date": "2026-11-28",
+    "version": "1.1",
+    "unchangedUnits": 205,
+    "sources": [
+      {
+        "id": "CT-NV-2018",
+        "title": "Chương trình môn Ngữ văn",
+        "localFile": "references\\ctngu_van.pdf",
+        "file": "chuong-trinh-ngu-van-2018.pdf",
+        "pages": 110,
+        "sha256": "9574fb20c0d6d0cdadbd7c55210dc60ca0e5c46ea758772447cadafe04f3b955",
+        "role": "Nguồn trích xuất YCCĐ lớp 1–5, trang 18–40"
+      },
+      {
+        "id": "CT-TT-2018",
+        "title": "Chương trình tổng thể",
+        "localFile": "references\\ctgdpt2018_tong_the_19320.pdf",
+        "file": "chuong-trinh-tong-the-2018.pdf",
+        "pages": 53,
+        "sha256": "39adf9ca940d6f4dc99c5385960d9c8be3c14bf7655cbe2a9fca57bb8b325d38",
+        "role": "Căn cứ chung về liên thông, năng lực và đánh giá; không bổ sung thành YCCĐ từng lớp"
+      }
+    ],
+    "evidence": [
+      {
+        "title": "Kết nối giữa các lớp và cấp học",
+        "file": "chuong-trinh-tong-the-2018.pdf",
+        "sourceId": "CT-TT-2018",
+        "page": 5,
+        "text": "Quan điểm xây dựng chương trình yêu cầu kết nối chặt chẽ giữa các lớp học, cấp học. Đây là căn cứ xem xét sự kế thừa và tăng tiến, không phải giả định mọi tỷ lệ đều tăng qua lớp."
+      },
+      {
+        "title": "Bốn kỹ năng là trục xuyên suốt",
+        "file": "chuong-trinh-ngu-van-2018.pdf",
+        "sourceId": "CT-NV-2018",
+        "page": 4,
+        "text": "Chương trình môn học lấy đọc, viết, nói và nghe làm trục xuyên suốt. Các kỹ năng được phân tích riêng để so sánh nhưng cần diễn giải cả quan hệ tích hợp."
+      },
+      {
+        "title": "Tự lực vẫn có thể đi cùng hướng dẫn",
+        "file": "chuong-trinh-tong-the-2018.pdf",
+        "sourceId": "CT-TT-2018",
+        "page": 43,
+        "text": "Ở tiểu học, biểu hiện tự lực gồm tự làm công việc theo sự phân công, hướng dẫn. Vì vậy có gợi ý không đồng nghĩa không có tự chủ; chỉ báo A trong nghiên cứu chỉ mô tả hỗ trợ và điều chỉnh được nêu ở từng nhiệm vụ."
+      },
+      {
+        "title": "Phân biệt yêu cầu với kết quả thực tế",
+        "file": "chuong-trinh-tong-the-2018.pdf",
+        "sourceId": "CT-TT-2018",
+        "page": 33,
+        "text": "Đánh giá kết quả giáo dục căn cứ YCCĐ và cần minh chứng về học sinh. Bộ dữ liệu văn bản hiện tại mô tả yêu cầu dự kiến, chưa đủ để kết luận học sinh đã đạt hay phương pháp dạy có hiệu quả."
+      }
+    ],
+    "conclusion": "Bản PDF Ngữ văn trong references trùng SHA-256 với nguồn đã sử dụng. Giữ nguyên 205 đơn vị và mã v1.0; bản 1.1 bổ sung căn cứ lý luận, giới hạn diễn giải và nguồn Chương trình tổng thể. Không dùng yêu cầu cấp học để tự gán thêm mức cho từng lớp."
+  }
+}
